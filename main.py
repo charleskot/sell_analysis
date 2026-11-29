@@ -387,6 +387,15 @@ def tick(verbose: bool = typer.Option(False, "--verbose", "-v")):
     except Exception as e:
         console.print(f"[yellow]Servihabitat falló:[/yellow] {e}")
 
+    # Aliseda, read directly: every two hours
+    try:
+        ali = orchestrator.run_aliseda()
+        if ali.get("searches"):
+            console.print(f"[green]Aliseda:[/green] {ali['parsed']} pisos · "
+                          f"{ali['new']} nuevos · {ali['alerts_sent']} alertas")
+    except Exception as e:
+        console.print(f"[yellow]Aliseda falló:[/yellow] {e}")
+
     # Idealista through Apify: its emails cannot be a feed. Every hour and a
     # half by day; on the other ticks it returns at once.
     try:
