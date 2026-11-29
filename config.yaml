@@ -861,6 +861,31 @@ servihabitat_web:
     - {slug: barcelona-maresme-alella, town: alella}
     - {slug: barcelona-maresme-cabrils, town: cabrils}
 
+# Aliseda, read directly (scraper/aliseda.py). Only whole towns: its cards
+# give the street, not the barri, so Barcelona's barri search could never
+# match one. Occupied, tenanted and sin-posesión flats are labelled on each
+# card and refused.
+aliseda_web:
+  enabled: true
+  interval_minutes: 120
+  max_pages: 6
+  searches:
+    - {slug: cornella-de-llobregat, town: cornella de llobregat}
+    - {slug: sant-feliu-de-llobregat, town: sant feliu de llobregat}
+    - {slug: esplugues-de-llobregat, town: esplugues de llobregat}
+    - {slug: sant-just-desvern, town: sant just desvern}
+    - {slug: molins-de-rei, town: molins de rei}
+    - {slug: montgat, town: montgat}
+    - {slug: el-masnou, town: el masnou}
+    - {slug: premia-de-mar, town: premia de mar}
+    - {slug: vilassar-de-mar, town: vilassar de mar}
+    - {slug: cabrera-de-mar, town: cabrera de mar}
+    - {slug: premia-de-dalt, town: premia de dalt}
+    - {slug: vilassar-de-dalt, town: vilassar de dalt}
+    - {slug: teia, town: teia}
+    - {slug: alella, town: alella}
+    - {slug: cabrils, town: cabrils}
+
 # Flats he tapped 👍 on: kept as favourites and their price followed — any
 # change, up or down, is sent at once, and so is the advert disappearing.
 # Habitaclia and Fotocasa adverts are read for their price this often.

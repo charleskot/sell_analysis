@@ -706,6 +706,70 @@ class PipelineOrchestrator:
                     f"{stats['new']} nuevos, {stats['alerts_sent']} avisos")
         return stats
 
+    def run_aliseda(self, force: bool = False) -> dict:
+        """Read Aliseda's flats in each whole town of the search.
+
+        Its results are not sorted by date, and a town holds a few dozen at
+        most, so every page is read each pass. The first pass of each town
+        is a seed, as with the other portals.
+        """
+        import json
+        from datetime import datetime, timedelta, timezone
+        from models.db import get_telegram_state, set_telegram_state
+
+        cfg = self.config.get("aliseda_web") or {}
+        stats = {"searches": 0, "seeded": 0, "parsed": 0, "new": 0, "updated": 0,
+                 "filtered_out": 0, "rejected_after_enrich": 0, "enriched": 0,
+                 "alerts_sent": 0, "errors": 0, "by_profile": {}, "by_portal": {}}
+        if not cfg.get("enabled") or not cfg.get("searches"):
+            return stats
+        now = datetime.now(timezone.utc)
+        last = get_telegram_state("aliseda_last_run_at", "")
+        try:
+            if not force and last and now - datetime.fromisoformat(last) < timedelta(
+                    minutes=cfg.get("interval_minutes", 120)):
+                return stats
+        except ValueError:
+            pass
+        set_telegram_state("aliseda_last_run_at", now.isoformat())
+
+        from scraper.aliseda import scrape_town
+
+        try:
+            seeded = set(json.loads(get_telegram_state("aliseda_seeded", "[]") or "[]"))
+        except ValueError:
+            seeded = set()
+        fresh_hours = (self.config.get("alerts") or {}).get("fresh_hours", 24)
+        seed_date = now - timedelta(hours=fresh_hours + 1)
+        portal_stats = stats["by_portal"].setdefault("aliseda", {"parsed": 0, "alerts": 0})
+        for search in cfg["searches"]:
+            slug, town = search["slug"], search["town"]
+            first_time = slug not in seeded
+            try:
+                found = scrape_town(slug, town, max_pages=cfg.get("max_pages", 6))
+            except Exception as e:
+                logger.error(f"Aliseda: {slug} falló: {type(e).__name__}: {e}")
+                stats["errors"] += 1
+                continue
+            stats["searches"] += 1
+            for raw_dict in found:
+                stats["parsed"] += 1
+                portal_stats["parsed"] += 1
+                if first_time:
+                    raw_dict["first_seen_at"] = seed_date
+                try:
+                    self._ingest_listing(raw_dict, stats, portal_stats, alert=not first_time)
+                except Exception as e:
+                    logger.error(f"Aliseda: error con {raw_dict.get('url', '?')[:80]}: {e}")
+                    stats["errors"] += 1
+            if first_time:
+                seeded.add(slug)
+                stats["seeded"] += 1
+        set_telegram_state("aliseda_seeded", json.dumps(sorted(seeded)))
+        logger.info(f"Aliseda: {stats['searches']} búsquedas, {stats['parsed']} pisos, "
+                    f"{stats['new']} nuevos, {stats['alerts_sent']} avisos, {stats['errors']} errores")
+        return stats
+
     def run_idealista_apify(self, force: bool = False) -> dict:
         """Read Idealista's newest flats through Apify, every so often.
 
@@ -1346,13 +1410,18 @@ class PipelineOrchestrator:
         # Servihabitat's pages all carry "Vivienda sin posesión" in a hidden
         # form, so the whole-page scan below would refuse every flat. Its
         # advert is read for the possession field and the description only.
-        if (listing.get("portal") or lid.split("_")[0]) == "servihabitat" \
-                and not listing.get("description_complete"):
-            from scraper.servihabitat import advert_text
+        portal_name = (listing.get("portal") or lid.split("_")[0])
+        if portal_name in ("servihabitat", "aliseda") and not listing.get("description_complete"):
+            # Aliseda's pages carry the same trap: a menu offering "inmuebles
+            # alquilados, ocupados, sin posesión" on every advert
+            if portal_name == "aliseda":
+                from scraper.aliseda import advert_text
+            else:
+                from scraper.servihabitat import advert_text
 
             text = advert_text(listing.get("url"))
             if text is None:
-                logger.info(f"{lid} sin verificar: no pude leer la ficha de Servihabitat")
+                logger.info(f"{lid} sin verificar: no pude leer la ficha de {portal_name}")
                 return None
             listing = {**listing, "description": f"{listing.get('description') or ''} {text}".strip(),
                        "description_complete": True}
