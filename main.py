@@ -484,6 +484,12 @@ def tick(verbose: bool = typer.Option(False, "--verbose", "-v")):
     except Exception as e:
         console.print(f"[yellow]Valoraciones falló:[/yellow] {e}")
 
+    # No token may ever be saved in the state, which is committed publicly
+    try:
+        orchestrator.scrub_state_secrets()
+    except Exception as e:
+        console.print(f"[yellow]Limpieza de secretos falló:[/yellow] {e}")
+
     # Once: bank flats filed under a street instead of their town
     try:
         orchestrator.repair_bank_towns()

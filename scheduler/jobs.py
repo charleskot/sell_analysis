@@ -834,7 +834,7 @@ class PipelineOrchestrator:
         # interval, not on every three-minute tick at a cent a start.
         set_telegram_state(f"apify_{source}_last_run_at", now.isoformat())
 
-        from scraper.idealista_apify import ApifyAuthError, run, run_each
+        from scraper.idealista_apify import ApifyAuthError, redact, run, run_each
 
         module_name, monitor = self._APIFY_SOURCES[source]
         module = importlib.import_module(module_name)
@@ -854,12 +854,12 @@ class PipelineOrchestrator:
                 items = run(token, actor_input, timeout_s=cfg.get("timeout_seconds", 600),
                             actor=module.ACTOR)
         except ApifyAuthError as e:
-            set_telegram_state(f"apify_{source}_last_error", f"{now.isoformat()} token: {e}"[:400])
+            set_telegram_state(f"apify_{source}_last_error", redact(f"{now.isoformat()} token: {e}")[:400])
             stats["errors"] += 1
             # A 403 is also what Apify answers once the month's credit is
             # spent ("platform-feature-disabled"): that is not the token.
             if "platform-feature-disabled" in str(e) or "usage" in str(e).lower():
-                logger.error(f"Apify {name}: sin saldo este mes: {e}")
+                logger.error(redact(f"Apify {name}: sin saldo este mes: {e}"))
                 self._warn_once(
                     "apify_saldo",
                     "Apify se ha quedado sin saldo este mes (los 5 $ del plan gratis): Idealista "
@@ -868,7 +868,7 @@ class PipelineOrchestrator:
                 return stats
             # 12 November: Apify revoked the token and both portals went
             # quiet for six days, logged and unsaid. A refused token is told.
-            logger.error(f"Apify {name}: token rechazado: {e}")
+            logger.error(redact(f"Apify {name}: token rechazado: {e}"))
             self._warn_once(
                 "apify_token",
                 "Apify ha rechazado el token: Idealista y Fotocasa solo llegan por correo "
@@ -876,14 +876,15 @@ class PipelineOrchestrator:
                 "Integrations) y ponlo en GitHub → Settings → Secrets → APIFY_TOKEN.")
             return stats
         except Exception as e:
-            logger.error(f"Apify {name} falló: {type(e).__name__}: {e}")
-            # Kept in the state, which is committed, so it can be read back
+            logger.error(redact(f"Apify {name} falló: {type(e).__name__}: {e}"))
+            # Kept in the state, which is committed to a public repository:
+            # never with a token in it
             set_telegram_state(f"apify_{source}_last_error",
-                               f"{now.isoformat()} {type(e).__name__}: {e}"[:400])
+                               redact(f"{now.isoformat()} {type(e).__name__}: {e}")[:400])
             stats["errors"] += 1
             if "402" in str(e) or "credit" in str(e).lower() or "usage" in str(e).lower():
                 self._warn_once("apify_saldo", f"Apify no deja lanzar {name}: parece que la "
-                                               f"cuenta se ha quedado sin saldo ({str(e)[:120]}).")
+                                               f"cuenta se ha quedado sin saldo ({redact(e)[:120]}).")
             return stats
         stats["runs"] += 1
 
@@ -1717,6 +1718,30 @@ class PipelineOrchestrator:
         from scheduler import favorites
         report["favoritos"] = favorites.control_lines()
         return bool(self.alerter._send_sync(self.daily_control_text(report), kind="control"))
+
+    def scrub_state_secrets(self) -> int:
+        """Blank out any token kept in the bot's state, which is committed.
+
+        Every cycle, cheaply: the state is pushed to a public repository,
+        and a token written there by any path — an error message, a URL —
+        must not survive to the next save.
+        """
+        from sqlalchemy import select, update
+        from models.db import session_scope
+        from models.schema import telegram_state
+        from scraper.idealista_apify import redact
+
+        fixed = 0
+        with session_scope() as conn:
+            for key, value in conn.execute(select(telegram_state.c.key, telegram_state.c.value)).fetchall():
+                clean = redact(value) if value else value
+                if clean != value:
+                    conn.execute(update(telegram_state).where(telegram_state.c.key == key)
+                                 .values(value=clean))
+                    fixed += 1
+        if fixed:
+            logger.warning(f"Estado: {fixed} valores con un token, borrado")
+        return fixed
 
     def repair_bank_towns(self) -> int:
         """Once: refile the bank flats stored under a street instead of a town.
