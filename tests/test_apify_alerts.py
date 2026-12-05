@@ -60,3 +60,34 @@ def test_spent_monthly_credit_is_told_as_credit_not_token(db, monkeypatch):
     o = Orchestrator()
     o._run_apify("idealista", force=True)
     assert len(o.pulses) == 1 and "sin saldo" in o.pulses[0] and "APIFY_TOKEN" not in o.pulses[0]
+
+
+def test_the_token_never_travels_in_a_url_nor_stays_in_the_state(db, monkeypatch):
+    import requests
+    calls = []
+
+    def fake_post(url, params=None, headers=None, json=None, timeout=None):
+        calls.append((url, params, headers))
+        raise requests.HTTPError(f"500 Server Error for url: {url}?token=apify_api_SECRETO123")
+
+    monkeypatch.setenv("APIFY_TOKEN", "apify_api_SECRETO123")
+    monkeypatch.setattr(requests, "post", fake_post)
+    o = Orchestrator()
+    o._run_apify("idealista", force=True)
+    url, params, headers = calls[0]
+    assert "token" not in (params or {}) and "SECRETO" not in url
+    assert headers["Authorization"] == "Bearer apify_api_SECRETO123"
+    saved = db.get_telegram_state("apify_idealista_last_error")
+    assert saved and "SECRETO" not in saved and "<REDACTADO>" in saved
+
+
+def test_a_token_already_in_the_state_is_scrubbed(db):
+    from types import SimpleNamespace
+    from scheduler.jobs import PipelineOrchestrator
+
+    db.set_telegram_state("apify_idealista_last_error", "fallo …/runs?token=apify_api_SECRETO123")
+    db.set_telegram_state("otra_cosa", "nada que ver")
+    scrub = PipelineOrchestrator.scrub_state_secrets.__get__(SimpleNamespace())
+    assert scrub() == 1
+    assert "SECRETO" not in db.get_telegram_state("apify_idealista_last_error")
+    assert db.get_telegram_state("otra_cosa") == "nada que ver"

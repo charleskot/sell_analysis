@@ -23,6 +23,25 @@ ACTOR = "memo23~idealista-scraper"
 API = "https://api.apify.com/v2"
 
 
+def _auth(token: str) -> dict:
+    """The token goes in a header, never in the URL.
+
+    On 4 December a failed run's error read "500 Server Error … for url:
+    …/runs?token=apify_api_…": the URL, token and all, was kept in the
+    bot's state and committed to this public repository, and GitHub's
+    secret scanning caught it. A header is not part of any error message.
+    """
+    return {"Authorization": f"Bearer {token}"}
+
+
+_TOKEN_RE = __import__("re").compile(r"(token=|Bearer\s+|apify_api_)[A-Za-z0-9_\-]+")
+
+
+def redact(text) -> str:
+    """Any text that might carry a token, with the token blanked out."""
+    return _TOKEN_RE.sub(lambda m: m.group(1) + "<REDACTADO>", str(text))
+
+
 class ApifyAuthError(Exception):
     """Apify refused the token: every run will fail until it is replaced."""
 
@@ -42,7 +61,7 @@ def run(token: str, actor_input: dict, timeout_s: int = 600, actor: str = ACTOR)
     import requests
 
     started = requests.post(f"{API}/acts/{actor}/runs",
-                            params={"token": token, "timeout": timeout_s},
+                            params={"timeout": timeout_s}, headers=_auth(token),
                             json=actor_input, timeout=60)
     _check_auth(started)
     started.raise_for_status()
@@ -54,16 +73,16 @@ def run(token: str, actor_input: dict, timeout_s: int = 600, actor: str = ACTOR)
     while status in ("READY", "RUNNING") and time.time() < deadline:
         time.sleep(10)
         try:
-            polled = requests.get(f"{API}/actor-runs/{run_id}", params={"token": token}, timeout=30)
+            polled = requests.get(f"{API}/actor-runs/{run_id}", headers=_auth(token), timeout=30)
             status = polled.json()["data"]["status"]
         except Exception as e:
-            logger.info(f"Apify: no pude consultar la ejecución {run_id}: {e}")
+            logger.info(redact(f"Apify: no pude consultar la ejecución {run_id}: {e}"))
     if status != "SUCCEEDED":
         # A run that timed out may still have delivered rows worth keeping
         logger.warning(f"Apify: la ejecución {run_id} terminó en {status}")
 
     items = requests.get(f"{API}/datasets/{dataset}/items",
-                         params={"token": token, "clean": 1}, timeout=60)
+                         params={"clean": 1}, headers=_auth(token), timeout=60)
     items.raise_for_status()
     return [i for i in items.json() if isinstance(i, dict)]
 
@@ -87,7 +106,7 @@ def run_each(token: str, base_input: dict, urls: list[str], per_search: int,
         for url in urls[i:i + parallel]:
             try:
                 resp = requests.post(f"{API}/acts/{actor}/runs",
-                                     params={"token": token, "timeout": timeout_s},
+                                     params={"timeout": timeout_s}, headers=_auth(token),
                                      json={**base_input, "startUrls": [url], "maxItems": per_search},
                                      timeout=60)
                 # A refused token fails every start alike: say so, don't swallow it
@@ -99,7 +118,7 @@ def run_each(token: str, base_input: dict, urls: list[str], per_search: int,
                 raise
             except Exception as e:
                 last_error = e
-                logger.warning(f"Apify: no pude lanzar {url[-60:]}: {e}")
+                logger.warning(redact(f"Apify: no pude lanzar {url[-60:]}: {e}"))
         launched += len(started)
         deadline = time.time() + timeout_s + 60
         for run_id, dataset in started:
@@ -107,16 +126,16 @@ def run_each(token: str, base_input: dict, urls: list[str], per_search: int,
             while status in ("READY", "RUNNING") and time.time() < deadline:
                 time.sleep(8)
                 try:
-                    status = requests.get(f"{API}/actor-runs/{run_id}", params={"token": token},
+                    status = requests.get(f"{API}/actor-runs/{run_id}", headers=_auth(token),
                                           timeout=30).json()["data"]["status"]
                 except Exception:
                     pass
             try:
                 rows = requests.get(f"{API}/datasets/{dataset}/items",
-                                    params={"token": token, "clean": 1}, timeout=60).json()
+                                    params={"clean": 1}, headers=_auth(token), timeout=60).json()
                 items.extend(r for r in rows if isinstance(r, dict))
             except Exception as e:
-                logger.warning(f"Apify: no pude leer la ejecución {run_id}: {e}")
+                logger.warning(redact(f"Apify: no pude leer la ejecución {run_id}: {e}"))
     # Not one search could start (no credit left, the actor gone…): that is
     # a failure to report, not a quiet day
     if urls and not launched and last_error is not None:
