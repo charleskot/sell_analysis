@@ -899,7 +899,9 @@ class PipelineOrchestrator:
                 silent = now - datetime.fromisoformat(last_items)
             except ValueError:
                 silent = timedelta(0)
-            if silent > timedelta(hours=cfg.get("silent_alert_hours", 10)):
+            # 24 hours, not 10: Apify is not run at night, and the first
+            # morning pass found ten quiet hours and cried wolf (6 December)
+            if silent > timedelta(hours=cfg.get("silent_alert_hours", 24)):
                 self._warn_once(
                     f"apify_{source}_silent",
                     f"{name} (Apify) no trae ningún piso desde hace "

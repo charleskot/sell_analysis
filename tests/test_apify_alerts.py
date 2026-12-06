@@ -91,3 +91,15 @@ def test_a_token_already_in_the_state_is_scrubbed(db):
     assert scrub() == 1
     assert "SECRETO" not in db.get_telegram_state("apify_idealista_last_error")
     assert db.get_telegram_state("otra_cosa") == "nada que ver"
+
+
+def test_a_night_without_apify_is_not_a_silence(db, monkeypatch):
+    import scraper.idealista_apify as apify
+    monkeypatch.setenv("APIFY_TOKEN", "bueno")
+    monkeypatch.setattr(apify, "run", lambda *a, **k: [])
+    overnight = (datetime.now(timezone.utc) - timedelta(hours=14)).isoformat()
+    db.set_telegram_state("apify_idealista_last_items_at", overnight)
+    db.set_telegram_state("apify_idealista_seeded", '["Badalona"]')
+    o = Orchestrator()
+    o._run_apify("idealista", force=True)
+    assert o.pulses == []
