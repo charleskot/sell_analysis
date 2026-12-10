@@ -55,7 +55,10 @@ permissions:
 
 env:
   # Just under the 6-hour ceiling GitHub imposes on a single job.
-  LOOP_MINUTES: 340
+  # Well under the job's timeout-minutes below: on 10 December a slow last
+  # cycle carried the loop past the 350-minute limit, GitHub cancelled it,
+  # and a cancelled run did not hand over — four hours without a bot.
+  LOOP_MINUTES: 300
   # How often the bot checks the mailbox and answers Telegram.
   CYCLE_SECONDS: 180
 
@@ -138,8 +141,9 @@ jobs:
             # Telegram timeout should cost three minutes, not six hours.
             # The chat is answered before the mailbox is read, so a broken
             # mailbox never costs a reply.
-            BOT_CYCLE=$cycle python main.py tick \
-              || echo "tick falló, se reintenta en el siguiente ciclo"
+            # A cycle may not run away with the job: twenty minutes at most
+            BOT_CYCLE=$cycle timeout 20m python main.py tick \
+              || echo "tick falló o se pasó de tiempo, se reintenta en el siguiente ciclo"
 
             STATE_BRANCH="${{ github.ref_name }}" bash scripts/save-state.sh || true
             echo "::endgroup::"
@@ -158,16 +162,26 @@ jobs:
 
       # The schedule is not enough to keep the chain: on 11 November the
       # loop ended at 15:00 and GitHub created no scheduled run until 17:08,
-      # two hours with no bot. A loop that ends by itself (finished or
-      # crashed) therefore starts its successor directly. Not when it was
-      # cancelled: that is a newer run taking over, and relaunching from
-      # here would cancel it in turn, back and forth.
+      # two hours with no bot. So every run that ends — finished, crashed,
+      # timed out or cancelled — starts its successor, unless another run is
+      # already queued or going: that is a newer run taking over, and
+      # starting one more would cancel it in turn. (Skipping every cancelled
+      # run, as this did first, left the bot dead after a timeout.)
       - name: Hand over to the next run
-        if: ${{ !cancelled() && github.ref_name == 'main' && (github.event_name != 'workflow_dispatch' || github.event.inputs.command == 'loop') }}
+        if: ${{ always() && github.ref_name == 'main' && (github.event_name != 'workflow_dispatch' || github.event.inputs.command == 'loop') }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          api="https://api.github.com/repos/${{ github.repository }}/actions"
+          others=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "$api/workflows/pisos-bot.yml/runs?per_page=20" \
+            | python3 -c "import sys,json; me=${{ github.run_id }}; rs=json.load(sys.stdin).get('workflow_runs',[]); print(sum(1 for r in rs if r['id']!=me and r['status'] in ('queued','in_progress','waiting','pending','requested')))" \
+            || echo 0)
+          if [ "${others:-0}" -gt 0 ]; then
+            echo "relevo: ya hay otro run en marcha o en cola ($others), no hace falta"
+            exit 0
+          fi
           curl -sS -o /dev/null -w "relevo: HTTP %{http_code}\n" -X POST \
             -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/pisos-bot.yml/dispatches" \
+            "$api/workflows/pisos-bot.yml/dispatches" \
             -d '{"ref":"main","inputs":{"command":"loop"}}' || true
