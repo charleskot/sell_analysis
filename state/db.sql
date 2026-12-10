@@ -22262,29 +22262,29 @@ INSERT INTO "investment_metrics" VALUES('fotocasa_191179232',4.54,3.4,3.4,29.4,1
 INSERT INTO "investment_metrics" VALUES('habitaclia_e6b9db2f-93d2-41bd-8e93-65825def74ef',6.43,4.82,4.82,20.7,1134.0,211680.0,60.4,'{"gross_yield_score": 71.4, "price_per_m2_score": 63.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.4, "total": 60.4}','2026-11-30 14:56:02.046121');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e34b5032-8bf3-4973-871c-900c66bf02b6',4.4,3.3,3.3,30.3,1190.0,324800.0,29.9,'{"gross_yield_score": 38.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 29.9}','2026-12-08 19:45:14.077140');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2487cf9f-d193-4641-934a-9701248a5c5f',4.53,3.39,3.39,29.5,1246.0,330400.0,42.6,'{"gross_yield_score": 40.6, "price_per_m2_score": 46.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.8, "total": 42.6}','2026-11-06 04:53:42.517147');
-INSERT INTO "investment_metrics" VALUES('habitaclia_c3f42160-a5f6-409d-b61a-19f3925672f5',11.67,8.75,8.75,11.4,980.0,100800.0,84.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 97.5, "total": 84.8}','2026-12-10 16:51:05.821251');
+INSERT INTO "investment_metrics" VALUES('habitaclia_c3f42160-a5f6-409d-b61a-19f3925672f5',11.67,8.75,8.75,11.4,980.0,100800.0,84.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 97.5, "total": 84.8}','2026-12-10 20:53:05.546099');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e1c79b3c-b60c-4034-add2-8e383c1ce103',5.52,4.14,4.14,24.2,1386.0,301280.0,47.3,'{"gross_yield_score": 57.8, "price_per_m2_score": 35.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 32.8, "total": 47.3}','2026-12-08 19:45:14.112305');
 INSERT INTO "investment_metrics" VALUES('habitaclia_0e0bbf5c-b4b1-48f8-8d5b-5233ed39e5b5',4.37,3.28,3.28,30.5,1204.0,330400.0,38.5,'{"gross_yield_score": 37.4, "price_per_m2_score": 35.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 38.5}','2026-11-03 01:32:02.469024');
 INSERT INTO "investment_metrics" VALUES('habitaclia_17e363ea-49fe-4361-8eca-1e52db36b6d4',6.31,4.74,4.74,21.1,1827.0,347200.0,57.0,'{"gross_yield_score": 69.6, "price_per_m2_score": 52.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 44.8, "total": 57.0}','2026-10-28 20:48:15.684813');
-INSERT INTO "investment_metrics" VALUES('habitaclia_ca3b4119-05d1-400b-8c67-301ca8de55b3',4.26,3.2,3.2,31.3,1134.0,319200.0,35.7,'{"gross_yield_score": 35.2, "price_per_m2_score": 28.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.0, "total": 35.7}','2026-12-10 16:51:05.684269');
+INSERT INTO "investment_metrics" VALUES('habitaclia_ca3b4119-05d1-400b-8c67-301ca8de55b3',4.26,3.2,3.2,31.3,1134.0,319200.0,35.7,'{"gross_yield_score": 35.2, "price_per_m2_score": 28.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.0, "total": 35.7}','2026-12-10 20:53:05.471972');
 INSERT INTO "investment_metrics" VALUES('habitaclia_0c484089-3a9b-478b-8e88-07335e0107e9',5.39,4.04,4.04,24.8,1302.0,290080.0,45.0,'{"gross_yield_score": 55.8, "price_per_m2_score": 29.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.8, "total": 45.0}','2026-12-08 19:45:13.979959');
 INSERT INTO "investment_metrics" VALUES('habitaclia_de942595-8900-48b8-add6-cd25f7c30b94',4.53,3.39,3.39,29.5,1246.0,330400.0,42.6,'{"gross_yield_score": 40.6, "price_per_m2_score": 46.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.8, "total": 42.6}','2026-11-06 04:53:42.680777');
-INSERT INTO "investment_metrics" VALUES('habitaclia_735c039d-77d6-4899-8052-d35ce0acac29',4.47,3.35,3.35,29.8,1022.0,274400.0,30.5,'{"gross_yield_score": 39.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.0, "total": 30.5}','2026-12-10 16:51:05.742302');
+INSERT INTO "investment_metrics" VALUES('habitaclia_735c039d-77d6-4899-8052-d35ce0acac29',4.47,3.35,3.35,29.8,1022.0,274400.0,30.5,'{"gross_yield_score": 39.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.0, "total": 30.5}','2026-12-10 20:53:05.496833');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d2bf2cb6-17d1-4758-bd92-79424a561464',6.36,4.77,4.77,21.0,980.0,184800.0,60.1,'{"gross_yield_score": 70.4, "price_per_m2_score": 63.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 45.4, "total": 60.1}','2026-12-08 19:45:13.909488');
 INSERT INTO "investment_metrics" VALUES('habitaclia_ffea0576-396e-4c9f-9568-5273530d4f1f',6.31,4.74,4.74,21.1,1827.0,347200.0,60.4,'{"gross_yield_score": 69.6, "price_per_m2_score": 66.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 44.8, "total": 60.4}','2026-11-26 20:18:32.607543');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d190946e-6cb2-43ab-9b68-c96c377eb49d',8.6,6.45,6.45,15.5,1316.0,183576.96,80.8,'{"gross_yield_score": 96.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 71.8, "total": 80.8}','2026-12-10 16:51:05.515602');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d190946e-6cb2-43ab-9b68-c96c377eb49d',8.6,6.45,6.45,15.5,1316.0,183571.36,80.8,'{"gross_yield_score": 96.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 71.8, "total": 80.8}','2026-12-10 20:53:05.372346');
 INSERT INTO "investment_metrics" VALUES('habitaclia_094bf0ac-d939-439f-a223-b7d23eac40c3',4.28,3.21,3.21,31.2,994.0,278671.68,36.1,'{"gross_yield_score": 35.6, "price_per_m2_score": 29.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.2, "total": 36.1}','2026-11-19 15:52:20.328813');
-INSERT INTO "investment_metrics" VALUES('habitaclia_6c9ec49e-39f4-4043-a305-9c57d881878e',5.73,4.3,4.3,23.3,1652.0,346080.0,60.1,'{"gross_yield_score": 61.0, "price_per_m2_score": 80.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 60.1}','2026-12-10 16:51:06.035468');
-INSERT INTO "investment_metrics" VALUES('habitaclia_4ea05a78-d382-4541-b699-b8a47a12d947',6.99,5.24,5.24,19.1,1827.0,313600.0,73.3,'{"gross_yield_score": 79.9, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 53.6, "total": 73.3}','2026-12-10 16:51:05.992558');
+INSERT INTO "investment_metrics" VALUES('habitaclia_6c9ec49e-39f4-4043-a305-9c57d881878e',5.73,4.3,4.3,23.3,1652.0,346080.0,60.1,'{"gross_yield_score": 61.0, "price_per_m2_score": 80.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 60.1}','2026-12-10 20:53:05.671052');
+INSERT INTO "investment_metrics" VALUES('habitaclia_4ea05a78-d382-4541-b699-b8a47a12d947',6.99,5.24,5.24,19.1,1827.0,313600.0,73.3,'{"gross_yield_score": 79.9, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 53.6, "total": 73.3}','2026-12-10 20:53:05.645966');
 INSERT INTO "investment_metrics" VALUES('habitaclia_677ddb68-5048-477b-8b08-d1dc865e4dfe',4.58,3.44,3.44,29.1,1134.0,296800.0,43.1,'{"gross_yield_score": 41.6, "price_per_m2_score": 46.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.8, "total": 43.1}','2026-12-02 14:11:11.624540');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2d33a92a-4c5d-492b-bb7a-671b5c42e267',6.59,4.94,4.94,20.2,1778.0,323680.0,63.6,'{"gross_yield_score": 73.8, "price_per_m2_score": 71.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 48.8, "total": 63.6}','2026-11-16 14:08:01.335135');
 INSERT INTO "investment_metrics" VALUES('habitaclia_792e76c9-4499-497c-958a-4b5362b8ae5b',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-08 19:45:14.591638');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d4229da4-445a-4365-b9eb-b52c10901893',8.25,6.19,6.19,16.2,1925.0,280000.0,79.2,'{"gross_yield_score": 92.5, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 67.9, "total": 79.2}','2026-12-08 19:45:14.557489');
 INSERT INTO "investment_metrics" VALUES('habitaclia_44e98537-0ff5-4d6a-8e8d-701563a08fed',5.42,4.06,4.06,24.6,1330.0,294560.0,45.6,'{"gross_yield_score": 56.3, "price_per_m2_score": 31.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.2, "total": 45.6}','2026-12-08 19:45:14.042220');
-INSERT INTO "investment_metrics" VALUES('habitaclia_5ef4d47b-904f-4103-b0ac-43b2766dade3',5.13,3.85,3.85,26.0,1260.0,294560.0,41.3,'{"gross_yield_score": 51.9, "price_per_m2_score": 21.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.0, "total": 41.3}','2026-12-10 16:51:05.905338');
+INSERT INTO "investment_metrics" VALUES('habitaclia_5ef4d47b-904f-4103-b0ac-43b2766dade3',5.13,3.85,3.85,26.0,1260.0,294560.0,41.2,'{"gross_yield_score": 51.9, "price_per_m2_score": 21.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.0, "total": 41.2}','2026-12-10 20:53:05.595820');
 INSERT INTO "investment_metrics" VALUES('habitaclia_bca06f36-b630-4166-a008-2a423923d9e8',5.63,4.22,4.22,23.7,1414.0,301280.0,49.2,'{"gross_yield_score": 59.5, "price_per_m2_score": 39.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.4, "total": 49.2}','2026-12-02 08:32:51.333391');
 INSERT INTO "investment_metrics" VALUES('habitaclia_1742aefd-27fe-458e-a0e2-c17fbba34b13',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-08 19:45:13.945135');
-INSERT INTO "investment_metrics" VALUES('habitaclia_02f91d15-14d7-480b-b6ca-0abdd7ef4a9c',5.13,3.85,3.85,26.0,1260.0,294560.0,41.3,'{"gross_yield_score": 51.9, "price_per_m2_score": 21.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.0, "total": 41.3}','2026-12-10 16:51:05.868674');
+INSERT INTO "investment_metrics" VALUES('habitaclia_02f91d15-14d7-480b-b6ca-0abdd7ef4a9c',5.13,3.85,3.85,26.0,1260.0,294560.0,41.2,'{"gross_yield_score": 51.9, "price_per_m2_score": 21.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.0, "total": 41.2}','2026-12-10 20:53:05.571005');
 INSERT INTO "investment_metrics" VALUES('habitaclia_a2ca011c-e2ee-4d90-ba83-b8eb7fb21baf',6.36,4.77,4.77,21.0,1596.0,301280.0,57.9,'{"gross_yield_score": 70.4, "price_per_m2_score": 55.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 45.4, "total": 57.9}','2026-11-03 14:33:04.068559');
 INSERT INTO "investment_metrics" VALUES('habitaclia_5e6eb17c-a99a-41ed-af37-40387593791a',4.89,3.67,3.67,27.3,1050.0,257600.0,36.1,'{"gross_yield_score": 47.8, "price_per_m2_score": 8.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 23.4, "total": 36.1}','2026-10-27 15:03:38.345950');
 INSERT INTO "investment_metrics" VALUES('habitaclia_72fa6def-159f-4544-8344-f6554fa6ab72',5.11,3.84,3.84,26.1,1050.0,246400.0,48.6,'{"gross_yield_score": 51.7, "price_per_m2_score": 51.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.8, "total": 48.6}','2026-11-24 04:38:32.944489');
@@ -22294,8 +22294,8 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_22b85883-b5e0-48b6-9e8a-d556
 INSERT INTO "investment_metrics" VALUES('habitaclia_c64503fd-0dd6-42eb-83e9-3c017cb0baa3',4.98,3.73,3.73,26.8,1022.0,246400.0,48.5,'{"gross_yield_score": 49.6, "price_per_m2_score": 54.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.6, "total": 48.5}','2026-11-13 22:44:15.725937');
 INSERT INTO "investment_metrics" VALUES('habitaclia_cbc71f0b-d81d-4174-bb7e-a89ee46a6485',3.87,2.9,2.9,34.4,994.0,308000.0,32.5,'{"gross_yield_score": 27.4, "price_per_m2_score": 27.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 32.5}','2026-12-09 18:00:14.118536');
 INSERT INTO "investment_metrics" VALUES('habitaclia_5d67f676-3537-4d32-9d7d-eeccd2f51d55',5.43,4.07,4.07,24.6,1190.0,263200.0,53.4,'{"gross_yield_score": 56.4, "price_per_m2_score": 62.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.4, "total": 53.4}','2026-12-09 18:00:13.451701');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a7a0c76b-af33-40a3-9d17-ca9c2a0f6189',4.83,3.62,3.62,27.6,1064.0,264213.6,46.3,'{"gross_yield_score": 46.6, "price_per_m2_score": 51.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.4, "total": 46.3}','2026-12-10 16:51:13.913281');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d85da9aa-8778-4a47-9056-9984c5036cf8',5.59,4.19,4.19,23.9,1274.0,273499.52,58.0,'{"gross_yield_score": 58.8, "price_per_m2_score": 76.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 33.8, "total": 58.0}','2026-12-10 16:51:13.877446');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a7a0c76b-af33-40a3-9d17-ca9c2a0f6189',4.83,3.62,3.62,27.6,1064.0,264206.88,46.3,'{"gross_yield_score": 46.6, "price_per_m2_score": 51.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.4, "total": 46.3}','2026-12-10 20:53:10.908772');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d85da9aa-8778-4a47-9056-9984c5036cf8',5.59,4.19,4.19,23.9,1274.0,273509.6,57.9,'{"gross_yield_score": 58.8, "price_per_m2_score": 75.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 33.8, "total": 57.9}','2026-12-10 20:53:10.883805');
 INSERT INTO "investment_metrics" VALUES('habitaclia_fceb8b16-347a-4452-af62-ebe570f60827',6.07,4.56,4.56,22.0,1106.0,218516.48,63.8,'{"gross_yield_score": 66.1, "price_per_m2_score": 86.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 41.2, "total": 63.8}','2026-12-09 18:00:13.372038');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e8889648-e332-4891-9821-dc152d619378',6.41,4.81,4.81,20.8,1274.0,238560.0,66.6,'{"gross_yield_score": 71.2, "price_per_m2_score": 88.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.2, "total": 66.6}','2026-12-05 06:29:26.682335');
 INSERT INTO "investment_metrics" VALUES('habitaclia_80ceea3d-3cc4-4621-9a7f-7a5bc810ad91',9.16,6.87,6.87,14.6,1624.0,212800.0,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.0, "total": 82.8}','2026-12-02 14:11:16.406772');
@@ -24012,8 +24012,8 @@ INSERT INTO "investment_metrics" VALUES('fotocasa_190968772',4.45,3.33,3.33,30.0
 INSERT INTO "investment_metrics" VALUES('fotocasa_190968951',5.9,4.42,4.42,22.6,936.0,190400.0,63.9,'{"gross_yield_score": 63.5, "price_per_m2_score": 91.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.4, "total": 63.9}','2026-10-27 21:03:52.265141');
 INSERT INTO "investment_metrics" VALUES('fotocasa_190968965',4.34,3.25,3.25,30.7,972.0,268800.0,41.9,'{"gross_yield_score": 36.8, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 41.9}','2026-10-27 21:03:52.281813');
 INSERT INTO "investment_metrics" VALUES('fotocasa_190969331',4.45,3.33,3.33,30.0,1116.0,301280.0,42.5,'{"gross_yield_score": 39.0, "price_per_m2_score": 48.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.6, "total": 42.5}','2026-10-27 21:03:52.301409');
-INSERT INTO "investment_metrics" VALUES('habitaclia_e828653d-5340-4e15-9f27-a832c7d71caa',3.79,2.84,2.84,35.2,1022.0,323680.0,31.3,'{"gross_yield_score": 25.8, "price_per_m2_score": 25.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 31.3}','2026-12-10 16:51:13.741529');
-INSERT INTO "investment_metrics" VALUES('habitaclia_2401598f-d633-4d77-9196-6898f72f0a01',9.16,6.87,6.87,14.6,1624.0,212800.0,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.0, "total": 82.8}','2026-12-10 16:51:13.705789');
+INSERT INTO "investment_metrics" VALUES('habitaclia_e828653d-5340-4e15-9f27-a832c7d71caa',3.79,2.84,2.84,35.2,1022.0,323680.0,31.3,'{"gross_yield_score": 25.8, "price_per_m2_score": 25.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 31.3}','2026-12-10 20:53:10.789273');
+INSERT INTO "investment_metrics" VALUES('habitaclia_2401598f-d633-4d77-9196-6898f72f0a01',9.16,6.87,6.87,14.6,1624.0,212800.0,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.0, "total": 82.8}','2026-12-10 20:53:10.764378');
 INSERT INTO "investment_metrics" VALUES('habitaclia_ea24fdc4-b469-4c89-8cd9-1269d2e10e79',5.31,3.98,3.98,25.1,1065.0,240800.0,45.8,'{"gross_yield_score": 54.6, "price_per_m2_score": 35.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.6, "total": 45.8}','2026-11-19 22:15:18.320366');
 INSERT INTO "investment_metrics" VALUES('habitaclia_88974ee2-5716-4b2c-b8f5-5c544438f30c',4.85,3.64,3.64,27.5,1087.5,268800.0,39.1,'{"gross_yield_score": 47.0, "price_per_m2_score": 21.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.8, "total": 39.1}','2026-11-12 22:20:25.486986');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4faec54f-5795-4cb8-b67e-9e7e1f7822ce',4.3,3.23,3.23,31.0,1189.0,331520.0,29.1,'{"gross_yield_score": 36.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.6, "total": 29.1}','2026-12-10 11:18:55.246469');
@@ -24620,7 +24620,7 @@ INSERT INTO "investment_metrics" VALUES('fotocasa_191110798',4.4,3.3,3.3,30.3,11
 INSERT INTO "investment_metrics" VALUES('fotocasa_191055252',4.34,3.25,3.25,30.7,972.0,268800.0,41.9,'{"gross_yield_score": 36.8, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 41.9}','2026-10-28 23:25:01.192746');
 INSERT INTO "investment_metrics" VALUES('fotocasa_190931977',4.77,3.58,3.58,28.0,1188.0,299040.0,48.6,'{"gross_yield_score": 45.4, "price_per_m2_score": 62.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.6, "total": 48.6}','2026-10-28 23:25:01.210926');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191054568',4.34,3.25,3.25,30.7,972.0,268800.0,40.3,'{"gross_yield_score": 36.8, "price_per_m2_score": 43.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 40.3}','2026-10-28 23:25:01.229385');
-INSERT INTO "investment_metrics" VALUES('habitaclia_7685154a-8c4b-4983-9c89-58c2c9748232',4.39,3.3,3.3,30.3,1288.0,351680.0,29.8,'{"gross_yield_score": 37.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 29.8}','2026-12-10 16:51:05.778748');
+INSERT INTO "investment_metrics" VALUES('habitaclia_7685154a-8c4b-4983-9c89-58c2c9748232',4.39,3.3,3.3,30.3,1288.0,351680.0,29.8,'{"gross_yield_score": 37.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 29.8}','2026-12-10 20:53:05.521416');
 INSERT INTO "investment_metrics" VALUES('habitaclia_6047e8f8-45ae-4181-b40f-f6c4de6d2e0f',5.96,4.47,4.47,22.4,1152.0,231840.0,61.7,'{"gross_yield_score": 64.4, "price_per_m2_score": 81.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 61.7}','2026-12-03 10:35:10.681297');
 INSERT INTO "investment_metrics" VALUES('habitaclia_9f1abfd7-9bd7-4a7a-a8b6-f8334085ed0a',6.38,4.79,4.79,20.9,1305.0,245280.0,57.6,'{"gross_yield_score": 70.7, "price_per_m2_score": 53.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 45.8, "total": 57.6}','2026-10-30 15:23:32.920887');
 INSERT INTO "investment_metrics" VALUES('habitaclia_6c899b24-67e0-4102-b019-c2e97669a900',5.69,4.27,4.27,23.4,980.0,206640.0,60.3,'{"gross_yield_score": 60.4, "price_per_m2_score": 82.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 35.4, "total": 60.3}','2026-12-09 18:01:15.151061');
@@ -24916,7 +24916,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_5781004385201',3.23,2.43,2.4
 INSERT INTO "investment_metrics" VALUES('habitaclia_45773000009641',7.01,5.26,5.26,19.0,609.0,104283.2,73.4,'{"gross_yield_score": 80.1, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 53.9, "total": 73.4}','2026-10-30 08:18:03.182072');
 INSERT INTO "investment_metrics" VALUES('habitaclia_739004431823',5.73,4.3,4.3,23.3,962.5,201600.0,42.8,'{"gross_yield_score": 61.0, "price_per_m2_score": 11.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 42.8}','2026-11-26 12:13:59.433778');
 INSERT INTO "investment_metrics" VALUES('habitaclia_44429000000175',1.34,1.01,1.01,99.4,532.0,476000.0,16.9,'{"gross_yield_score": 4.5, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 3.4, "total": 16.9}','2026-10-29 16:30:45.214901');
-INSERT INTO "investment_metrics" VALUES('habitaclia_2250fe0f-40d4-4497-8e5d-9112d8396790',5.73,4.3,4.3,23.3,1652.0,346080.0,60.1,'{"gross_yield_score": 61.0, "price_per_m2_score": 80.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 60.1}','2026-12-10 16:51:05.438921');
+INSERT INTO "investment_metrics" VALUES('habitaclia_2250fe0f-40d4-4497-8e5d-9112d8396790',5.73,4.3,4.3,23.3,1652.0,346080.0,60.1,'{"gross_yield_score": 61.0, "price_per_m2_score": 80.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 60.1}','2026-12-10 20:53:05.323013');
 INSERT INTO "investment_metrics" VALUES('habitaclia_55812dca-7bb3-45d9-8ae0-d248693eb53a',5.18,3.88,3.88,25.7,1160.0,268800.0,44.5,'{"gross_yield_score": 52.7, "price_per_m2_score": 33.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.6, "total": 44.5}','2026-11-12 22:20:25.440714');
 INSERT INTO "investment_metrics" VALUES('habitaclia_af212f5d-c00d-4c0c-a9de-f3842df43336',4.59,3.45,3.45,29.0,1278.0,333760.0,43.8,'{"gross_yield_score": 41.8, "price_per_m2_score": 49.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.0, "total": 43.8}','2026-12-10 16:52:18.315453');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e7b36fcd-3d2e-4f9b-bcfc-d3bec7b72d19',5.93,4.45,4.45,22.5,1656.0,334880.0,52.3,'{"gross_yield_score": 63.9, "price_per_m2_score": 44.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.0, "total": 52.3}','2026-12-07 22:10:50.055073');
@@ -25323,7 +25323,7 @@ INSERT INTO "investment_metrics" VALUES('idealista_112951575',6.51,4.88,4.88,20.
 INSERT INTO "investment_metrics" VALUES('idealista_112951407',6.39,4.79,4.79,20.9,1609.5,302400.0,62.4,'{"gross_yield_score": 70.8, "price_per_m2_score": 72.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 45.8, "total": 62.4}','2026-10-30 13:28:11.911395');
 INSERT INTO "investment_metrics" VALUES('idealista_112951846',4.95,3.71,3.71,27.0,1200.0,291200.0,47.2,'{"gross_yield_score": 49.0, "price_per_m2_score": 50.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.2, "total": 47.2}','2026-12-03 10:53:48.572095');
 INSERT INTO "investment_metrics" VALUES('idealista_112951254',4.82,3.61,3.61,27.7,1348.5,335888.0,38.3,'{"gross_yield_score": 46.4, "price_per_m2_score": 19.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.2, "total": 38.3}','2026-10-30 13:28:11.973246');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b6eaae7b-8913-460a-ac10-a07130c117c0',5.42,4.06,4.06,24.6,1330.0,294560.0,45.6,'{"gross_yield_score": 56.3, "price_per_m2_score": 31.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.2, "total": 45.6}','2026-12-10 16:51:05.401143');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b6eaae7b-8913-460a-ac10-a07130c117c0',5.42,4.06,4.06,24.6,1330.0,294560.0,45.5,'{"gross_yield_score": 56.3, "price_per_m2_score": 30.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.2, "total": 45.5}','2026-12-10 20:53:05.298352');
 INSERT INTO "investment_metrics" VALUES('idealista_112951931',4.56,3.42,3.42,29.2,1170.0,308000.0,36.5,'{"gross_yield_score": 41.2, "price_per_m2_score": 21.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.4, "total": 36.5}','2026-10-30 14:59:03.846019');
 INSERT INTO "investment_metrics" VALUES('idealista_112952930',4.53,3.4,3.4,29.4,1224.0,324080.0,49.5,'{"gross_yield_score": 40.6, "price_per_m2_score": 74.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.0, "total": 49.5}','2026-10-30 14:59:03.877616');
 INSERT INTO "investment_metrics" VALUES('idealista_112920177',7.07,5.3,5.3,18.9,1029.5,174720.0,66.5,'{"gross_yield_score": 80.7, "price_per_m2_score": 71.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 54.5, "total": 66.5}','2026-10-30 14:59:03.905853');
@@ -25634,15 +25634,15 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_30106000001008',3.76,2.82,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_8a475308-7e9f-4562-9ba2-950ce1024389',4.75,3.57,3.57,28.0,1193.5,301280.0,38.1,'{"gross_yield_score": 45.0, "price_per_m2_score": 20.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.4, "total": 38.1}','2026-11-02 13:37:23.177278');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2eb22c77-6645-4857-9852-dfaf31c83192',4.69,3.52,3.52,28.4,1116.0,285600.0,39.8,'{"gross_yield_score": 43.8, "price_per_m2_score": 29.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.4, "total": 39.8}','2026-12-10 16:54:13.423045');
 INSERT INTO "investment_metrics" VALUES('habitaclia_6e70d2d2-1490-4938-8ec4-f16a69885ac1',5.62,4.22,4.22,23.7,1548.0,330400.0,52.6,'{"gross_yield_score": 59.3, "price_per_m2_score": 53.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.4, "total": 52.6}','2026-12-10 16:54:41.452904');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a3a574a0-39ad-49d1-8a7e-8d340b4e6f08',4.3,3.23,3.23,31.0,924.0,257600.0,29.1,'{"gross_yield_score": 36.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.6, "total": 29.1}','2026-12-10 16:51:05.477116');
-INSERT INTO "investment_metrics" VALUES('habitaclia_8e626c55-3e50-4ddb-92f0-6d422bca4ad2',4.4,3.3,3.3,30.3,882.0,240800.0,29.9,'{"gross_yield_score": 38.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 29.9}','2026-12-10 16:51:05.646241');
-INSERT INTO "investment_metrics" VALUES('habitaclia_5af1045e-ba02-4e9d-9ead-50b9a4a8149f',4.76,3.57,3.57,28.0,840.0,211680.0,45.6,'{"gross_yield_score": 45.2, "price_per_m2_score": 50.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.4, "total": 45.6}','2026-12-10 16:51:05.946138');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a3a574a0-39ad-49d1-8a7e-8d340b4e6f08',4.3,3.23,3.23,31.0,924.0,257600.0,29.1,'{"gross_yield_score": 36.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.6, "total": 29.1}','2026-12-10 20:53:05.347620');
+INSERT INTO "investment_metrics" VALUES('habitaclia_8e626c55-3e50-4ddb-92f0-6d422bca4ad2',4.4,3.3,3.3,30.3,882.0,240800.0,29.9,'{"gross_yield_score": 38.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 29.9}','2026-12-10 20:53:05.446494');
+INSERT INTO "investment_metrics" VALUES('habitaclia_5af1045e-ba02-4e9d-9ead-50b9a4a8149f',4.76,3.57,3.57,28.0,840.0,211680.0,45.6,'{"gross_yield_score": 45.2, "price_per_m2_score": 50.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.4, "total": 45.6}','2026-12-10 20:53:05.620821');
 INSERT INTO "investment_metrics" VALUES('habitaclia_6d13d1c2-3e23-4f4f-aab1-7ef6f8801e57',5.45,4.09,4.09,24.4,840.0,184800.0,44.2,'{"gross_yield_score": 56.8, "price_per_m2_score": 24.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.8, "total": 44.2}','2026-11-03 01:32:02.411293');
-INSERT INTO "investment_metrics" VALUES('habitaclia_49ee2d0d-0a1e-49bc-a1f1-c4ccc533d114',3.92,2.94,2.94,34.1,910.0,278880.0,27.2,'{"gross_yield_score": 28.4, "price_per_m2_score": 5.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 27.2}','2026-12-10 16:51:13.667130');
+INSERT INTO "investment_metrics" VALUES('habitaclia_49ee2d0d-0a1e-49bc-a1f1-c4ccc533d114',3.92,2.94,2.94,34.1,910.0,278880.0,27.2,'{"gross_yield_score": 28.4, "price_per_m2_score": 5.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 27.2}','2026-12-10 20:53:10.739373');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e43e7ff9-7bb5-4937-ba06-3a1c811e5a97',4.41,3.31,3.31,30.2,952.0,258876.8,35.0,'{"gross_yield_score": 38.2, "price_per_m2_score": 20.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.2, "total": 35.0}','2026-11-16 18:15:47.465740');
 INSERT INTO "investment_metrics" VALUES('habitaclia_90238e10-5643-4e99-89de-f76fe6db943f',3.81,2.85,2.85,35.0,952.0,300160.0,25.1,'{"gross_yield_score": 26.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 25.1}','2026-11-04 18:28:11.081031');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b64f11ff-e457-46a3-98d4-688d8bcd8db3',4.27,3.2,3.2,31.2,896.0,252000.0,41.0,'{"gross_yield_score": 35.4, "price_per_m2_score": 48.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.0, "total": 41.0}','2026-12-10 16:51:13.777590');
-INSERT INTO "investment_metrics" VALUES('habitaclia_9c448890-1241-4d52-a827-e969e4bfc05e',4.48,3.36,3.36,29.8,924.0,247627.52,39.4,'{"gross_yield_score": 39.6, "price_per_m2_score": 35.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.2, "total": 39.4}','2026-12-10 16:51:13.826603');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b64f11ff-e457-46a3-98d4-688d8bcd8db3',4.27,3.2,3.2,31.2,896.0,252000.0,41.0,'{"gross_yield_score": 35.4, "price_per_m2_score": 48.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.0, "total": 41.0}','2026-12-10 20:53:10.814220');
+INSERT INTO "investment_metrics" VALUES('habitaclia_9c448890-1241-4d52-a827-e969e4bfc05e',4.48,3.36,3.36,29.8,924.0,247637.6,39.4,'{"gross_yield_score": 39.6, "price_per_m2_score": 35.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.2, "total": 39.4}','2026-12-10 20:53:10.840582');
 INSERT INTO "investment_metrics" VALUES('habitaclia_a8572959-1b0c-4b70-acc3-97a254771730',4.33,3.25,3.25,30.8,910.0,252000.0,42.0,'{"gross_yield_score": 36.6, "price_per_m2_score": 50.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 42.0}','2026-12-09 18:00:13.398820');
 INSERT INTO "investment_metrics" VALUES('habitaclia_1e152ec2-896e-44c4-a8d7-76f45f4aa9a9',3.9,2.93,2.93,34.2,896.0,275408.0,33.1,'{"gross_yield_score": 28.0, "price_per_m2_score": 29.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 33.1}','2026-12-09 18:00:13.425218');
 INSERT INTO "investment_metrics" VALUES('habitaclia_02822e8c-0a51-42db-942f-a17dd3bae57c',3.27,2.45,2.45,40.8,910.0,333760.0,21.2,'{"gross_yield_score": 15.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.2, "total": 21.2}','2026-11-30 15:28:47.779363');
@@ -28911,7 +28911,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_4138004443650',5.03,3.77,3.7
 INSERT INTO "investment_metrics" VALUES('habitaclia_44250000008577',4.16,3.12,3.12,32.1,1280.0,369600.0,35.2,'{"gross_yield_score": 33.2, "price_per_m2_score": 29.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.4, "total": 35.2}','2026-11-04 18:53:47.740703');
 INSERT INTO "investment_metrics" VALUES('habitaclia_54539000001780',3.41,2.56,2.56,39.1,1270.5,446880.0,34.7,'{"gross_yield_score": 18.2, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.5, "total": 34.7}','2026-11-04 18:53:47.770512');
 INSERT INTO "investment_metrics" VALUES('habitaclia_30303000039061',4.63,3.47,3.47,28.8,1326.0,343840.0,51.2,'{"gross_yield_score": 42.6, "price_per_m2_score": 77.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.4, "total": 51.2}','2026-11-04 18:53:47.834909');
-INSERT INTO "investment_metrics" VALUES('habitaclia_43eba715-f65b-442d-826d-93e1eec2eedb',3.89,2.92,2.92,34.3,980.0,302400.0,25.7,'{"gross_yield_score": 27.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 25.7}','2026-12-10 16:51:05.354401');
+INSERT INTO "investment_metrics" VALUES('habitaclia_43eba715-f65b-442d-826d-93e1eec2eedb',3.89,2.92,2.92,34.3,980.0,302400.0,25.7,'{"gross_yield_score": 27.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 25.7}','2026-12-10 20:53:05.273468');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4e8d5277-b31a-4fba-8533-2fc89d7b1ba9',5.9,4.43,4.43,22.6,1274.0,258944.0,64.6,'{"gross_yield_score": 63.5, "price_per_m2_score": 93.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.6, "total": 64.6}','2026-11-16 18:15:47.356677');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2253ab60-961a-409a-9837-c2d441479176',4.49,3.37,3.37,29.7,960.0,256480.0,34.0,'{"gross_yield_score": 39.8, "price_per_m2_score": 13.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 34.0}','2026-12-04 19:12:02.651961');
 INSERT INTO "investment_metrics" VALUES('habitaclia_c0ce696a-88eb-4847-804f-b696a81773f4',4.38,3.28,3.28,30.4,960.0,263088.0,32.0,'{"gross_yield_score": 37.6, "price_per_m2_score": 9.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 32.0}','2026-11-16 13:49:11.006655');
@@ -29952,7 +29952,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_29911000000240',2.96,2.22,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_4329002426374',8.84,6.63,6.63,15.1,975.0,132361.6,81.9,'{"gross_yield_score": 98.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 74.5, "total": 81.9}','2026-11-06 18:17:03.419601');
 INSERT INTO "investment_metrics" VALUES('habitaclia_3739002205543',5.39,4.04,4.04,24.8,744.0,165760.0,53.8,'{"gross_yield_score": 55.8, "price_per_m2_score": 64.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.8, "total": 53.8}','2026-11-07 09:23:17.233364');
 INSERT INTO "investment_metrics" VALUES('habitaclia_12687004429002',3.61,2.71,2.71,36.9,667.0,221760.0,31.3,'{"gross_yield_score": 22.2, "price_per_m2_score": 30.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.0, "total": 31.3}','2026-11-06 18:17:03.456830');
-INSERT INTO "investment_metrics" VALUES('habitaclia_29f711be-b02c-4084-b8f8-379e75341955',3.85,2.88,2.88,34.7,840.0,262080.0,25.4,'{"gross_yield_score": 27.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.6, "total": 25.4}','2026-12-10 16:51:13.631919');
+INSERT INTO "investment_metrics" VALUES('habitaclia_29f711be-b02c-4084-b8f8-379e75341955',3.85,2.88,2.88,34.7,840.0,262080.0,25.4,'{"gross_yield_score": 27.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.6, "total": 25.4}','2026-12-10 20:53:10.714606');
 INSERT INTO "investment_metrics" VALUES('habitaclia_9a73d565-8ce9-475b-b01b-6f051ac4bc4a',4.3,3.22,3.22,31.0,1102.0,307712.16,31.5,'{"gross_yield_score": 36.0, "price_per_m2_score": 10.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.4, "total": 31.5}','2026-12-10 16:51:52.572659');
 INSERT INTO "investment_metrics" VALUES('habitaclia_81aa3364-0b2b-404c-9c46-2de8971180be',4.19,3.14,3.14,31.8,1131.0,323680.0,28.1,'{"gross_yield_score": 33.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.8, "total": 28.1}','2026-11-11 09:16:34.957170');
 INSERT INTO "investment_metrics" VALUES('habitaclia_22483e92-2ea6-4e0f-a745-fe0d605ff889',7.81,5.85,5.85,17.1,1821.2,280000.0,74.1,'{"gross_yield_score": 88.1, "price_per_m2_score": 88.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 62.7, "total": 74.1}','2026-11-24 13:22:58.325820');
@@ -30092,7 +30092,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_54539000001838',3.88,2.91,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_47738000004317',2.71,2.03,2.03,49.3,1008.0,446880.0,19.6,'{"gross_yield_score": 9.0, "price_per_m2_score": 2.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 6.8, "total": 19.6}','2026-11-06 23:17:20.386673');
 INSERT INTO "investment_metrics" VALUES('idealista_113014931',5.89,4.42,4.42,22.6,1022.0,208320.0,53.8,'{"gross_yield_score": 63.3, "price_per_m2_score": 51.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.4, "total": 53.8}','2026-11-07 06:34:46.183785');
 INSERT INTO "investment_metrics" VALUES('idealista_113014968',5.4,4.05,4.05,24.7,1260.0,280000.0,46.0,'{"gross_yield_score": 56.0, "price_per_m2_score": 33.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.0, "total": 46.0}','2026-11-07 06:34:46.162917');
-INSERT INTO "investment_metrics" VALUES('habitaclia_fd29eb58-3c11-4226-86a0-a24b51cef8ad',6.86,5.14,5.14,19.4,1274.0,222880.0,72.5,'{"gross_yield_score": 77.9, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 52.1, "total": 72.5}','2026-12-10 16:51:05.310552');
+INSERT INTO "investment_metrics" VALUES('habitaclia_fd29eb58-3c11-4226-86a0-a24b51cef8ad',6.86,5.14,5.14,19.4,1274.0,222880.0,72.5,'{"gross_yield_score": 77.9, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 52.1, "total": 72.5}','2026-12-10 20:53:05.248698');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e923e52e-adf9-4937-a7fc-33ae193f227f',4.0,3.0,3.0,33.3,990.0,296800.0,26.5,'{"gross_yield_score": 30.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 26.5}','2026-11-19 15:52:39.599065');
 INSERT INTO "investment_metrics" VALUES('habitaclia_ab08ca36-cc8c-4d5c-8209-48d7d024d06e',4.31,3.23,3.23,30.9,945.0,263200.0,29.1,'{"gross_yield_score": 36.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.6, "total": 29.1}','2026-12-10 11:17:37.940416');
 INSERT INTO "investment_metrics" VALUES('habitaclia_88bca611-144e-4ed2-9549-aedae507a683',4.0,3.0,3.0,33.3,990.0,296800.0,26.5,'{"gross_yield_score": 30.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 26.5}','2026-11-19 15:52:39.666493');
@@ -30717,7 +30717,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_16575004405107',10.29,7.71,7
 INSERT INTO "investment_metrics" VALUES('habitaclia_8478003872715',11.01,8.26,8.26,12.1,914.5,99680.0,84.3,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 92.6, "total": 84.3}','2026-11-08 20:28:57.997566');
 INSERT INTO "investment_metrics" VALUES('habitaclia_37637000041794',6.92,5.19,5.19,19.3,840.0,145600.0,72.0,'{"gross_yield_score": 78.8, "price_per_m2_score": 96.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 52.9, "total": 72.0}','2026-11-08 20:28:58.051265');
 INSERT INTO "investment_metrics" VALUES('habitaclia_5329004360112',8.6,6.45,6.45,15.5,2608.65,364000.0,80.8,'{"gross_yield_score": 96.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 71.8, "total": 80.8}','2026-11-08 20:28:58.084763');
-INSERT INTO "investment_metrics" VALUES('habitaclia_179dc548-312d-42d0-b2c8-aa40401ce90e',8.17,6.12,6.12,16.3,1925.0,282889.6,78.8,'{"gross_yield_score": 91.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 66.8, "total": 78.8}','2026-12-10 16:51:05.268058');
+INSERT INTO "investment_metrics" VALUES('habitaclia_179dc548-312d-42d0-b2c8-aa40401ce90e',8.17,6.12,6.12,16.3,1925.0,282889.6,78.8,'{"gross_yield_score": 91.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 66.8, "total": 78.8}','2026-12-10 20:53:05.221459');
 INSERT INTO "investment_metrics" VALUES('habitaclia_48fc827e-7258-48e8-a37d-c0c970d059d6',5.29,3.97,3.97,25.2,1392.0,315840.0,41.8,'{"gross_yield_score": 54.4, "price_per_m2_score": 19.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.4, "total": 41.8}','2026-11-11 09:16:34.891595');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191341560',5.11,3.83,3.83,26.1,1044.0,245280.0,43.9,'{"gross_yield_score": 51.7, "price_per_m2_score": 32.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.6, "total": 43.9}','2026-11-08 21:48:19.868535');
 INSERT INTO "investment_metrics" VALUES('idealista_112959663',4.17,3.12,3.12,32.0,1162.5,334880.0,29.1,'{"gross_yield_score": 33.4, "price_per_m2_score": 4.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.4, "total": 29.1}','2026-11-16 08:26:35.341064');
@@ -33112,7 +33112,7 @@ INSERT INTO "investment_metrics" VALUES('solvia_197202',6.21,4.66,4.66,21.5,841.
 INSERT INTO "investment_metrics" VALUES('solvia_177977',5.13,3.85,3.85,26.0,623.0,145600.0,48.4,'{"gross_yield_score": 51.9, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.0, "total": 48.4}','2026-11-10 20:43:31.611728');
 INSERT INTO "investment_metrics" VALUES('solvia_225205',4.52,3.39,3.39,29.5,544.0,144480.0,30.9,'{"gross_yield_score": 40.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.8, "total": 30.9}','2026-11-10 20:43:31.635203');
 INSERT INTO "investment_metrics" VALUES('solvia_146256',5.44,4.08,4.08,24.5,609.5,134400.0,53.7,'{"gross_yield_score": 56.6, "price_per_m2_score": 62.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.6, "total": 53.7}','2026-11-10 20:43:31.660579');
-INSERT INTO "investment_metrics" VALUES('habitaclia_9d94896e-8569-46fc-97a4-7fb4bd7aeb22',5.3,3.98,3.98,25.1,1470.0,332640.0,43.8,'{"gross_yield_score": 54.5, "price_per_m2_score": 27.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.6, "total": 43.8}','2026-12-10 16:51:05.231677');
+INSERT INTO "investment_metrics" VALUES('habitaclia_9d94896e-8569-46fc-97a4-7fb4bd7aeb22',5.43,4.07,4.07,24.6,1470.0,324800.0,45.7,'{"gross_yield_score": 56.4, "price_per_m2_score": 31.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.4, "total": 45.7}','2026-12-10 20:53:05.179126');
 INSERT INTO "investment_metrics" VALUES('habitaclia_1bd4016e-3441-4d9d-a04c-940057e41e47',4.34,3.25,3.25,30.7,1134.0,313600.0,35.0,'{"gross_yield_score": 36.8, "price_per_m2_score": 22.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 35.0}','2026-11-25 10:07:46.615135');
 INSERT INTO "investment_metrics" VALUES('habitaclia_344d3641-d10f-4806-9593-f98f6b3256ca',4.0,3.0,3.0,33.3,990.0,296800.0,26.5,'{"gross_yield_score": 30.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 26.5}','2026-11-19 15:52:39.484886');
 INSERT INTO "investment_metrics" VALUES('pisos_69211321443_516553',6.01,4.51,4.51,22.2,1261.5,252000.0,58.2,'{"gross_yield_score": 65.1, "price_per_m2_score": 65.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.2, "total": 58.2}','2026-12-10 16:57:25.847112');
@@ -33581,7 +33581,7 @@ INSERT INTO "investment_metrics" VALUES('pisos_64238175878_103700',4.68,3.51,3.5
 INSERT INTO "investment_metrics" VALUES('pisos_69204921519_106100',5.64,4.23,4.23,23.6,1131.5,240800.0,58.6,'{"gross_yield_score": 59.6, "price_per_m2_score": 57.0, "location_score": 50.0, "condition_score": 100.0, "roi_score": 34.6, "total": 58.6}','2026-11-15 04:46:20.176020');
 INSERT INTO "investment_metrics" VALUES('pisos_69255496763_103700',6.2,4.65,4.65,21.5,2314.5,448000.0,64.9,'{"gross_yield_score": 68.0, "price_per_m2_score": 87.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.0, "total": 64.9}','2026-12-10 16:57:40.126482');
 INSERT INTO "investment_metrics" VALUES('pisos_69174516627_106100',4.76,3.57,3.57,28.0,768.0,193760.0,44.3,'{"gross_yield_score": 45.2, "price_per_m2_score": 57.4, "location_score": 50.0, "condition_score": 20.0, "roi_score": 21.4, "total": 44.3}','2026-12-07 12:48:52.201851');
-INSERT INTO "investment_metrics" VALUES('habitaclia_c3c32ecd-8443-4aff-b0a5-13589d833065',5.64,4.23,4.23,23.6,1400.0,297920.0,49.2,'{"gross_yield_score": 59.6, "price_per_m2_score": 39.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.6, "total": 49.2}','2026-12-10 16:51:05.183366');
+INSERT INTO "investment_metrics" VALUES('habitaclia_c3c32ecd-8443-4aff-b0a5-13589d833065',5.64,4.23,4.23,23.6,1400.0,297920.0,49.2,'{"gross_yield_score": 59.6, "price_per_m2_score": 39.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.6, "total": 49.2}','2026-12-10 20:53:05.154615');
 INSERT INTO "investment_metrics" VALUES('habitaclia_a51e502b-a69d-4bc6-b182-1e3a4e5aa0c9',5.14,3.86,3.86,25.9,1440.0,336000.0,50.1,'{"gross_yield_score": 52.1, "price_per_m2_score": 56.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.2, "total": 50.1}','2026-12-04 19:12:02.479436');
 INSERT INTO "investment_metrics" VALUES('habitaclia_dfb183be-5548-4a68-a897-34908efc83eb',4.38,3.28,3.28,30.4,960.0,263088.0,36.7,'{"gross_yield_score": 37.6, "price_per_m2_score": 28.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 36.7}','2026-11-16 13:49:10.572312');
 INSERT INTO "investment_metrics" VALUES('habitaclia_34be03a0-a0f8-4e5e-b5c1-bb8af9888d42',5.06,3.79,3.79,26.4,1392.0,330400.0,44.1,'{"gross_yield_score": 50.9, "price_per_m2_score": 34.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.8, "total": 44.1}','2026-12-04 19:12:02.503973');
@@ -34262,8 +34262,8 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_23252000005487',4.04,3.03,3.
 INSERT INTO "investment_metrics" VALUES('pisos_69179528996_100500',4.5,3.38,3.38,29.6,1260.0,336000.0,38.1,'{"gross_yield_score": 40.0, "price_per_m2_score": 41.4, "location_score": 50.0, "condition_score": 20.0, "roi_score": 17.6, "total": 38.1}','2026-12-10 11:05:28.649398');
 INSERT INTO "investment_metrics" VALUES('pisos_69183495943_100500',3.47,2.6,2.6,38.5,1404.0,485880.0,30.7,'{"gross_yield_score": 19.4, "price_per_m2_score": 44.0, "location_score": 50.0, "condition_score": 20.0, "roi_score": 8.7, "total": 30.7}','2026-11-13 12:57:55.037247');
 INSERT INTO "investment_metrics" VALUES('pisos_68369325675_100500',13.29,9.96,9.96,10.0,1116.0,100800.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-11-13 12:57:55.057311');
-INSERT INTO "investment_metrics" VALUES('habitaclia_dcce3d37-3e8b-49dc-9535-a2d8ecc75743',4.8,3.6,3.6,27.8,1120.0,280000.0,46.4,'{"gross_yield_score": 46.0, "price_per_m2_score": 52.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.0, "total": 46.4}','2026-12-10 16:51:05.109367');
-INSERT INTO "investment_metrics" VALUES('habitaclia_6022342e-349a-4dd1-9972-bc4b8815bb85',4.34,3.25,3.25,30.7,1162.0,321485.92,37.2,'{"gross_yield_score": 36.8, "price_per_m2_score": 31.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 37.2}','2026-12-10 16:51:05.145009');
+INSERT INTO "investment_metrics" VALUES('habitaclia_dcce3d37-3e8b-49dc-9535-a2d8ecc75743',4.8,3.6,3.6,27.8,1120.0,280000.0,46.4,'{"gross_yield_score": 46.0, "price_per_m2_score": 52.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.0, "total": 46.4}','2026-12-10 20:53:05.104591');
+INSERT INTO "investment_metrics" VALUES('habitaclia_6022342e-349a-4dd1-9972-bc4b8815bb85',4.34,3.25,3.25,30.7,1162.0,321489.28,37.2,'{"gross_yield_score": 36.8, "price_per_m2_score": 31.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 37.2}','2026-12-10 20:53:05.129643');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2a50455f-9632-4158-a416-504c9d8ef0be',4.64,3.48,3.48,28.7,975.0,252000.0,38.8,'{"gross_yield_score": 42.8, "price_per_m2_score": 27.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 38.8}','2026-12-10 11:17:37.857869');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d6118fa0-0e4a-4da2-bdbd-4cb38e41ba28',4.91,3.68,3.68,27.2,1095.0,267680.0,44.8,'{"gross_yield_score": 48.2, "price_per_m2_score": 42.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 23.6, "total": 44.8}','2026-12-10 11:17:37.894193');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e3f0c078-3673-414f-a0b6-2969e915b702',13.67,10.25,10.25,9.8,957.0,84000.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-10 11:18:54.834631');
@@ -34731,9 +34731,9 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_56807000000569',6.18,4.63,4.
 INSERT INTO "investment_metrics" VALUES('habitaclia_47738000004464',3.8,2.85,2.85,35.1,1131.5,357280.0,25.1,'{"gross_yield_score": 26.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 25.1}','2026-11-13 23:20:56.704953');
 INSERT INTO "investment_metrics" VALUES('pisos_67582587314_100500',4.01,3.0,3.0,33.3,1062.0,318080.0,35.1,'{"gross_yield_score": 30.2, "price_per_m2_score": 34.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.1}','2026-11-16 13:16:31.221042');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e8a47a33-3235-41fd-8843-9611a173f8a2',6.25,4.69,4.69,21.3,1827.0,350560.0,59.6,'{"gross_yield_score": 68.8, "price_per_m2_score": 64.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.8, "total": 59.6}','2026-11-25 10:07:41.843108');
-INSERT INTO "investment_metrics" VALUES('habitaclia_7fd7d3c7-fb0f-48ce-92dd-c9b5c04dec21',6.41,4.81,4.81,20.8,1274.0,238560.0,67.6,'{"gross_yield_score": 71.2, "price_per_m2_score": 92.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.2, "total": 67.6}','2026-12-10 16:51:13.524074');
-INSERT INTO "investment_metrics" VALUES('habitaclia_3d94cfc2-45b0-43b0-8eaa-991eb38f0032',7.07,5.3,5.3,18.9,1008.0,171046.4,73.7,'{"gross_yield_score": 80.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 54.5, "total": 73.7}','2026-12-10 16:51:13.559756');
-INSERT INTO "investment_metrics" VALUES('habitaclia_87ccdaee-a4f6-4521-b191-54baefda71f7',5.08,3.81,3.81,26.3,910.0,215040.0,50.7,'{"gross_yield_score": 51.2, "price_per_m2_score": 60.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.2, "total": 50.7}','2026-12-10 16:51:13.596062');
+INSERT INTO "investment_metrics" VALUES('habitaclia_7fd7d3c7-fb0f-48ce-92dd-c9b5c04dec21',6.41,4.81,4.81,20.8,1274.0,238560.0,67.6,'{"gross_yield_score": 71.2, "price_per_m2_score": 92.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.2, "total": 67.6}','2026-12-10 20:53:10.632134');
+INSERT INTO "investment_metrics" VALUES('habitaclia_3d94cfc2-45b0-43b0-8eaa-991eb38f0032',7.07,5.3,5.3,18.9,1008.0,171046.4,73.7,'{"gross_yield_score": 80.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 54.5, "total": 73.7}','2026-12-10 20:53:10.657829');
+INSERT INTO "investment_metrics" VALUES('habitaclia_87ccdaee-a4f6-4521-b191-54baefda71f7',5.08,3.81,3.81,26.3,910.0,215040.0,50.7,'{"gross_yield_score": 51.2, "price_per_m2_score": 60.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.2, "total": 50.7}','2026-12-10 20:53:10.689744');
 INSERT INTO "investment_metrics" VALUES('habitaclia_50e63c38-ce48-4223-8b86-20f6fe663b81',4.38,3.28,3.28,30.4,960.0,263088.0,32.0,'{"gross_yield_score": 37.6, "price_per_m2_score": 9.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 32.0}','2026-11-16 13:49:10.436755');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e7153a61-7fda-4f3e-82ea-31663144f987',4.38,3.28,3.28,30.4,960.0,263088.0,32.0,'{"gross_yield_score": 37.6, "price_per_m2_score": 9.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 32.0}','2026-11-16 13:49:10.464087');
 INSERT INTO "investment_metrics" VALUES('habitaclia_bb86f83b-0a95-46d5-a2dd-37abd890ffde',5.96,4.47,4.47,22.4,1152.0,231840.0,58.4,'{"gross_yield_score": 64.4, "price_per_m2_score": 67.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 58.4}','2026-12-04 19:12:02.454829');
@@ -35553,7 +35553,7 @@ INSERT INTO "investment_metrics" VALUES('pisos_69242983616_516600',5.07,3.8,3.8,
 INSERT INTO "investment_metrics" VALUES('pisos_67556789984_103700',6.19,4.64,4.64,21.6,1530.0,296800.0,65.9,'{"gross_yield_score": 67.9, "price_per_m2_score": 91.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 42.8, "total": 65.9}','2026-11-17 12:14:18.339558');
 INSERT INTO "investment_metrics" VALUES('pisos_66669483710_103700',6.19,4.64,4.64,21.6,1530.0,296800.0,65.9,'{"gross_yield_score": 67.9, "price_per_m2_score": 91.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 42.8, "total": 65.9}','2026-11-17 10:47:09.465991');
 INSERT INTO "investment_metrics" VALUES('pisos_69249457064_500869',2.59,1.94,1.94,51.5,918.0,425600.0,18.7,'{"gross_yield_score": 8.6, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 6.5, "total": 18.7}','2026-11-17 10:47:09.482770');
-INSERT INTO "investment_metrics" VALUES('habitaclia_54ac17e1-f8fc-4ae7-8c90-801c723ec924',4.11,3.08,3.08,32.5,882.0,257600.0,27.4,'{"gross_yield_score": 32.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.6, "total": 27.4}','2026-12-10 16:51:05.045288');
+INSERT INTO "investment_metrics" VALUES('habitaclia_54ac17e1-f8fc-4ae7-8c90-801c723ec924',4.11,3.08,3.08,32.5,882.0,257600.0,27.4,'{"gross_yield_score": 32.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.6, "total": 27.4}','2026-12-10 20:53:05.078920');
 INSERT INTO "investment_metrics" VALUES('habitaclia_26875998-94ff-44bf-8c11-ce0480236174',3.52,2.64,2.64,37.9,1015.0,346080.0,23.0,'{"gross_yield_score": 20.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.8, "total": 23.0}','2026-12-10 16:52:02.072196');
 INSERT INTO "investment_metrics" VALUES('habitaclia_c90b055a-b692-4f29-bc5d-ca05b84519c8',4.03,3.03,3.03,33.1,1314.0,390880.0,36.7,'{"gross_yield_score": 30.6, "price_per_m2_score": 39.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.6, "total": 36.7}','2026-11-18 17:18:21.113149');
 INSERT INTO "investment_metrics" VALUES('habitaclia_68833753-d90e-4f29-9875-a8f0f43848fd',4.26,3.19,3.19,31.3,1530.0,431200.0,35.1,'{"gross_yield_score": 35.2, "price_per_m2_score": 25.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 13.8, "total": 35.1}','2026-12-04 19:13:33.269047');
@@ -35687,7 +35687,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_57381000000029',3.09,2.32,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_52793000009137',8.33,6.25,6.25,16.0,925.0,133280.0,74.1,'{"gross_yield_score": 93.3, "price_per_m2_score": 78.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 68.8, "total": 74.1}','2026-11-23 15:40:26.233974');
 INSERT INTO "investment_metrics" VALUES('habitaclia_19999000007113',4.64,3.48,3.48,28.7,537.5,138880.0,51.9,'{"gross_yield_score": 42.8, "price_per_m2_score": 79.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 51.9}','2026-11-16 18:18:41.406170');
 INSERT INTO "investment_metrics" VALUES('habitaclia_5228004347172',4.75,3.56,3.56,28.1,882.0,222880.0,32.9,'{"gross_yield_score": 45.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.2, "total": 32.9}','2026-11-17 12:14:51.012293');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a448ccb7-971e-4d1f-883d-6de9c1cb9d09',4.16,3.12,3.12,32.1,854.0,246400.0,33.3,'{"gross_yield_score": 33.2, "price_per_m2_score": 21.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.4, "total": 33.3}','2026-12-10 16:51:13.474473');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a448ccb7-971e-4d1f-883d-6de9c1cb9d09',4.16,3.12,3.12,32.1,854.0,246400.0,33.3,'{"gross_yield_score": 33.2, "price_per_m2_score": 21.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.4, "total": 33.3}','2026-12-10 20:53:10.606835');
 INSERT INTO "investment_metrics" VALUES('habitaclia_17d3738b-83dc-4c7d-beab-9d2461253a90',5.34,4.01,4.01,25.0,1476.0,331520.0,60.5,'{"gross_yield_score": 55.1, "price_per_m2_score": 92.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.2, "total": 60.5}','2026-12-09 18:06:14.293164');
 INSERT INTO "investment_metrics" VALUES('habitaclia_f3565958-4554-4bbf-a95f-02c4096799ab',5.34,4.01,4.01,25.0,1476.0,331520.0,60.5,'{"gross_yield_score": 55.1, "price_per_m2_score": 92.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.2, "total": 60.5}','2026-12-08 19:48:55.832516');
 INSERT INTO "investment_metrics" VALUES('habitaclia_9927d648-1063-40d0-a028-13982f57ca63',4.9,3.67,3.67,27.2,1692.0,414400.0,54.8,'{"gross_yield_score": 48.0, "price_per_m2_score": 82.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 23.4, "total": 54.8}','2026-12-03 10:42:11.285720');
@@ -36035,7 +36035,7 @@ INSERT INTO "investment_metrics" VALUES('pisos_69249769511_103700',5.11,3.83,3.8
 INSERT INTO "investment_metrics" VALUES('pisos_69169761170_103700',4.9,3.67,3.67,27.2,1494.0,366240.0,48.8,'{"gross_yield_score": 48.0, "price_per_m2_score": 58.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 23.4, "total": 48.8}','2026-11-18 12:30:26.235287');
 INSERT INTO "investment_metrics" VALUES('pisos_69216085339_103700',4.45,3.34,3.34,30.0,1058.5,285600.0,27.3,'{"gross_yield_score": 39.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 20.0, "roi_score": 16.8, "total": 27.3}','2026-12-03 16:19:41.287979');
 INSERT INTO "investment_metrics" VALUES('habitaclia_f7478ba8-3535-44ad-b603-299b966b08e5',4.85,3.64,3.64,27.5,1036.0,256480.0,45.9,'{"gross_yield_score": 47.0, "price_per_m2_score": 48.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.8, "total": 45.9}','2026-11-19 22:04:06.470864');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d9c40dc1-55bf-455a-9131-6ec312cae98d',4.69,3.52,3.52,28.4,840.0,215040.0,42.0,'{"gross_yield_score": 43.8, "price_per_m2_score": 38.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.4, "total": 42.0}','2026-12-10 16:51:13.438648');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d9c40dc1-55bf-455a-9131-6ec312cae98d',4.69,3.52,3.52,28.4,840.0,215040.0,42.0,'{"gross_yield_score": 43.8, "price_per_m2_score": 38.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.4, "total": 42.0}','2026-12-10 20:53:10.581941');
 INSERT INTO "investment_metrics" VALUES('habitaclia_0f493059-c876-4368-8dec-a31f207ec107',5.34,4.0,4.0,25.0,1320.0,296800.0,52.1,'{"gross_yield_score": 55.1, "price_per_m2_score": 59.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.0, "total": 52.1}','2026-12-10 11:17:37.544126');
 INSERT INTO "investment_metrics" VALUES('habitaclia_036bb300-0d51-46e7-bccd-20ca92ef930b',5.53,4.15,4.15,24.1,975.0,211680.0,54.1,'{"gross_yield_score": 58.0, "price_per_m2_score": 62.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 33.0, "total": 54.1}','2026-12-10 11:17:37.580468');
 INSERT INTO "investment_metrics" VALUES('habitaclia_3932c7aa-3aab-4669-8940-16d80d8e1ea7',4.61,3.46,3.46,28.9,1203.5,313376.0,35.7,'{"gross_yield_score": 42.2, "price_per_m2_score": 16.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.2, "total": 35.7}','2026-11-23 17:12:23.729173');
@@ -37897,7 +37897,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_13230004338587',6.13,4.6,4.6
 INSERT INTO "investment_metrics" VALUES('habitaclia_41124000094268',15.54,11.65,11.65,8.6,797.5,61600.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-11-19 16:36:03.007544');
 INSERT INTO "investment_metrics" VALUES('habitaclia_19063000002816',3.81,2.86,2.86,35.0,1512.0,476000.0,31.9,'{"gross_yield_score": 26.2, "price_per_m2_score": 27.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 31.9}','2026-11-19 16:36:03.025150');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4396004137482',4.11,3.08,3.08,32.5,1530.0,446880.0,46.2,'{"gross_yield_score": 32.2, "price_per_m2_score": 75.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.6, "total": 46.2}','2026-11-19 16:36:03.042666');
-INSERT INTO "investment_metrics" VALUES('habitaclia_7d1c6247-3cf1-48c1-88a0-d4238ed59548',4.54,3.41,3.41,29.3,1092.0,288400.0,39.0,'{"gross_yield_score": 40.8, "price_per_m2_score": 31.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.2, "total": 39.0}','2026-12-10 16:51:13.402638');
+INSERT INTO "investment_metrics" VALUES('habitaclia_7d1c6247-3cf1-48c1-88a0-d4238ed59548',4.54,3.41,3.41,29.3,1092.0,288400.0,39.0,'{"gross_yield_score": 40.8, "price_per_m2_score": 31.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.2, "total": 39.0}','2026-12-10 20:53:10.556710');
 INSERT INTO "investment_metrics" VALUES('habitaclia_6af06b20-ab51-4ca2-98f3-c8aaa56d562b',3.89,2.92,2.92,34.3,1050.0,323680.0,28.1,'{"gross_yield_score": 27.8, "price_per_m2_score": 9.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 28.1}','2026-12-09 18:00:14.011378');
 INSERT INTO "investment_metrics" VALUES('habitaclia_9ce2aff4-77c0-454a-a794-dcaacd00e19d',4.98,3.73,3.73,26.8,1296.0,312480.0,42.7,'{"gross_yield_score": 49.6, "price_per_m2_score": 31.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.6, "total": 42.7}','2026-12-04 19:12:02.184231');
 INSERT INTO "investment_metrics" VALUES('habitaclia_70759a0d-51ea-4d65-973a-f9b5f15ce5a5',4.49,3.37,3.37,29.7,960.0,256480.0,34.0,'{"gross_yield_score": 39.8, "price_per_m2_score": 13.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 34.0}','2026-12-04 19:12:02.208702');
@@ -38364,7 +38364,7 @@ INSERT INTO "investment_metrics" VALUES('pisos_69203773998_525531',5.62,4.21,4.2
 INSERT INTO "investment_metrics" VALUES('pisos_69254797732_103700',4.37,3.28,3.28,30.5,1015.0,278880.0,30.1,'{"gross_yield_score": 37.4, "price_per_m2_score": 1.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 30.1}','2026-11-23 12:24:35.528603');
 INSERT INTO "investment_metrics" VALUES('pisos_69186176485_103700',5.02,3.77,3.77,26.5,1406.5,336000.0,42.7,'{"gross_yield_score": 50.3, "price_per_m2_score": 30.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.4, "total": 42.7}','2026-12-01 11:04:58.481474');
 INSERT INTO "investment_metrics" VALUES('pisos_69196674449_153800',5.72,4.29,4.29,23.3,961.0,201600.0,54.9,'{"gross_yield_score": 60.8, "price_per_m2_score": 60.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 35.8, "total": 54.9}','2026-11-23 12:45:20.929848');
-INSERT INTO "investment_metrics" VALUES('habitaclia_75f46be7-ce26-448a-81d5-73019340a5da',4.64,3.48,3.48,28.7,1260.0,325920.0,42.6,'{"gross_yield_score": 42.8, "price_per_m2_score": 42.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 42.6}','2026-12-10 16:51:13.355355');
+INSERT INTO "investment_metrics" VALUES('habitaclia_75f46be7-ce26-448a-81d5-73019340a5da',4.64,3.48,3.48,28.7,1260.0,325920.0,42.6,'{"gross_yield_score": 42.8, "price_per_m2_score": 42.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 42.6}','2026-12-10 20:53:10.531383');
 INSERT INTO "investment_metrics" VALUES('habitaclia_aa434e2c-9829-4529-aadb-444d607d0b67',3.67,2.75,2.75,36.3,1000.5,327040.0,24.1,'{"gross_yield_score": 23.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.2, "total": 24.1}','2026-12-10 16:51:52.426114');
 INSERT INTO "investment_metrics" VALUES('habitaclia_577965ed-a520-4321-b1ae-bef085432ea1',4.38,3.28,3.28,30.5,1286.5,352800.0,34.1,'{"gross_yield_score": 37.6, "price_per_m2_score": 17.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 34.1}','2026-12-10 16:54:12.298102');
 INSERT INTO "investment_metrics" VALUES('habitaclia_67298ab5-880e-4bf3-8576-03bf1c224b15',4.38,3.28,3.28,30.5,1286.5,352800.0,34.1,'{"gross_yield_score": 37.6, "price_per_m2_score": 17.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 34.1}','2026-12-10 16:54:12.336369');
@@ -40062,7 +40062,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_45396000008894',7.13,5.35,5.
 INSERT INTO "investment_metrics" VALUES('habitaclia_3130004447365',3.31,2.49,2.49,40.2,1330.0,481600.0,39.5,'{"gross_yield_score": 16.2, "price_per_m2_score": 72.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.3, "total": 39.5}','2026-11-23 17:18:06.964199');
 INSERT INTO "investment_metrics" VALUES('habitaclia_37637000037858',9.41,7.06,7.06,14.2,682.5,87052.0,83.1,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 80.6, "total": 83.1}','2026-11-23 17:18:07.051186');
 INSERT INTO "investment_metrics" VALUES('habitaclia_14912004448277',4.67,3.5,3.5,28.6,849.8,218400.0,57.2,'{"gross_yield_score": 43.4, "price_per_m2_score": 99.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.0, "total": 57.2}','2026-11-25 17:33:11.153321');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a17189e4-75ce-4d7e-8d2f-5a4c2544920a',4.49,3.37,3.37,29.7,960.0,256480.0,33.6,'{"gross_yield_score": 39.8, "price_per_m2_score": 11.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 33.6}','2026-12-10 16:51:21.934134');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a17189e4-75ce-4d7e-8d2f-5a4c2544920a',4.49,3.37,3.37,29.7,960.0,256480.0,33.6,'{"gross_yield_score": 39.8, "price_per_m2_score": 11.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 33.6}','2026-12-10 20:53:19.789495');
 INSERT INTO "investment_metrics" VALUES('habitaclia_703ebf1d-f8d7-452c-a6ee-1fa0a1599a04',5.96,4.47,4.47,22.4,1152.0,231840.0,58.4,'{"gross_yield_score": 64.4, "price_per_m2_score": 67.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 58.4}','2026-12-07 14:05:36.299347');
 INSERT INTO "investment_metrics" VALUES('habitaclia_ce769e31-cedc-431c-885e-406c520aee07',12.48,9.36,9.36,10.7,1840.0,176960.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-07 14:05:36.336583');
 INSERT INTO "investment_metrics" VALUES('habitaclia_f7021643-45fc-4b08-b745-53d660f3ff35',6.21,4.66,4.66,21.5,986.0,190400.0,54.4,'{"gross_yield_score": 68.2, "price_per_m2_score": 44.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.2, "total": 54.4}','2026-12-10 11:01:25.228775');
@@ -40210,7 +40210,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_11613000032059',3.77,2.83,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_41246000004666',5.09,3.82,3.82,26.2,1116.0,263200.0,56.7,'{"gross_yield_score": 51.3, "price_per_m2_score": 84.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.4, "total": 56.7}','2026-11-24 01:51:50.808132');
 INSERT INTO "investment_metrics" VALUES('habitaclia_15516004281039',5.4,4.05,4.05,24.7,852.5,189280.0,53.7,'{"gross_yield_score": 56.0, "price_per_m2_score": 64.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 31.0, "total": 53.7}','2026-11-24 01:51:50.882182');
 INSERT INTO "investment_metrics" VALUES('habitaclia_3586004111301',3.63,2.72,2.72,36.7,1440.0,476000.0,29.1,'{"gross_yield_score": 22.6, "price_per_m2_score": 21.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.1, "total": 29.1}','2026-11-24 01:51:50.918218');
-INSERT INTO "investment_metrics" VALUES('habitaclia_0360d1e5-f90d-4cf9-ae55-68beed7ba8cd',4.72,3.54,3.54,28.3,1036.0,263572.96,40.4,'{"gross_yield_score": 44.4, "price_per_m2_score": 31.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.8, "total": 40.4}','2026-12-10 16:51:13.319367');
+INSERT INTO "investment_metrics" VALUES('habitaclia_0360d1e5-f90d-4cf9-ae55-68beed7ba8cd',4.72,3.54,3.54,28.3,1036.0,263572.96,40.4,'{"gross_yield_score": 44.4, "price_per_m2_score": 31.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.8, "total": 40.4}','2026-12-10 20:53:10.506052');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4e489c88-3208-40b1-a3e4-a8625cc5b1e7',4.72,3.54,3.54,28.3,1036.0,263572.96,44.2,'{"gross_yield_score": 44.4, "price_per_m2_score": 46.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.8, "total": 44.2}','2026-12-05 06:11:16.297611');
 INSERT INTO "investment_metrics" VALUES('idealista_113153948',4.4,3.3,3.3,30.3,1038.5,283360.0,33.7,'{"gross_yield_score": 38.0, "price_per_m2_score": 15.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.0, "total": 33.7}','2026-12-07 22:19:14.332633');
 INSERT INTO "investment_metrics" VALUES('idealista_113153221',4.14,3.1,3.1,32.2,1116.0,323680.0,32.8,'{"gross_yield_score": 32.8, "price_per_m2_score": 20.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.0, "total": 32.8}','2026-11-24 07:15:10.922546');
@@ -40587,8 +40587,8 @@ INSERT INTO "investment_metrics" VALUES('fotocasa_191486366',4.45,3.34,3.34,30.0
 INSERT INTO "investment_metrics" VALUES('fotocasa_191486131',4.54,3.41,3.41,29.3,1512.0,399280.0,41.4,'{"gross_yield_score": 40.8, "price_per_m2_score": 41.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.2, "total": 41.4}','2026-11-24 13:32:11.950252');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191485635',4.42,3.32,3.32,30.1,1404.0,380800.0,43.3,'{"gross_yield_score": 38.4, "price_per_m2_score": 53.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.4, "total": 43.3}','2026-11-24 13:32:11.988890');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191485090',4.42,3.32,3.32,30.1,1404.0,380800.0,43.3,'{"gross_yield_score": 38.4, "price_per_m2_score": 53.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.4, "total": 43.3}','2026-11-24 13:32:12.043684');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b9bba32d-42de-4c72-86d7-9407cec9daed',4.33,3.25,3.25,30.8,952.0,263572.96,33.4,'{"gross_yield_score": 36.6, "price_per_m2_score": 16.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 33.4}','2026-12-10 16:51:13.283760');
-INSERT INTO "investment_metrics" VALUES('habitaclia_32d28a10-e529-4bb4-b4dd-cc64c8f7aeda',5.24,3.93,3.93,25.4,1120.0,256480.0,46.7,'{"gross_yield_score": 53.6, "price_per_m2_score": 40.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 46.7}','2026-12-10 16:51:21.896898');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b9bba32d-42de-4c72-86d7-9407cec9daed',4.33,3.25,3.25,30.8,952.0,263572.96,33.4,'{"gross_yield_score": 36.6, "price_per_m2_score": 16.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 33.4}','2026-12-10 20:53:10.480417');
+INSERT INTO "investment_metrics" VALUES('habitaclia_32d28a10-e529-4bb4-b4dd-cc64c8f7aeda',5.24,3.93,3.93,25.4,1120.0,256480.0,46.7,'{"gross_yield_score": 53.6, "price_per_m2_score": 40.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 46.7}','2026-12-10 20:53:19.765043');
 INSERT INTO "investment_metrics" VALUES('habitaclia_c6dfcfaf-4af5-447b-8cbe-8390e98283f8',4.64,3.48,3.48,28.7,1170.0,302400.0,39.6,'{"gross_yield_score": 42.8, "price_per_m2_score": 30.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 39.6}','2026-12-10 11:17:37.156328');
 INSERT INTO "investment_metrics" VALUES('habitaclia_c4fdc753-be7c-4dfd-b56a-039a94966a96',4.64,3.48,3.48,28.7,1170.0,302400.0,38.8,'{"gross_yield_score": 42.8, "price_per_m2_score": 27.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 38.8}','2026-12-10 11:17:37.195456');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d276303f-028e-4e50-b65b-13fc116c6da2',4.64,3.48,3.48,28.7,1170.0,302400.0,38.8,'{"gross_yield_score": 42.8, "price_per_m2_score": 27.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 38.8}','2026-12-10 11:17:37.231431');
@@ -41533,7 +41533,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_8116004183908',3.01,2.26,2.2
 INSERT INTO "investment_metrics" VALUES('habitaclia_19411000012278',5.97,4.48,4.48,22.3,808.5,162400.0,64.4,'{"gross_yield_score": 64.5, "price_per_m2_score": 91.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.6, "total": 64.4}','2026-11-26 08:14:35.127984');
 INSERT INTO "investment_metrics" VALUES('habitaclia_18943003952313',5.39,4.04,4.04,24.7,850.0,189280.0,37.9,'{"gross_yield_score": 55.8, "price_per_m2_score": 1.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.8, "total": 37.9}','2026-12-06 08:46:11.888963');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2020001254803',3.71,2.78,2.78,36.0,900.0,291200.0,30.5,'{"gross_yield_score": 24.2, "price_per_m2_score": 24.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.3, "total": 30.5}','2026-11-26 08:14:35.288516');
-INSERT INTO "investment_metrics" VALUES('habitaclia_0b34787e-b555-4117-9cea-7a38c14ae7d7',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.860212');
+INSERT INTO "investment_metrics" VALUES('habitaclia_0b34787e-b555-4117-9cea-7a38c14ae7d7',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.740224');
 INSERT INTO "investment_metrics" VALUES('habitaclia_e9ceeb78-d60d-4ba2-8514-3f2e0cf6b192',5.03,3.77,3.77,26.5,1056.0,251888.0,43.6,'{"gross_yield_score": 50.5, "price_per_m2_score": 33.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.4, "total": 43.6}','2026-11-26 08:09:40.385703');
 INSERT INTO "investment_metrics" VALUES('habitaclia_313f0e81-ea3e-4342-bce6-97b2e2c16ab1',17.34,13.0,13.0,7.7,1764.0,122080.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-10 16:56:25.008605');
 INSERT INTO "investment_metrics" VALUES('habitaclia_307607e1-768e-4e88-8aaa-f4bfad8d6c43',4.32,3.24,3.24,30.9,1189.0,330400.0,29.2,'{"gross_yield_score": 36.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.8, "total": 29.2}','2026-12-10 16:57:12.655101');
@@ -41794,9 +41794,9 @@ INSERT INTO "investment_metrics" VALUES('fotocasa_191505868',5.14,3.85,3.85,26.0
 INSERT INTO "investment_metrics" VALUES('fotocasa_191505870',3.88,2.91,2.91,34.4,1015.0,313880.0,31.0,'{"gross_yield_score": 27.6, "price_per_m2_score": 21.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 31.0}','2026-11-26 13:58:26.964979');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191506589',7.06,5.29,5.29,18.9,2095.25,356160.0,72.2,'{"gross_yield_score": 80.6, "price_per_m2_score": 94.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 54.4, "total": 72.2}','2026-11-26 13:58:27.016489');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191505958',5.02,3.77,3.77,26.5,1406.5,336000.0,35.1,'{"gross_yield_score": 50.3, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.4, "total": 35.1}','2026-11-26 13:58:27.068219');
-INSERT INTO "investment_metrics" VALUES('habitaclia_17d11004-76b6-45ef-99b9-5b0abb5ecd2b',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.726995');
-INSERT INTO "investment_metrics" VALUES('habitaclia_726dea9d-6756-4e69-bc31-170b0558aa16',12.48,9.36,9.36,10.7,1840.0,176960.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-10 16:51:21.763717');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a9317d11-9977-4e22-81b0-f95a99abcdca',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.818617');
+INSERT INTO "investment_metrics" VALUES('habitaclia_17d11004-76b6-45ef-99b9-5b0abb5ecd2b',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.665812');
+INSERT INTO "investment_metrics" VALUES('habitaclia_726dea9d-6756-4e69-bc31-170b0558aa16',12.48,9.36,9.36,10.7,1840.0,176960.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-10 20:53:19.690700');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a9317d11-9977-4e22-81b0-f95a99abcdca',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.715737');
 INSERT INTO "investment_metrics" VALUES('habitaclia_23622faa-bc74-4115-854b-c7e13053150f',4.67,3.5,3.5,28.5,990.0,254240.0,38.1,'{"gross_yield_score": 43.4, "price_per_m2_score": 23.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.0, "total": 38.1}','2026-11-30 14:56:24.173662');
 INSERT INTO "investment_metrics" VALUES('habitaclia_7633908d-83a5-4168-bfd8-cfa9b0d6684e',5.63,4.22,4.22,23.7,1470.0,313488.0,56.5,'{"gross_yield_score": 59.5, "price_per_m2_score": 68.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.4, "total": 56.5}','2026-12-10 11:01:01.069179');
 INSERT INTO "investment_metrics" VALUES('habitaclia_b29cf712-cad8-4d91-b44d-703dd84b98d4',3.62,2.72,2.72,36.8,899.0,297920.0,23.8,'{"gross_yield_score": 22.4, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.1, "total": 23.8}','2026-11-26 20:18:57.687198');
@@ -42099,8 +42099,8 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_52592000005542',12.04,9.03,9
 INSERT INTO "investment_metrics" VALUES('habitaclia_44915000005658',4.34,3.25,3.25,30.8,522.0,144480.0,37.0,'{"gross_yield_score": 36.8, "price_per_m2_score": 30.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.0, "total": 37.0}','2026-11-26 23:55:51.838819');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4329002426214',9.19,6.89,6.89,14.5,1224.5,159846.4,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.3, "total": 82.8}','2026-11-26 23:55:51.864442');
 INSERT INTO "investment_metrics" VALUES('habitaclia_59275000000011',4.49,3.36,3.36,29.7,1800.0,481488.0,41.0,'{"gross_yield_score": 39.8, "price_per_m2_score": 41.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.2, "total": 41.0}','2026-11-26 23:55:51.889412');
-INSERT INTO "investment_metrics" VALUES('habitaclia_1f37a847-8dd3-4478-846c-d745a3117bf8',3.46,2.6,2.6,38.5,966.0,334880.0,22.6,'{"gross_yield_score": 19.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.7, "total": 22.6}','2026-12-10 16:51:05.005525');
-INSERT INTO "investment_metrics" VALUES('habitaclia_8a3e262c-5598-433e-9f4e-1d0d4b605b75',7.32,5.49,5.49,18.2,1050.0,172177.6,74.9,'{"gross_yield_score": 83.2, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 57.4, "total": 74.9}','2026-12-10 16:51:13.247821');
+INSERT INTO "investment_metrics" VALUES('habitaclia_1f37a847-8dd3-4478-846c-d745a3117bf8',3.46,2.6,2.6,38.5,966.0,334880.0,22.6,'{"gross_yield_score": 19.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.7, "total": 22.6}','2026-12-10 20:53:05.054042');
+INSERT INTO "investment_metrics" VALUES('habitaclia_8a3e262c-5598-433e-9f4e-1d0d4b605b75',7.32,5.49,5.49,18.2,1050.0,172177.6,74.9,'{"gross_yield_score": 83.2, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 57.4, "total": 74.9}','2026-12-10 20:53:10.454503');
 INSERT INTO "investment_metrics" VALUES('habitaclia_9f7d1dc0-430d-4a48-b179-3e095e72c9b8',4.07,3.05,3.05,32.8,1120.0,330400.0,31.5,'{"gross_yield_score": 31.4, "price_per_m2_score": 17.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.0, "total": 31.5}','2026-12-09 18:00:13.958412');
 INSERT INTO "investment_metrics" VALUES('habitaclia_16d50e3e-54be-4bb5-ae09-54fb61a6a64d',6.7,5.03,5.03,19.9,1245.0,222880.0,67.9,'{"gross_yield_score": 75.5, "price_per_m2_score": 85.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 50.5, "total": 67.9}','2026-12-10 16:51:37.977481');
 INSERT INTO "investment_metrics" VALUES('habitaclia_74433eda-98ef-46ca-af78-b9dca91021df',4.43,3.32,3.32,30.1,1232.5,333760.0,36.6,'{"gross_yield_score": 38.6, "price_per_m2_score": 25.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.4, "total": 36.6}','2026-12-01 03:16:13.870825');
@@ -42319,7 +42319,7 @@ INSERT INTO "investment_metrics" VALUES('pisos_69217043822_106100',7.23,5.42,5.4
 INSERT INTO "investment_metrics" VALUES('pisos_69236465626_104700',5.7,4.27,4.27,23.4,957.0,201600.0,54.0,'{"gross_yield_score": 60.5, "price_per_m2_score": 57.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 35.4, "total": 54.0}','2026-12-06 11:20:43.837144');
 INSERT INTO "investment_metrics" VALUES('pisos_69184930912_100500',5.74,4.31,4.31,23.2,852.5,178080.0,56.0,'{"gross_yield_score": 61.1, "price_per_m2_score": 63.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.2, "total": 56.0}','2026-12-02 11:08:09.352422');
 INSERT INTO "investment_metrics" VALUES('pisos_69187067669_106100',6.72,5.04,5.04,19.8,1317.5,235200.0,67.9,'{"gross_yield_score": 75.8, "price_per_m2_score": 85.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 50.6, "total": 67.9}','2026-12-01 13:52:29.308693');
-INSERT INTO "investment_metrics" VALUES('habitaclia_140c0c05-8e3b-43cd-85a4-a3db639cff31',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.690138');
+INSERT INTO "investment_metrics" VALUES('habitaclia_140c0c05-8e3b-43cd-85a4-a3db639cff31',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.629769');
 INSERT INTO "investment_metrics" VALUES('habitaclia_f66ba311-a214-4ce2-b7bb-ea073efe4839',7.79,5.84,5.84,17.1,1410.0,217280.0,77.0,'{"gross_yield_score": 87.9, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 62.6, "total": 77.0}','2026-12-09 09:34:11.900424');
 INSERT INTO "investment_metrics" VALUES('habitaclia_949953dd-48d1-4f54-b1f1-96c52043a893',5.7,4.27,4.27,23.4,957.0,201600.0,46.5,'{"gross_yield_score": 60.5, "price_per_m2_score": 27.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 35.4, "total": 46.5}','2026-12-07 14:06:14.351277');
 INSERT INTO "investment_metrics" VALUES('habitaclia_45cdba95-f8d3-494b-a44f-c01d647bd713',7.84,5.88,5.88,17.0,1821.2,278880.0,73.5,'{"gross_yield_score": 88.4, "price_per_m2_score": 85.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 63.2, "total": 73.5}','2026-12-10 16:52:01.570111');
@@ -43602,8 +43602,8 @@ INSERT INTO "investment_metrics" VALUES('idealista_113203883',5.01,3.75,3.75,26.
 INSERT INTO "investment_metrics" VALUES('idealista_112503720',4.44,3.33,3.33,30.0,784.0,211680.0,37.6,'{"gross_yield_score": 38.8, "price_per_m2_score": 29.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.6, "total": 37.6}','2026-11-30 14:30:53.309217');
 INSERT INTO "investment_metrics" VALUES('idealista_113205437',6.68,5.01,5.01,20.0,1178.0,211680.0,68.5,'{"gross_yield_score": 75.2, "price_per_m2_score": 88.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 50.1, "total": 68.5}','2026-11-30 14:30:53.357663');
 INSERT INTO "investment_metrics" VALUES('pisos_69188326230_104700',5.09,3.82,3.82,26.2,1092.0,257600.0,42.0,'{"gross_yield_score": 51.3, "price_per_m2_score": 25.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.4, "total": 42.0}','2026-12-10 16:57:36.747050');
-INSERT INTO "investment_metrics" VALUES('habitaclia_3377ac22-72b2-4847-84db-765ecc0ee5ca',4.62,3.46,3.46,28.9,840.0,218400.0,38.8,'{"gross_yield_score": 42.4, "price_per_m2_score": 28.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.2, "total": 38.8}','2026-12-10 16:51:13.212205');
-INSERT INTO "investment_metrics" VALUES('habitaclia_278c44d7-2e19-4e01-b0dc-22b47bc00113',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.631425');
+INSERT INTO "investment_metrics" VALUES('habitaclia_3377ac22-72b2-4847-84db-765ecc0ee5ca',4.62,3.46,3.46,28.9,840.0,218400.0,38.8,'{"gross_yield_score": 42.4, "price_per_m2_score": 28.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.2, "total": 38.8}','2026-12-10 20:53:10.428951');
+INSERT INTO "investment_metrics" VALUES('habitaclia_278c44d7-2e19-4e01-b0dc-22b47bc00113',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.604807');
 INSERT INTO "investment_metrics" VALUES('habitaclia_f6351151-f9da-40ce-918b-acc8ea3b1d2f',4.64,3.48,3.48,28.7,1170.0,302400.0,38.8,'{"gross_yield_score": 42.8, "price_per_m2_score": 27.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 38.8}','2026-12-10 16:51:37.843438');
 INSERT INTO "investment_metrics" VALUES('habitaclia_965eec8f-0908-4af5-bbd6-7efc46ad3819',4.32,3.24,3.24,30.9,1189.0,330400.0,31.9,'{"gross_yield_score": 36.4, "price_per_m2_score": 10.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.8, "total": 31.9}','2026-12-10 16:51:52.633624');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4814d158-8148-45f1-9907-aaf41f925490',4.32,3.24,3.24,30.9,1189.0,330400.0,31.9,'{"gross_yield_score": 36.4, "price_per_m2_score": 10.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.8, "total": 31.9}','2026-12-10 16:51:52.670807');
@@ -43903,8 +43903,8 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_1b0cdd82-ec27-4d54-afd9-6b5f
 INSERT INTO "investment_metrics" VALUES('habitaclia_c6322a28-4b0d-40b2-b55e-8eca78fda7d8',4.39,3.29,3.29,30.4,1023.0,279888.0,35.5,'{"gross_yield_score": 37.8, "price_per_m2_score": 22.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.8, "total": 35.5}','2026-12-10 16:57:05.917024');
 INSERT INTO "investment_metrics" VALUES('habitaclia_b65ea694-2772-4ad9-8c86-0847218f76f5',5.05,3.79,3.79,26.4,1286.5,305760.0,47.9,'{"gross_yield_score": 50.8, "price_per_m2_score": 50.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.8, "total": 47.9}','2026-12-09 23:23:58.678127');
 INSERT INTO "investment_metrics" VALUES('idealista_112933095',1.41,1.06,1.06,94.5,420.0,357280.0,29.5,'{"gross_yield_score": 4.7, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 3.5, "total": 29.5}','2026-12-01 11:16:08.415895');
-INSERT INTO "investment_metrics" VALUES('habitaclia_cbf3e626-c959-4c3e-ae03-d6e7f6ed0400',3.65,2.74,2.74,36.5,938.0,308000.0,24.0,'{"gross_yield_score": 23.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.1, "total": 24.0}','2026-12-10 16:51:04.952131');
-INSERT INTO "investment_metrics" VALUES('habitaclia_225fc9b2-859d-4782-b666-6ac95ab46e54',4.0,3.0,3.0,33.3,1008.0,302400.0,26.5,'{"gross_yield_score": 30.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 26.5}','2026-12-10 16:51:21.594872');
+INSERT INTO "investment_metrics" VALUES('habitaclia_cbf3e626-c959-4c3e-ae03-d6e7f6ed0400',3.65,2.74,2.74,36.5,938.0,308000.0,24.0,'{"gross_yield_score": 23.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.1, "total": 24.0}','2026-12-10 20:53:05.029252');
+INSERT INTO "investment_metrics" VALUES('habitaclia_225fc9b2-859d-4782-b666-6ac95ab46e54',4.0,3.0,3.0,33.3,1008.0,302400.0,26.5,'{"gross_yield_score": 30.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 26.5}','2026-12-10 20:53:19.576657');
 INSERT INTO "investment_metrics" VALUES('habitaclia_a05470f3-a9ac-4e7f-9c85-aa6baa0d1754',5.77,4.33,4.33,23.1,1455.0,302400.0,58.4,'{"gross_yield_score": 61.5, "price_per_m2_score": 72.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.6, "total": 58.4}','2026-12-10 16:51:37.725009');
 INSERT INTO "investment_metrics" VALUES('habitaclia_bcdde819-6885-4231-9109-11c441b3dd07',4.68,3.51,3.51,28.5,960.0,246400.0,35.6,'{"gross_yield_score": 43.6, "price_per_m2_score": 13.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.2, "total": 35.6}','2026-12-10 16:51:37.768560');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d08efa3d-18aa-4c41-bcbb-655fd4701914',4.3,3.22,3.22,31.0,1023.0,285600.0,32.7,'{"gross_yield_score": 36.0, "price_per_m2_score": 14.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.4, "total": 32.7}','2026-12-10 16:54:11.181648');
@@ -44319,9 +44319,9 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_40096000001369',5.16,3.87,3.
 INSERT INTO "investment_metrics" VALUES('habitaclia_52592000005495',12.11,9.08,9.08,11.0,1302.0,129024.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-01 16:35:25.084661');
 INSERT INTO "investment_metrics" VALUES('habitaclia_37637000036145',6.28,4.71,4.71,21.2,658.0,125742.4,64.5,'{"gross_yield_score": 69.2, "price_per_m2_score": 83.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 44.2, "total": 64.5}','2026-12-01 16:35:25.206957');
 INSERT INTO "investment_metrics" VALUES('habitaclia_45074000005503',3.81,2.86,2.86,35.0,1476.0,464800.0,39.0,'{"gross_yield_score": 26.2, "price_per_m2_score": 55.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 39.0}','2026-12-01 16:35:25.248540');
-INSERT INTO "investment_metrics" VALUES('habitaclia_aae8b88f-08d1-4031-994c-9eb84b279e8f',7.32,5.49,5.49,18.2,1092.0,179088.0,70.7,'{"gross_yield_score": 83.2, "price_per_m2_score": 83.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 57.4, "total": 70.7}','2026-12-10 16:51:04.915396');
-INSERT INTO "investment_metrics" VALUES('habitaclia_584c44be-f2df-4ddc-922e-b47253d67436',3.1,2.32,2.32,43.1,896.0,347200.0,20.0,'{"gross_yield_score": 12.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 7.7, "total": 20.0}','2026-12-10 16:51:13.167025');
-INSERT INTO "investment_metrics" VALUES('habitaclia_1743f4aa-40cb-4b0e-bd33-013445e828c3',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.557772');
+INSERT INTO "investment_metrics" VALUES('habitaclia_aae8b88f-08d1-4031-994c-9eb84b279e8f',7.32,5.49,5.49,18.2,1092.0,179088.0,70.7,'{"gross_yield_score": 83.2, "price_per_m2_score": 83.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 57.4, "total": 70.7}','2026-12-10 20:53:05.004333');
+INSERT INTO "investment_metrics" VALUES('habitaclia_584c44be-f2df-4ddc-922e-b47253d67436',3.1,2.32,2.32,43.1,896.0,347200.0,20.0,'{"gross_yield_score": 12.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 7.7, "total": 20.0}','2026-12-10 20:53:10.403397');
+INSERT INTO "investment_metrics" VALUES('habitaclia_1743f4aa-40cb-4b0e-bd33-013445e828c3',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.551370');
 INSERT INTO "investment_metrics" VALUES('habitaclia_15e92552-c7cd-4d08-a017-091c54e47ebe',4.64,3.48,3.48,28.7,1170.0,302400.0,38.8,'{"gross_yield_score": 42.8, "price_per_m2_score": 27.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 38.8}','2026-12-10 16:51:37.689136');
 INSERT INTO "investment_metrics" VALUES('habitaclia_856f632d-6de6-4e9d-95bf-44430cf8968b',5.88,4.41,4.41,22.7,1015.0,207200.0,49.1,'{"gross_yield_score": 63.2, "price_per_m2_score": 32.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.2, "total": 49.1}','2026-12-10 16:52:00.900720');
 INSERT INTO "investment_metrics" VALUES('habitaclia_13d94af3-f088-4566-bdd4-0bd3c7592cc4',7.84,5.88,5.88,17.0,1821.2,278880.0,73.5,'{"gross_yield_score": 88.4, "price_per_m2_score": 85.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 63.2, "total": 73.5}','2026-12-10 16:52:01.180945');
@@ -44845,8 +44845,8 @@ INSERT INTO "investment_metrics" VALUES('idealista_108451908',2.57,1.93,1.93,51.
 INSERT INTO "investment_metrics" VALUES('idealista_113225463',6.54,4.91,4.91,20.4,1404.0,257600.0,69.5,'{"gross_yield_score": 73.1, "price_per_m2_score": 96.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 48.2, "total": 69.5}','2026-12-02 13:48:17.218146');
 INSERT INTO "investment_metrics" VALUES('idealista_113225689',3.19,2.39,2.39,41.8,1145.5,431200.0,41.3,'{"gross_yield_score": 13.8, "price_per_m2_score": 82.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.0, "total": 41.3}','2026-12-02 13:48:17.280556');
 INSERT INTO "investment_metrics" VALUES('servihabitat_60618688',6.07,4.55,4.55,22.0,957.0,189280.0,59.4,'{"gross_yield_score": 66.1, "price_per_m2_score": 68.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 41.0, "total": 59.4}','2026-12-10 09:44:32.829894');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b37a770a-e623-4755-ab0e-1a80ca073a90',9.16,6.87,6.87,14.6,1624.0,212800.0,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.0, "total": 82.8}','2026-12-10 16:51:13.131025');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b9e0e98c-ecbd-4c4b-b95e-8b7f3ac15d8c',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 16:51:21.521255');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b37a770a-e623-4755-ab0e-1a80ca073a90',9.16,6.87,6.87,14.6,1624.0,212800.0,82.8,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 78.0, "total": 82.8}','2026-12-10 20:53:10.378581');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b9e0e98c-ecbd-4c4b-b95e-8b7f3ac15d8c',4.0,3.0,3.0,33.3,1008.0,302400.0,35.7,'{"gross_yield_score": 30.0, "price_per_m2_score": 36.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.0, "total": 35.7}','2026-12-10 20:53:19.526188');
 INSERT INTO "investment_metrics" VALUES('habitaclia_ab6cb335-20eb-4c19-b96e-21df95ed6368',3.72,2.79,2.79,35.8,1039.5,334880.0,35.3,'{"gross_yield_score": 24.4, "price_per_m2_score": 43.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.3, "total": 35.3}','2026-12-10 16:51:28.574925');
 INSERT INTO "investment_metrics" VALUES('habitaclia_af2a38c1-2b91-46c8-acac-5d5b4ea4ab6c',7.12,5.34,5.34,18.7,1395.0,235200.0,72.8,'{"gross_yield_score": 81.2, "price_per_m2_score": 95.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 55.1, "total": 72.8}','2026-12-10 16:51:37.545297');
 INSERT INTO "investment_metrics" VALUES('habitaclia_66571124-13e2-4fbf-80f7-dcbc1803ef9f',4.64,3.48,3.48,28.7,1170.0,302400.0,39.6,'{"gross_yield_score": 42.8, "price_per_m2_score": 30.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.6, "total": 39.6}','2026-12-10 16:51:37.580933');
@@ -45574,15 +45574,15 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_38668000000916',5.52,4.14,4.
 INSERT INTO "investment_metrics" VALUES('habitaclia_24368000000385',3.12,2.34,2.34,42.7,1224.0,470400.0,32.6,'{"gross_yield_score": 12.4, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 7.8, "total": 32.6}','2026-12-04 07:35:49.584731');
 INSERT INTO "investment_metrics" VALUES('habitaclia_3318004273537',4.66,3.49,3.49,28.6,1260.0,324800.0,39.9,'{"gross_yield_score": 43.2, "price_per_m2_score": 31.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 19.8, "total": 39.9}','2026-12-04 07:35:49.680925');
 INSERT INTO "investment_metrics" VALUES('habitaclia_55835000000025',3.93,2.95,2.95,33.9,1204.0,367248.0,26.2,'{"gross_yield_score": 28.6, "price_per_m2_score": 1.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 26.2}','2026-12-04 07:35:49.713263');
-INSERT INTO "investment_metrics" VALUES('habitaclia_4af38924-a294-46f5-bbec-9551a362c677',3.98,2.98,2.98,33.5,854.0,257600.0,28.3,'{"gross_yield_score": 29.6, "price_per_m2_score": 8.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.9, "total": 28.3}','2026-12-10 16:51:13.068196');
-INSERT INTO "investment_metrics" VALUES('habitaclia_8c778016-5ac9-4ca5-8a10-6fea3024cb28',6.22,4.67,4.67,21.4,1440.0,277760.0,64.6,'{"gross_yield_score": 68.3, "price_per_m2_score": 85.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.4, "total": 64.6}','2026-12-10 16:51:21.214857');
-INSERT INTO "investment_metrics" VALUES('habitaclia_3ba2b689-cd46-40a4-9802-461279e5ae63',5.96,4.47,4.47,22.4,1152.0,231840.0,61.5,'{"gross_yield_score": 64.4, "price_per_m2_score": 80.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 61.5}','2026-12-10 16:51:21.252307');
-INSERT INTO "investment_metrics" VALUES('habitaclia_07ab11aa-f12a-4e06-9de8-4b2d1cf523ec',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 16:51:21.293058');
-INSERT INTO "investment_metrics" VALUES('habitaclia_63436d7f-0c9e-44e6-a403-c94e17e3131a',5.14,3.86,3.86,25.9,1440.0,336000.0,50.2,'{"gross_yield_score": 52.1, "price_per_m2_score": 57.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.2, "total": 50.2}','2026-12-10 16:51:21.330082');
-INSERT INTO "investment_metrics" VALUES('habitaclia_e57d0244-9056-4d46-8ca8-4a47d6d96070',4.56,3.42,3.42,29.2,1328.0,349440.0,39.4,'{"gross_yield_score": 41.2, "price_per_m2_score": 32.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.4, "total": 39.4}','2026-12-10 16:51:21.366866');
-INSERT INTO "investment_metrics" VALUES('habitaclia_508ea3e4-63b5-41e5-a337-ada2bddf891f',4.49,3.37,3.37,29.7,960.0,256480.0,38.0,'{"gross_yield_score": 39.8, "price_per_m2_score": 29.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 38.0}','2026-12-10 16:51:21.403630');
-INSERT INTO "investment_metrics" VALUES('habitaclia_b2305adb-8b81-43c1-afb9-df344b612fd9',4.38,3.28,3.28,30.5,960.0,263200.0,36.0,'{"gross_yield_score": 37.6, "price_per_m2_score": 25.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 36.0}','2026-12-10 16:51:21.440373');
-INSERT INTO "investment_metrics" VALUES('habitaclia_bc364ef1-a540-46cc-83f9-346fe198ccdb',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 16:51:21.484626');
+INSERT INTO "investment_metrics" VALUES('habitaclia_4af38924-a294-46f5-bbec-9551a362c677',3.98,2.98,2.98,33.5,854.0,257600.0,28.3,'{"gross_yield_score": 29.6, "price_per_m2_score": 8.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.9, "total": 28.3}','2026-12-10 20:53:10.354031');
+INSERT INTO "investment_metrics" VALUES('habitaclia_8c778016-5ac9-4ca5-8a10-6fea3024cb28',6.22,4.67,4.67,21.4,1440.0,277760.0,64.6,'{"gross_yield_score": 68.3, "price_per_m2_score": 85.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.4, "total": 64.6}','2026-12-10 20:53:19.325911');
+INSERT INTO "investment_metrics" VALUES('habitaclia_3ba2b689-cd46-40a4-9802-461279e5ae63',5.96,4.47,4.47,22.4,1152.0,231840.0,61.5,'{"gross_yield_score": 64.4, "price_per_m2_score": 80.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 61.5}','2026-12-10 20:53:19.350575');
+INSERT INTO "investment_metrics" VALUES('habitaclia_07ab11aa-f12a-4e06-9de8-4b2d1cf523ec',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 20:53:19.375497');
+INSERT INTO "investment_metrics" VALUES('habitaclia_63436d7f-0c9e-44e6-a403-c94e17e3131a',5.14,3.86,3.86,25.9,1440.0,336000.0,50.2,'{"gross_yield_score": 52.1, "price_per_m2_score": 57.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 27.2, "total": 50.2}','2026-12-10 20:53:19.400168');
+INSERT INTO "investment_metrics" VALUES('habitaclia_e57d0244-9056-4d46-8ca8-4a47d6d96070',4.56,3.42,3.42,29.2,1328.0,349440.0,39.4,'{"gross_yield_score": 41.2, "price_per_m2_score": 32.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.4, "total": 39.4}','2026-12-10 20:53:19.424850');
+INSERT INTO "investment_metrics" VALUES('habitaclia_508ea3e4-63b5-41e5-a337-ada2bddf891f',4.49,3.37,3.37,29.7,960.0,256480.0,38.0,'{"gross_yield_score": 39.8, "price_per_m2_score": 29.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 38.0}','2026-12-10 20:53:19.450022');
+INSERT INTO "investment_metrics" VALUES('habitaclia_b2305adb-8b81-43c1-afb9-df344b612fd9',4.38,3.28,3.28,30.5,960.0,263200.0,36.0,'{"gross_yield_score": 37.6, "price_per_m2_score": 25.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 15.6, "total": 36.0}','2026-12-10 20:53:19.475133');
+INSERT INTO "investment_metrics" VALUES('habitaclia_bc364ef1-a540-46cc-83f9-346fe198ccdb',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 20:53:19.500396');
 INSERT INTO "investment_metrics" VALUES('habitaclia_d45e1799-e4e4-4675-9741-15d1d263ed4b',5.36,4.02,4.02,24.9,1050.0,235200.0,52.4,'{"gross_yield_score": 55.4, "price_per_m2_score": 59.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.4, "total": 52.4}','2026-12-10 16:51:37.510019');
 INSERT INTO "investment_metrics" VALUES('habitaclia_49e39dfb-bab5-42ad-a99e-8c69e93d609b',4.04,3.03,3.03,33.0,1189.0,352800.0,26.8,'{"gross_yield_score": 30.8, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.6, "total": 26.8}','2026-12-04 18:39:12.914436');
 INSERT INTO "investment_metrics" VALUES('habitaclia_773961f8-1fd0-4d72-a855-03b941f3d6a2',11.63,8.72,8.72,11.5,1319.5,136198.72,84.7,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 97.2, "total": 84.7}','2026-12-10 16:51:52.238112');
@@ -46372,22 +46372,22 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_49867000009165',7.39,5.54,5.
 INSERT INTO "investment_metrics" VALUES('habitaclia_49867000009194',5.28,3.96,3.96,25.3,985.5,224000.0,57.1,'{"gross_yield_score": 54.2, "price_per_m2_score": 81.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.2, "total": 57.1}','2026-12-04 18:45:41.902230');
 INSERT INTO "investment_metrics" VALUES('habitaclia_49867000009172',4.88,3.66,3.66,27.3,810.0,199360.0,46.8,'{"gross_yield_score": 47.6, "price_per_m2_score": 51.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 23.2, "total": 46.8}','2026-12-04 18:45:41.980718');
 INSERT INTO "investment_metrics" VALUES('habitaclia_12443003401943',4.51,3.38,3.38,29.6,1330.0,353920.0,42.1,'{"gross_yield_score": 40.2, "price_per_m2_score": 45.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.6, "total": 42.1}','2026-12-04 18:45:42.251519');
-INSERT INTO "investment_metrics" VALUES('habitaclia_51e14c5f-7b43-47c3-8e00-de364facbf89',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-10 16:51:04.828486');
-INSERT INTO "investment_metrics" VALUES('habitaclia_2e980b95-10c0-44ce-99c0-02b18dbdd8d9',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-10 16:51:04.867101');
-INSERT INTO "investment_metrics" VALUES('habitaclia_189bcbcd-1f14-4e0f-9e97-74af5d4a8f0a',3.9,2.92,2.92,34.2,938.0,288960.0,28.2,'{"gross_yield_score": 28.0, "price_per_m2_score": 9.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 28.2}','2026-12-10 16:51:12.925887');
-INSERT INTO "investment_metrics" VALUES('habitaclia_a16eed0d-ef83-4757-a04e-c3c7e5953d04',4.47,3.35,3.35,29.8,1022.0,274400.0,39.2,'{"gross_yield_score": 39.4, "price_per_m2_score": 34.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.0, "total": 39.2}','2026-12-10 16:51:12.961347');
-INSERT INTO "investment_metrics" VALUES('habitaclia_343a0be6-b523-4aac-aec4-d79301143379',5.04,3.78,3.78,26.4,1064.0,253120.0,50.1,'{"gross_yield_score": 50.6, "price_per_m2_score": 59.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.6, "total": 50.1}','2026-12-10 16:51:12.996786');
-INSERT INTO "investment_metrics" VALUES('habitaclia_deb4d1ea-a025-4303-9f26-76b52857bff8',6.41,4.81,4.81,20.8,1274.0,238560.0,67.6,'{"gross_yield_score": 71.2, "price_per_m2_score": 92.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.2, "total": 67.6}','2026-12-10 16:51:13.032280');
-INSERT INTO "investment_metrics" VALUES('habitaclia_fb7025cd-3102-445d-9143-30ca9c6048af',6.04,4.53,4.53,22.1,1392.0,276438.4,59.1,'{"gross_yield_score": 65.6, "price_per_m2_score": 68.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.6, "total": 59.1}','2026-12-10 16:51:20.770462');
-INSERT INTO "investment_metrics" VALUES('habitaclia_27a27970-4e7c-446e-bc16-27fdd25a9c91',6.46,4.84,4.84,20.7,1216.0,226038.4,64.2,'{"gross_yield_score": 71.9, "price_per_m2_score": 77.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.8, "total": 64.2}','2026-12-10 16:51:20.807325');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d1ff3b52-939c-4554-8871-14d17f9f797f',5.9,4.43,4.43,22.6,1392.0,283057.6,57.1,'{"gross_yield_score": 63.5, "price_per_m2_score": 64.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.6, "total": 57.1}','2026-12-10 16:51:20.843636');
-INSERT INTO "investment_metrics" VALUES('habitaclia_57e490ef-b9d7-40fc-9811-f1036a15e851',5.54,4.16,4.16,24.0,960.0,207760.0,51.7,'{"gross_yield_score": 58.1, "price_per_m2_score": 52.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 33.2, "total": 51.7}','2026-12-10 16:51:20.880875');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d38f3deb-7437-4c3d-952f-eb2d66f3cefa',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 16:51:20.917714');
-INSERT INTO "investment_metrics" VALUES('habitaclia_047ef664-5492-42ce-bd97-4c493df271a7',4.56,3.42,3.42,29.2,1328.0,349440.0,39.4,'{"gross_yield_score": 41.2, "price_per_m2_score": 32.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.4, "total": 39.4}','2026-12-10 16:51:20.955361');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d48b2d05-46d6-45d1-8c44-d57fb6b2061f',9.63,7.22,7.22,13.8,1312.0,163520.0,83.2,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 82.2, "total": 83.2}','2026-12-10 16:51:20.994601');
-INSERT INTO "investment_metrics" VALUES('habitaclia_0f5a9224-acb4-41a4-9260-d5c52af2e20b',5.83,4.37,4.37,22.9,1664.0,342720.0,56.0,'{"gross_yield_score": 62.5, "price_per_m2_score": 61.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.4, "total": 56.0}','2026-12-10 16:51:21.073915');
-INSERT INTO "investment_metrics" VALUES('habitaclia_1e13ac2b-0b8d-4c08-9705-c683c6315765',6.46,4.84,4.84,20.7,1216.0,226038.4,64.2,'{"gross_yield_score": 71.9, "price_per_m2_score": 77.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.8, "total": 64.2}','2026-12-10 16:51:21.110923');
-INSERT INTO "investment_metrics" VALUES('habitaclia_ac7cb1a5-e0a9-4a25-9ad9-d56eb307b0ff',6.04,4.53,4.53,22.1,1392.0,276438.4,59.1,'{"gross_yield_score": 65.6, "price_per_m2_score": 68.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.6, "total": 59.1}','2026-12-10 16:51:21.178152');
+INSERT INTO "investment_metrics" VALUES('habitaclia_51e14c5f-7b43-47c3-8e00-de364facbf89',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-10 20:53:04.951091');
+INSERT INTO "investment_metrics" VALUES('habitaclia_2e980b95-10c0-44ce-99c0-02b18dbdd8d9',8.94,6.71,6.71,14.9,1358.0,182257.6,82.4,'{"gross_yield_score": 99.4, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 75.7, "total": 82.4}','2026-12-10 20:53:04.979289');
+INSERT INTO "investment_metrics" VALUES('habitaclia_189bcbcd-1f14-4e0f-9e97-74af5d4a8f0a',3.9,2.92,2.92,34.2,938.0,288960.0,28.2,'{"gross_yield_score": 28.0, "price_per_m2_score": 9.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 28.2}','2026-12-10 20:53:10.246886');
+INSERT INTO "investment_metrics" VALUES('habitaclia_a16eed0d-ef83-4757-a04e-c3c7e5953d04',4.47,3.35,3.35,29.8,1022.0,274400.0,39.2,'{"gross_yield_score": 39.4, "price_per_m2_score": 34.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.0, "total": 39.2}','2026-12-10 20:53:10.271790');
+INSERT INTO "investment_metrics" VALUES('habitaclia_343a0be6-b523-4aac-aec4-d79301143379',5.04,3.78,3.78,26.4,1064.0,253120.0,50.1,'{"gross_yield_score": 50.6, "price_per_m2_score": 59.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.6, "total": 50.1}','2026-12-10 20:53:10.301299');
+INSERT INTO "investment_metrics" VALUES('habitaclia_deb4d1ea-a025-4303-9f26-76b52857bff8',6.41,4.81,4.81,20.8,1274.0,238560.0,67.6,'{"gross_yield_score": 71.2, "price_per_m2_score": 92.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.2, "total": 67.6}','2026-12-10 20:53:10.329141');
+INSERT INTO "investment_metrics" VALUES('habitaclia_fb7025cd-3102-445d-9143-30ca9c6048af',6.04,4.53,4.53,22.1,1392.0,276438.4,59.1,'{"gross_yield_score": 65.6, "price_per_m2_score": 68.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.6, "total": 59.1}','2026-12-10 20:53:18.358091');
+INSERT INTO "investment_metrics" VALUES('habitaclia_27a27970-4e7c-446e-bc16-27fdd25a9c91',6.46,4.84,4.84,20.7,1216.0,226038.4,64.2,'{"gross_yield_score": 71.9, "price_per_m2_score": 77.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.8, "total": 64.2}','2026-12-10 20:53:18.657560');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d1ff3b52-939c-4554-8871-14d17f9f797f',5.9,4.43,4.43,22.6,1392.0,283057.6,57.1,'{"gross_yield_score": 63.5, "price_per_m2_score": 64.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 38.6, "total": 57.1}','2026-12-10 20:53:19.075971');
+INSERT INTO "investment_metrics" VALUES('habitaclia_57e490ef-b9d7-40fc-9811-f1036a15e851',5.54,4.16,4.16,24.0,960.0,207760.0,51.7,'{"gross_yield_score": 58.1, "price_per_m2_score": 52.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 33.2, "total": 51.7}','2026-12-10 20:53:19.102392');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d38f3deb-7437-4c3d-952f-eb2d66f3cefa',5.24,3.93,3.93,25.4,1120.0,256480.0,51.8,'{"gross_yield_score": 53.6, "price_per_m2_score": 60.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.8}','2026-12-10 20:53:19.132936');
+INSERT INTO "investment_metrics" VALUES('habitaclia_047ef664-5492-42ce-bd97-4c493df271a7',4.56,3.42,3.42,29.2,1328.0,349440.0,39.4,'{"gross_yield_score": 41.2, "price_per_m2_score": 32.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.4, "total": 39.4}','2026-12-10 20:53:19.184232');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d48b2d05-46d6-45d1-8c44-d57fb6b2061f',9.63,7.22,7.22,13.8,1312.0,163520.0,83.2,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 82.2, "total": 83.2}','2026-12-10 20:53:19.210378');
+INSERT INTO "investment_metrics" VALUES('habitaclia_0f5a9224-acb4-41a4-9260-d5c52af2e20b',5.83,4.37,4.37,22.9,1664.0,342720.0,56.0,'{"gross_yield_score": 62.5, "price_per_m2_score": 61.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.4, "total": 56.0}','2026-12-10 20:53:19.236016');
+INSERT INTO "investment_metrics" VALUES('habitaclia_1e13ac2b-0b8d-4c08-9705-c683c6315765',6.46,4.84,4.84,20.7,1216.0,226038.4,64.2,'{"gross_yield_score": 71.9, "price_per_m2_score": 77.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.8, "total": 64.2}','2026-12-10 20:53:19.276996');
+INSERT INTO "investment_metrics" VALUES('habitaclia_ac7cb1a5-e0a9-4a25-9ad9-d56eb307b0ff',6.04,4.53,4.53,22.1,1392.0,276438.4,59.1,'{"gross_yield_score": 65.6, "price_per_m2_score": 68.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.6, "total": 59.1}','2026-12-10 20:53:19.301454');
 INSERT INTO "investment_metrics" VALUES('habitaclia_b835c22b-be20-4497-a412-9e4eb195aa48',5.29,3.96,3.96,25.2,1110.0,252000.0,45.9,'{"gross_yield_score": 54.4, "price_per_m2_score": 35.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.2, "total": 45.9}','2026-12-10 16:51:37.284359');
 INSERT INTO "investment_metrics" VALUES('habitaclia_7c6196c2-eaae-4381-b92a-312b47badb1c',6.43,4.82,4.82,20.7,1530.0,285600.0,65.6,'{"gross_yield_score": 71.4, "price_per_m2_score": 83.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 46.4, "total": 65.6}','2026-12-10 16:51:37.319952');
 INSERT INTO "investment_metrics" VALUES('habitaclia_8851f710-21e8-4a28-bfec-82674dfe93f7',5.97,4.48,4.48,22.3,975.0,196000.0,60.2,'{"gross_yield_score": 64.5, "price_per_m2_score": 74.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.6, "total": 60.2}','2026-12-10 16:51:37.360686');
@@ -47628,8 +47628,8 @@ INSERT INTO "investment_metrics" VALUES('idealista_113262558',6.8,5.1,5.1,19.6,1
 INSERT INTO "investment_metrics" VALUES('idealista_113262592',6.05,4.54,4.54,22.0,1440.0,285600.0,59.5,'{"gross_yield_score": 65.8, "price_per_m2_score": 69.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.8, "total": 59.5}','2026-12-08 12:07:45.388592');
 INSERT INTO "investment_metrics" VALUES('idealista_113254909',4.21,3.15,3.15,31.7,1095.0,312480.0,43.5,'{"gross_yield_score": 34.2, "price_per_m2_score": 61.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 13.0, "total": 43.5}','2026-12-09 06:18:14.583478');
 INSERT INTO "investment_metrics" VALUES('idealista_113262683',3.68,2.76,2.76,36.2,1134.0,369600.0,26.2,'{"gross_yield_score": 23.6, "price_per_m2_score": 0.0, "location_score": 60.0, "condition_score": 50.0, "roi_score": 9.2, "total": 26.2}','2026-12-08 12:57:03.419196');
-INSERT INTO "investment_metrics" VALUES('habitaclia_8e07aab9-c2df-49e3-bc30-de37983153b2',5.02,3.77,3.77,26.6,1358.0,324571.52,50.4,'{"gross_yield_score": 50.3, "price_per_m2_score": 61.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.4, "total": 50.4}','2026-12-10 16:51:05.554003');
-INSERT INTO "investment_metrics" VALUES('habitaclia_825eb595-d7e1-4bed-a7b4-8a64e46fba93',5.76,4.32,4.32,23.2,1274.0,265562.08,60.5,'{"gross_yield_score": 61.4, "price_per_m2_score": 81.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.4, "total": 60.5}','2026-12-10 16:51:05.594445');
+INSERT INTO "investment_metrics" VALUES('habitaclia_8e07aab9-c2df-49e3-bc30-de37983153b2',5.02,3.77,3.77,26.6,1358.0,324581.6,50.4,'{"gross_yield_score": 50.3, "price_per_m2_score": 61.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.4, "total": 50.4}','2026-12-10 20:53:05.396926');
+INSERT INTO "investment_metrics" VALUES('habitaclia_825eb595-d7e1-4bed-a7b4-8a64e46fba93',5.76,4.32,4.32,23.2,1274.0,265572.16,60.5,'{"gross_yield_score": 61.4, "price_per_m2_score": 81.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.4, "total": 60.5}','2026-12-10 20:53:05.421820');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4e295d04-6c06-4a12-866c-b5474f4afac9',7.4,5.55,5.55,18.0,915.0,148288.0,72.8,'{"gross_yield_score": 84.0, "price_per_m2_score": 90.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 58.2, "total": 72.8}','2026-12-10 16:51:36.374806');
 INSERT INTO "investment_metrics" VALUES('habitaclia_cdcce140-9d42-4182-b9de-ece4fe200d4b',4.23,3.17,3.17,31.6,986.0,280000.0,28.4,'{"gross_yield_score": 34.6, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 13.4, "total": 28.4}','2026-12-10 16:52:00.182053');
 INSERT INTO "investment_metrics" VALUES('habitaclia_7ec5cb6a-87e2-4148-b127-aa41c698af1a',12.78,9.58,9.58,10.4,1276.0,119840.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-10 16:52:00.426179');
@@ -47850,9 +47850,9 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_60708000000004',3.39,2.54,2.
 INSERT INTO "investment_metrics" VALUES('habitaclia_4492004435552',7.13,5.35,5.35,18.7,1311.0,220640.0,74.0,'{"gross_yield_score": 81.3, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 55.2, "total": 74.0}','2026-12-09 09:40:30.840152');
 INSERT INTO "investment_metrics" VALUES('habitaclia_28976000013972',3.69,2.77,2.77,36.1,448.0,145600.0,42.2,'{"gross_yield_score": 23.8, "price_per_m2_score": 71.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.2, "total": 42.2}','2026-12-09 09:40:31.151847');
 INSERT INTO "investment_metrics" VALUES('habitaclia_41124000062102',7.13,5.35,5.35,18.7,1417.5,238672.0,74.0,'{"gross_yield_score": 81.3, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 55.2, "total": 74.0}','2026-12-09 09:40:31.279176');
-INSERT INTO "investment_metrics" VALUES('habitaclia_d9ddd18e-f2ae-4180-b1f6-363c161c5476',5.85,4.39,4.39,22.8,1190.0,244160.0,59.1,'{"gross_yield_score": 62.7, "price_per_m2_score": 73.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.8, "total": 59.1}','2026-12-10 16:51:12.802609');
-INSERT INTO "investment_metrics" VALUES('habitaclia_3ba1db4c-2051-4f3e-a75c-c6fc94f2034f',5.85,4.39,4.39,22.8,1190.0,244160.0,59.1,'{"gross_yield_score": 62.7, "price_per_m2_score": 73.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.8, "total": 59.1}','2026-12-10 16:51:12.838780');
-INSERT INTO "investment_metrics" VALUES('habitaclia_00063403-c4dc-4e83-9516-b12c5d1fb707',3.9,2.93,2.93,34.2,896.0,275408.0,28.3,'{"gross_yield_score": 28.0, "price_per_m2_score": 10.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 28.3}','2026-12-10 16:51:12.889960');
+INSERT INTO "investment_metrics" VALUES('habitaclia_d9ddd18e-f2ae-4180-b1f6-363c161c5476',5.85,4.39,4.39,22.8,1190.0,244160.0,59.1,'{"gross_yield_score": 62.7, "price_per_m2_score": 73.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.8, "total": 59.1}','2026-12-10 20:53:10.172697');
+INSERT INTO "investment_metrics" VALUES('habitaclia_3ba1db4c-2051-4f3e-a75c-c6fc94f2034f',5.85,4.39,4.39,22.8,1190.0,244160.0,59.1,'{"gross_yield_score": 62.7, "price_per_m2_score": 73.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.8, "total": 59.1}','2026-12-10 20:53:10.197128');
+INSERT INTO "investment_metrics" VALUES('habitaclia_00063403-c4dc-4e83-9516-b12c5d1fb707',3.9,2.93,2.93,34.2,896.0,275408.0,28.3,'{"gross_yield_score": 28.0, "price_per_m2_score": 10.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 28.3}','2026-12-10 20:53:10.222489');
 INSERT INTO "investment_metrics" VALUES('habitaclia_40f66962-a2a7-4b14-b783-c91704cd3307',5.64,4.23,4.23,23.6,1237.5,263200.0,58.2,'{"gross_yield_score": 59.6, "price_per_m2_score": 75.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.6, "total": 58.2}','2026-12-10 11:00:52.929712');
 INSERT INTO "investment_metrics" VALUES('habitaclia_b9b0c745-6379-4a84-915f-237e7f6d1e46',6.52,4.89,4.89,20.4,1065.0,196000.0,63.9,'{"gross_yield_score": 72.8, "price_per_m2_score": 74.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 47.8, "total": 63.9}','2026-12-10 16:51:36.302428');
 INSERT INTO "investment_metrics" VALUES('habitaclia_cb2ef15a-d6d4-431d-9040-b268f42ad69b',7.84,5.88,5.88,17.0,1821.2,278880.0,73.5,'{"gross_yield_score": 88.4, "price_per_m2_score": 85.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 63.2, "total": 73.5}','2026-12-10 16:52:00.145678');
@@ -69207,14 +69207,13 @@ Molins de Rei
 89 m²
 4 hab.
 1 baños','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-11-06 04:53:42.499698',1);
-INSERT INTO "listings" VALUES('habitaclia_c3f42160-a5f6-409d-b61a-19f3925672f5','habitaclia','c3f42160-a5f6-409d-b61a-19f3925672f5','https://www.habitaclia.com/comprar/bajo/molins-de-rei/c3f42160-a5f6-409d-b61a-19f3925672f5/d','Bajo en venta en Av Mancomunitat',90000.0,70.0,1.28571428571428577e+03,1,1,NULL,NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'Oportunidad
-1/12
+INSERT INTO "listings" VALUES('habitaclia_c3f42160-a5f6-409d-b61a-19f3925672f5','habitaclia','c3f42160-a5f6-409d-b61a-19f3925672f5','https://www.habitaclia.com/comprar/bajo/molins-de-rei/c3f42160-a5f6-409d-b61a-19f3925672f5/d','Bajo en venta en Av Mancomunitat',90000.0,70.0,1.28571428571428577e+03,1,1,NULL,NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/12
 90.000 €
 Bajo en venta en Av Mancomunitat
 Molins de Rei, Barcelona
 70 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.780688',1);
+1 baños','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.522875',1);
 INSERT INTO "listings" VALUES('habitaclia_e1c79b3c-b60c-4034-add2-8e383c1ce103','habitaclia','e1c79b3c-b60c-4034-add2-8e383c1ce103','https://www.habitaclia.com/comprar/duplex/molins-de-rei/e1c79b3c-b60c-4034-add2-8e383c1ce103/d','Dúplex con balcón en venta en Carrer d''Àngel Guimerà',269000.0,99.0,2.71717171717171731e+03,3,2,'1ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'Oportunidad
 1/20
 269.000 €
@@ -69249,7 +69248,7 @@ Piso con balcón en venta en Molins de Rei
 Barcelona
 81 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.648049',1);
+1 baños','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.448607',1);
 INSERT INTO "listings" VALUES('habitaclia_0c484089-3a9b-478b-8e88-07335e0107e9','habitaclia','0c484089-3a9b-478b-8e88-07335e0107e9','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/0c484089-3a9b-478b-8e88-07335e0107e9/d','Piso con terraza en venta en Carrer Pep Ventura',259000.0,93.0,2784.94623655914,3,1,'2ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'Oportunidad
 1/32
 1
@@ -69277,7 +69276,7 @@ Molins de Rei, Barcelona
 73 m²
 3 hab.
 1 baños
-3º','[]',NULL,'[{"price": 260000.0, "date": "2026-10-26T20:57:20.109672"}, {"price": 245000.0, "date": "2026-10-26T21:38:21.143280"}, {"price": 260000.0, "date": "2026-10-27T02:57:58.913279"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.708199',1);
+3º','[]',NULL,'[{"price": 260000.0, "date": "2026-10-26T20:57:20.109672"}, {"price": 245000.0, "date": "2026-10-26T21:38:21.143280"}, {"price": 260000.0, "date": "2026-10-27T02:57:58.913279"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.473403',1);
 INSERT INTO "listings" VALUES('habitaclia_d2bf2cb6-17d1-4758-bd92-79424a561464','habitaclia','d2bf2cb6-17d1-4758-bd92-79424a561464','https://www.habitaclia.com/comprar/atico/molins-de-rei/d2bf2cb6-17d1-4758-bd92-79424a561464/d','Ático con terraza en venta en Sant Pere de Romani',165000.0,70.0,2.35714285714285733e+03,2,1,NULL,NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/14
 165.000 €
 Ático con terraza en venta en Sant Pere de Romani
@@ -69295,13 +69294,14 @@ Molins de Rei, Barcelona
 4 hab.
 2 baños
 3º','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-11-26 20:18:32.572901',1);
-INSERT INTO "listings" VALUES('habitaclia_d190946e-6cb2-43ab-9b68-c96c377eb49d','habitaclia','d190946e-6cb2-43ab-9b68-c96c377eb49d','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/d190946e-6cb2-43ab-9b68-c96c377eb49d/d','Piso con ascensor en venta en Molins de Rei',163908.0,94.0,1.74370212765957444e+03,2,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
-163.908 €
+INSERT INTO "listings" VALUES('habitaclia_d190946e-6cb2-43ab-9b68-c96c377eb49d','habitaclia','d190946e-6cb2-43ab-9b68-c96c377eb49d','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/d190946e-6cb2-43ab-9b68-c96c377eb49d/d','Piso con ascensor en venta en Molins de Rei',163903.0,94.0,1.74364893617021266e+03,2,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
+163.903 €
+Ha bajado 5 €
 Piso con ascensor en venta en Molins de Rei
 Barcelona
 94 m²
 2 hab.
-2 baños','[]',NULL,'[{"price": 163895.0, "date": "2026-10-26T14:18:17.233066"}, {"price": 163904.0, "date": "2026-10-27T15:03:23.186219"}, {"price": 163895.0, "date": "2026-10-28T20:48:15.747631"}, {"price": 163901.0, "date": "2026-10-29T15:44:31.901422"}, {"price": 163898.0, "date": "2026-11-03T01:32:02.163877"}, {"price": 163899.0, "date": "2026-11-03T14:33:03.701627"}, {"price": 163903.0, "date": "2026-11-04T18:28:06.001961"}, {"price": 176896.0, "date": "2026-11-04T23:56:22.845577"}, {"price": 163903.0, "date": "2026-11-05T00:33:56.240522"}, {"price": 176896.0, "date": "2026-11-05T16:52:36.189722"}, {"price": 176905.0, "date": "2026-11-06T17:21:09.702391"}, {"price": 176899.0, "date": "2026-11-09T14:43:42.239466"}, {"price": 176904.0, "date": "2026-11-09T15:56:24.178475"}, {"price": 176899.0, "date": "2026-11-09T19:04:03.614999"}, {"price": 176904.0, "date": "2026-11-10T18:41:42.859576"}, {"price": 176895.0, "date": "2026-11-10T19:05:17.369641"}, {"price": 176904.0, "date": "2026-11-10T19:22:33.590897"}, {"price": 176895.0, "date": "2026-11-11T14:47:18.020650"}, {"price": 176901.0, "date": "2026-11-12T22:19:41.239785"}, {"price": 176898.0, "date": "2026-11-13T22:27:58.957489"}, {"price": 176904.0, "date": "2026-11-16T18:36:40.476714"}, {"price": 176898.0, "date": "2026-11-16T18:56:32.227936"}, {"price": 176904.0, "date": "2026-11-17T01:59:58.138039"}, {"price": 176898.0, "date": "2026-11-17T14:22:46.195218"}, {"price": 176903.0, "date": "2026-11-18T17:17:07.615160"}, {"price": 176896.0, "date": "2026-11-19T15:52:20.262083"}, {"price": 176799.0, "date": "2026-11-23T17:11:56.234789"}, {"price": 176805.0, "date": "2026-11-24T13:22:18.990536"}, {"price": 163899.0, "date": "2026-11-25T10:07:42.129006"}, {"price": 163897.0, "date": "2026-11-27T11:04:38.759836"}, {"price": 163904.0, "date": "2026-11-30T14:56:01.567436"}, {"price": 163898.0, "date": "2026-12-01T16:30:33.589417"}, {"price": 163909.0, "date": "2026-12-02T14:11:11.650111"}, {"price": 163902.0, "date": "2026-12-03T16:15:13.379762"}, {"price": 163907.0, "date": "2026-12-04T18:38:34.135113"}, {"price": 163911.0, "date": "2026-12-08T13:17:25.643889"}, {"price": 163905.0, "date": "2026-12-09T09:33:48.159555"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.479480',1);
+2 baños','[]',NULL,'[{"price": 163895.0, "date": "2026-10-26T14:18:17.233066"}, {"price": 163904.0, "date": "2026-10-27T15:03:23.186219"}, {"price": 163895.0, "date": "2026-10-28T20:48:15.747631"}, {"price": 163901.0, "date": "2026-10-29T15:44:31.901422"}, {"price": 163898.0, "date": "2026-11-03T01:32:02.163877"}, {"price": 163899.0, "date": "2026-11-03T14:33:03.701627"}, {"price": 163903.0, "date": "2026-11-04T18:28:06.001961"}, {"price": 176896.0, "date": "2026-11-04T23:56:22.845577"}, {"price": 163903.0, "date": "2026-11-05T00:33:56.240522"}, {"price": 176896.0, "date": "2026-11-05T16:52:36.189722"}, {"price": 176905.0, "date": "2026-11-06T17:21:09.702391"}, {"price": 176899.0, "date": "2026-11-09T14:43:42.239466"}, {"price": 176904.0, "date": "2026-11-09T15:56:24.178475"}, {"price": 176899.0, "date": "2026-11-09T19:04:03.614999"}, {"price": 176904.0, "date": "2026-11-10T18:41:42.859576"}, {"price": 176895.0, "date": "2026-11-10T19:05:17.369641"}, {"price": 176904.0, "date": "2026-11-10T19:22:33.590897"}, {"price": 176895.0, "date": "2026-11-11T14:47:18.020650"}, {"price": 176901.0, "date": "2026-11-12T22:19:41.239785"}, {"price": 176898.0, "date": "2026-11-13T22:27:58.957489"}, {"price": 176904.0, "date": "2026-11-16T18:36:40.476714"}, {"price": 176898.0, "date": "2026-11-16T18:56:32.227936"}, {"price": 176904.0, "date": "2026-11-17T01:59:58.138039"}, {"price": 176898.0, "date": "2026-11-17T14:22:46.195218"}, {"price": 176903.0, "date": "2026-11-18T17:17:07.615160"}, {"price": 176896.0, "date": "2026-11-19T15:52:20.262083"}, {"price": 176799.0, "date": "2026-11-23T17:11:56.234789"}, {"price": 176805.0, "date": "2026-11-24T13:22:18.990536"}, {"price": 163899.0, "date": "2026-11-25T10:07:42.129006"}, {"price": 163897.0, "date": "2026-11-27T11:04:38.759836"}, {"price": 163904.0, "date": "2026-11-30T14:56:01.567436"}, {"price": 163898.0, "date": "2026-12-01T16:30:33.589417"}, {"price": 163909.0, "date": "2026-12-02T14:11:11.650111"}, {"price": 163902.0, "date": "2026-12-03T16:15:13.379762"}, {"price": 163907.0, "date": "2026-12-04T18:38:34.135113"}, {"price": 163911.0, "date": "2026-12-08T13:17:25.643889"}, {"price": 163905.0, "date": "2026-12-09T09:33:48.159555"}, {"price": 163908.0, "date": "2026-12-10T16:51:05.479480"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.349109',1);
 INSERT INTO "listings" VALUES('habitaclia_094bf0ac-d939-439f-a223-b7d23eac40c3','habitaclia','094bf0ac-d939-439f-a223-b7d23eac40c3','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/094bf0ac-d939-439f-a223-b7d23eac40c3/d','Piso en venta en Molins de Rei',248814.0,71.0,3.50442253521126758e+03,2,1,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/8
 248.814 €
 Ha bajado 3 €
@@ -69319,7 +69319,7 @@ Barcelona
 118 m²
 4 hab.
 2 baños
-5º','[]',NULL,'[{"price": 320000.0, "date": "2026-10-29T15:44:31.935137"}, {"price": 315000.0, "date": "2026-12-01T03:15:46.857354"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.997212',1);
+5º','[]',NULL,'[{"price": 320000.0, "date": "2026-10-29T15:44:31.935137"}, {"price": 315000.0, "date": "2026-12-01T03:15:46.857354"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.647447',1);
 INSERT INTO "listings" VALUES('habitaclia_4ea05a78-d382-4541-b699-b8a47a12d947','habitaclia','4ea05a78-d382-4541-b699-b8a47a12d947','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/4ea05a78-d382-4541-b699-b8a47a12d947/d','Piso en venta en Molins de Rei',280000.0,135.0,2.0740740740740739e+03,4,2,'3ª planta',NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/37
 1
 280.000 €
@@ -69329,7 +69329,7 @@ Barcelona
 135 m²
 4 hab.
 2 baños
-3º','[]',NULL,'[{"price": 310000.0, "date": "2026-11-06T22:38:26.587962"}, {"price": 295000.0, "date": "2026-12-07T05:51:17.938368"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.948123',1);
+3º','[]',NULL,'[{"price": 310000.0, "date": "2026-11-06T22:38:26.587962"}, {"price": 295000.0, "date": "2026-12-07T05:51:17.938368"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.622496',1);
 INSERT INTO "listings" VALUES('habitaclia_677ddb68-5048-477b-8b08-d1dc865e4dfe','habitaclia','677ddb68-5048-477b-8b08-d1dc865e4dfe','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/677ddb68-5048-477b-8b08-d1dc865e4dfe/d','Piso con balcón en venta en Molins de Rei',265000.0,81.0,3.27160493827160507e+03,3,1,'2ª planta',NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/19
 265.000 €
 Piso con balcón en venta en Molins de Rei
@@ -69375,7 +69375,7 @@ Molins de Rei, Barcelona
 90 m²
 2 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.870833',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.572809',1);
 INSERT INTO "listings" VALUES('habitaclia_bca06f36-b630-4166-a008-2a423923d9e8','habitaclia','bca06f36-b630-4166-a008-2a423923d9e8','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/bca06f36-b630-4166-a008-2a423923d9e8/d','Piso con ascensor en venta en Menendez Pelayo',269000.0,101.0,2.66336633663366319e+03,3,2,'2ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1
 269.000 €
 Piso con ascensor en venta en Menendez Pelayo
@@ -69399,7 +69399,7 @@ Molins de Rei, Barcelona
 90 m²
 2 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 16:51:05.823373',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-10 20:53:05.547649',1);
 INSERT INTO "listings" VALUES('habitaclia_1ca175ac-065e-425f-af3f-541f94d3ac12','habitaclia','1ca175ac-065e-425f-af3f-541f94d3ac12','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/1ca175ac-065e-425f-af3f-541f94d3ac12/d','Bajo en venta en Pi i Margall 36',33500.0,136.0,2.46323529411764695e+02,3,1,NULL,NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1
 33.500 €
 Bajo en venta en Pi i Margall 36
@@ -69482,21 +69482,21 @@ La Salut, Sant Feliu de Llobregat
 2 hab.
 1 baños
 Bajos / Planta baja','[]',NULL,'[]','2026-10-23 09:55:32.518939','2026-12-09 18:00:13.426810',1);
-INSERT INTO "listings" VALUES('habitaclia_a7a0c76b-af33-40a3-9d17-ca9c2a0f6189','habitaclia','a7a0c76b-af33-40a3-9d17-ca9c2a0f6189','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/a7a0c76b-af33-40a3-9d17-ca9c2a0f6189/d','Piso en venta en La Salut',235905.0,76.0,3.10401315789473665e+03,4,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
-235.905 €
+INSERT INTO "listings" VALUES('habitaclia_a7a0c76b-af33-40a3-9d17-ca9c2a0f6189','habitaclia','a7a0c76b-af33-40a3-9d17-ca9c2a0f6189','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/a7a0c76b-af33-40a3-9d17-ca9c2a0f6189/d','Piso en venta en La Salut',235899.0,76.0,3.10393421052631583e+03,4,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
+235.899 €
+Ha bajado 6 €
 Piso en venta en La Salut
 Sant Feliu de Llobregat, Barcelona
 76 m²
 4 hab.
-1 baños','[]',NULL,'[{"price": 231477.0, "date": "2026-10-26T14:18:36.206055"}, {"price": 231482.0, "date": "2026-10-27T15:03:38.486181"}, {"price": 231477.0, "date": "2026-10-28T20:48:26.061929"}, {"price": 231484.0, "date": "2026-10-29T15:44:45.370541"}, {"price": 231475.0, "date": "2026-11-03T01:32:06.510990"}, {"price": 231476.0, "date": "2026-11-03T14:33:08.804866"}, {"price": 231481.0, "date": "2026-11-04T18:28:11.188971"}, {"price": 215798.0, "date": "2026-11-04T23:56:28.045910"}, {"price": 231481.0, "date": "2026-11-05T00:34:04.165090"}, {"price": 215798.0, "date": "2026-11-05T16:52:43.961331"}, {"price": 215803.0, "date": "2026-11-06T17:21:14.236890"}, {"price": 215796.0, "date": "2026-11-09T14:43:46.815282"}, {"price": 215802.0, "date": "2026-11-09T15:56:32.618835"}, {"price": 215796.0, "date": "2026-11-09T19:04:08.368803"}, {"price": 215802.0, "date": "2026-11-10T18:41:48.241014"}, {"price": 215797.0, "date": "2026-11-10T19:05:30.125123"}, {"price": 215802.0, "date": "2026-11-10T19:22:38.869718"}, {"price": 215797.0, "date": "2026-11-11T14:47:25.263392"}, {"price": 215804.0, "date": "2026-11-12T22:19:48.826221"}, {"price": 215795.0, "date": "2026-11-13T22:28:03.469075"}, {"price": 215802.0, "date": "2026-11-16T18:15:47.658031"}, {"price": 215795.0, "date": "2026-11-17T14:22:54.117006"}, {"price": 215801.0, "date": "2026-11-18T17:17:15.691985"}, {"price": 215798.0, "date": "2026-11-19T22:04:06.764919"}, {"price": 215803.0, "date": "2026-11-20T15:29:05.044500"}, {"price": 215696.0, "date": "2026-11-23T17:12:01.109066"}, {"price": 215703.0, "date": "2026-11-24T13:22:24.067954"}, {"price": 215696.0, "date": "2026-11-25T10:07:46.870826"}, {"price": 235905.0, "date": "2026-11-26T13:47:17.783924"}, {"price": 235899.0, "date": "2026-11-27T11:04:43.728373"}, {"price": 235902.0, "date": "2026-11-30T14:56:07.171092"}, {"price": 235895.0, "date": "2026-12-01T16:30:38.521730"}, {"price": 235901.0, "date": "2026-12-02T14:11:16.474442"}, {"price": 235898.0, "date": "2026-12-03T16:15:18.951480"}, {"price": 235904.0, "date": "2026-12-04T18:38:39.978910"}, {"price": 235895.0, "date": "2026-12-07T14:05:28.102220"}, {"price": 235903.0, "date": "2026-12-08T13:17:30.641083"}, {"price": 235896.0, "date": "2026-12-09T09:33:54.004266"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:13.879323',1);
-INSERT INTO "listings" VALUES('habitaclia_d85da9aa-8778-4a47-9056-9984c5036cf8','habitaclia','d85da9aa-8778-4a47-9056-9984c5036cf8','https://www.habitaclia.com/comprar/planta-intermedia/can-calders/sant-feliu-de-llobregat/d85da9aa-8778-4a47-9056-9984c5036cf8/d','Piso en venta en Can Calders',244196.0,91.0,2.68347252747252741e+03,3,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
-244.196 €
-Ha bajado 7 €
+1 baños','[]',NULL,'[{"price": 231477.0, "date": "2026-10-26T14:18:36.206055"}, {"price": 231482.0, "date": "2026-10-27T15:03:38.486181"}, {"price": 231477.0, "date": "2026-10-28T20:48:26.061929"}, {"price": 231484.0, "date": "2026-10-29T15:44:45.370541"}, {"price": 231475.0, "date": "2026-11-03T01:32:06.510990"}, {"price": 231476.0, "date": "2026-11-03T14:33:08.804866"}, {"price": 231481.0, "date": "2026-11-04T18:28:11.188971"}, {"price": 215798.0, "date": "2026-11-04T23:56:28.045910"}, {"price": 231481.0, "date": "2026-11-05T00:34:04.165090"}, {"price": 215798.0, "date": "2026-11-05T16:52:43.961331"}, {"price": 215803.0, "date": "2026-11-06T17:21:14.236890"}, {"price": 215796.0, "date": "2026-11-09T14:43:46.815282"}, {"price": 215802.0, "date": "2026-11-09T15:56:32.618835"}, {"price": 215796.0, "date": "2026-11-09T19:04:08.368803"}, {"price": 215802.0, "date": "2026-11-10T18:41:48.241014"}, {"price": 215797.0, "date": "2026-11-10T19:05:30.125123"}, {"price": 215802.0, "date": "2026-11-10T19:22:38.869718"}, {"price": 215797.0, "date": "2026-11-11T14:47:25.263392"}, {"price": 215804.0, "date": "2026-11-12T22:19:48.826221"}, {"price": 215795.0, "date": "2026-11-13T22:28:03.469075"}, {"price": 215802.0, "date": "2026-11-16T18:15:47.658031"}, {"price": 215795.0, "date": "2026-11-17T14:22:54.117006"}, {"price": 215801.0, "date": "2026-11-18T17:17:15.691985"}, {"price": 215798.0, "date": "2026-11-19T22:04:06.764919"}, {"price": 215803.0, "date": "2026-11-20T15:29:05.044500"}, {"price": 215696.0, "date": "2026-11-23T17:12:01.109066"}, {"price": 215703.0, "date": "2026-11-24T13:22:24.067954"}, {"price": 215696.0, "date": "2026-11-25T10:07:46.870826"}, {"price": 235905.0, "date": "2026-11-26T13:47:17.783924"}, {"price": 235899.0, "date": "2026-11-27T11:04:43.728373"}, {"price": 235902.0, "date": "2026-11-30T14:56:07.171092"}, {"price": 235895.0, "date": "2026-12-01T16:30:38.521730"}, {"price": 235901.0, "date": "2026-12-02T14:11:16.474442"}, {"price": 235898.0, "date": "2026-12-03T16:15:18.951480"}, {"price": 235904.0, "date": "2026-12-04T18:38:39.978910"}, {"price": 235895.0, "date": "2026-12-07T14:05:28.102220"}, {"price": 235903.0, "date": "2026-12-08T13:17:30.641083"}, {"price": 235896.0, "date": "2026-12-09T09:33:54.004266"}, {"price": 235905.0, "date": "2026-12-10T16:51:13.879323"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:10.885297',1);
+INSERT INTO "listings" VALUES('habitaclia_d85da9aa-8778-4a47-9056-9984c5036cf8','habitaclia','d85da9aa-8778-4a47-9056-9984c5036cf8','https://www.habitaclia.com/comprar/planta-intermedia/can-calders/sant-feliu-de-llobregat/d85da9aa-8778-4a47-9056-9984c5036cf8/d','Piso en venta en Can Calders',244205.0,91.0,2.68357142857142844e+03,3,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
+244.205 €
 Piso en venta en Can Calders
 Sant Feliu de Llobregat, Barcelona
 91 m²
 3 hab.
-1 baños','[]',NULL,'[{"price": 218742.0, "date": "2026-10-26T14:18:36.401378"}, {"price": 218739.0, "date": "2026-10-27T15:03:38.511691"}, {"price": 218742.0, "date": "2026-10-28T20:48:26.074042"}, {"price": 218737.0, "date": "2026-10-29T15:44:45.386595"}, {"price": 218744.0, "date": "2026-11-03T01:32:06.491739"}, {"price": 218743.0, "date": "2026-11-03T14:33:08.785726"}, {"price": 218735.0, "date": "2026-11-04T18:28:11.167474"}, {"price": 218741.0, "date": "2026-11-04T23:56:28.024640"}, {"price": 218735.0, "date": "2026-11-05T00:34:04.142188"}, {"price": 218741.0, "date": "2026-11-05T16:52:43.940658"}, {"price": 218738.0, "date": "2026-11-06T17:21:14.223770"}, {"price": 218743.0, "date": "2026-11-09T14:43:46.798455"}, {"price": 218739.0, "date": "2026-11-09T15:56:32.594156"}, {"price": 218743.0, "date": "2026-11-09T19:04:08.354000"}, {"price": 218739.0, "date": "2026-11-10T18:41:48.216986"}, {"price": 218742.0, "date": "2026-11-10T19:05:30.102014"}, {"price": 218739.0, "date": "2026-11-10T19:22:38.846586"}, {"price": 218742.0, "date": "2026-11-11T14:47:25.246167"}, {"price": 218737.0, "date": "2026-11-12T22:19:48.803417"}, {"price": 218744.0, "date": "2026-11-13T22:28:03.451481"}, {"price": 218739.0, "date": "2026-11-16T18:15:47.632095"}, {"price": 218744.0, "date": "2026-11-17T14:22:54.100773"}, {"price": 218735.0, "date": "2026-11-18T17:17:15.665417"}, {"price": 218741.0, "date": "2026-11-19T22:04:06.748226"}, {"price": 218738.0, "date": "2026-11-20T15:29:05.012511"}, {"price": 218643.0, "date": "2026-11-23T17:12:01.081560"}, {"price": 218638.0, "date": "2026-11-24T13:22:24.042381"}, {"price": 218643.0, "date": "2026-11-25T10:07:46.847414"}, {"price": 218636.0, "date": "2026-11-26T13:47:17.752676"}, {"price": 218645.0, "date": "2026-11-27T11:04:43.699060"}, {"price": 244199.0, "date": "2026-11-30T14:56:07.137733"}, {"price": 244204.0, "date": "2026-12-01T16:30:38.495828"}, {"price": 244195.0, "date": "2026-12-02T14:11:16.449036"}, {"price": 244201.0, "date": "2026-12-03T16:15:18.917151"}, {"price": 244197.0, "date": "2026-12-04T18:38:39.941295"}, {"price": 244204.0, "date": "2026-12-07T14:05:28.065376"}, {"price": 244198.0, "date": "2026-12-08T13:17:30.617214"}, {"price": 244203.0, "date": "2026-12-09T09:33:53.967495"}]','2026-10-23 09:55:32.518939','2026-12-10 16:51:13.841114',1);
+1 baños','[]',NULL,'[{"price": 218742.0, "date": "2026-10-26T14:18:36.401378"}, {"price": 218739.0, "date": "2026-10-27T15:03:38.511691"}, {"price": 218742.0, "date": "2026-10-28T20:48:26.074042"}, {"price": 218737.0, "date": "2026-10-29T15:44:45.386595"}, {"price": 218744.0, "date": "2026-11-03T01:32:06.491739"}, {"price": 218743.0, "date": "2026-11-03T14:33:08.785726"}, {"price": 218735.0, "date": "2026-11-04T18:28:11.167474"}, {"price": 218741.0, "date": "2026-11-04T23:56:28.024640"}, {"price": 218735.0, "date": "2026-11-05T00:34:04.142188"}, {"price": 218741.0, "date": "2026-11-05T16:52:43.940658"}, {"price": 218738.0, "date": "2026-11-06T17:21:14.223770"}, {"price": 218743.0, "date": "2026-11-09T14:43:46.798455"}, {"price": 218739.0, "date": "2026-11-09T15:56:32.594156"}, {"price": 218743.0, "date": "2026-11-09T19:04:08.354000"}, {"price": 218739.0, "date": "2026-11-10T18:41:48.216986"}, {"price": 218742.0, "date": "2026-11-10T19:05:30.102014"}, {"price": 218739.0, "date": "2026-11-10T19:22:38.846586"}, {"price": 218742.0, "date": "2026-11-11T14:47:25.246167"}, {"price": 218737.0, "date": "2026-11-12T22:19:48.803417"}, {"price": 218744.0, "date": "2026-11-13T22:28:03.451481"}, {"price": 218739.0, "date": "2026-11-16T18:15:47.632095"}, {"price": 218744.0, "date": "2026-11-17T14:22:54.100773"}, {"price": 218735.0, "date": "2026-11-18T17:17:15.665417"}, {"price": 218741.0, "date": "2026-11-19T22:04:06.748226"}, {"price": 218738.0, "date": "2026-11-20T15:29:05.012511"}, {"price": 218643.0, "date": "2026-11-23T17:12:01.081560"}, {"price": 218638.0, "date": "2026-11-24T13:22:24.042381"}, {"price": 218643.0, "date": "2026-11-25T10:07:46.847414"}, {"price": 218636.0, "date": "2026-11-26T13:47:17.752676"}, {"price": 218645.0, "date": "2026-11-27T11:04:43.699060"}, {"price": 244199.0, "date": "2026-11-30T14:56:07.137733"}, {"price": 244204.0, "date": "2026-12-01T16:30:38.495828"}, {"price": 244195.0, "date": "2026-12-02T14:11:16.449036"}, {"price": 244201.0, "date": "2026-12-03T16:15:18.917151"}, {"price": 244197.0, "date": "2026-12-04T18:38:39.941295"}, {"price": 244204.0, "date": "2026-12-07T14:05:28.065376"}, {"price": 244198.0, "date": "2026-12-08T13:17:30.617214"}, {"price": 244203.0, "date": "2026-12-09T09:33:53.967495"}, {"price": 244196.0, "date": "2026-12-10T16:51:13.841114"}]','2026-10-23 09:55:32.518939','2026-12-10 20:53:10.842628',1);
 INSERT INTO "listings" VALUES('habitaclia_fceb8b16-347a-4452-af62-ebe570f60827','habitaclia','fceb8b16-347a-4452-af62-ebe570f60827','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/fceb8b16-347a-4452-af62-ebe570f60827/d','Piso en venta en La Salut',195104.0,79.0,2.46967088607594951e+03,2,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
 195.104 €
 Ha bajado 3 €
@@ -75880,7 +75880,7 @@ Roses - Castellbell, Sant Feliu de Llobregat
 73 m²
 3 hab.
 1 baños
-1º','[]',NULL,'[{"price": 295000.0, "date": "2026-11-19T15:52:25.343874"}]','2026-10-27 20:58:13.483174','2026-12-10 16:51:13.707558',1);
+1º','[]',NULL,'[{"price": 295000.0, "date": "2026-11-19T15:52:25.343874"}]','2026-10-27 20:58:13.483174','2026-12-10 20:53:10.765916',1);
 INSERT INTO "listings" VALUES('habitaclia_2401598f-d633-4d77-9196-6898f72f0a01','habitaclia','2401598f-d633-4d77-9196-6898f72f0a01','https://www.habitaclia.com/comprar/bajo/centre-can-nadal/sant-feliu-de-llobregat/2401598f-d633-4d77-9196-6898f72f0a01/d','Bajo con terraza en venta en Centre - Can Nadal',190000.0,116.0,1.6379310344827586e+03,1,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'Oportunidad
 1/21
 190.000 €
@@ -75888,7 +75888,7 @@ Bajo con terraza en venta en Centre - Can Nadal
 Sant Feliu de Llobregat, Barcelona
 116 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-10-27 20:58:13.530716','2026-12-10 16:51:13.672058',1);
+1 baños','[]',NULL,'[]','2026-10-27 20:58:13.530716','2026-12-10 20:53:10.740975',1);
 INSERT INTO "listings" VALUES('habitaclia_ea24fdc4-b469-4c89-8cd9-1269d2e10e79','habitaclia','ea24fdc4-b469-4c89-8cd9-1269d2e10e79','https://www.habitaclia.com/comprar/planta-intermedia/boix/sant-ildefons/cornella-de-llobregat/ea24fdc4-b469-4c89-8cd9-1269d2e10e79/d','Bajo con terraza en venta en Boix',215000.0,71.0,3.02816901408450712e+03,3,1,NULL,NULL,NULL,NULL,'sant ildefons','cornellà de llobregat',NULL,'Oportunidad
 1/8
 215.000 €
@@ -76819,7 +76819,7 @@ Molins de Rei, Barcelona
 92 m²
 2 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-10-28 21:23:28.106427','2026-12-10 16:51:05.744086',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-10-28 21:23:28.106427','2026-12-10 20:53:05.498293',1);
 INSERT INTO "listings" VALUES('habitaclia_6047e8f8-45ae-4181-b40f-f6c4de6d2e0f','habitaclia','6047e8f8-45ae-4181-b40f-f6c4de6d2e0f','https://www.habitaclia.com/comprar/planta-intermedia/calle-moli/can-vidalet/esplugues-de-llobregat/6047e8f8-45ae-4181-b40f-f6c4de6d2e0f/d','Piso en venta en Calle Moli',207000.0,72.0,2875.0,2,1,'1ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/24
 207.000 €
 Piso en venta en Calle Moli
@@ -78399,7 +78399,7 @@ Barcelona
 118 m²
 4 hab.
 2 baños
-5º','[]',NULL,'[{"price": 315000.0, "date": "2026-12-01T03:15:46.416780"}]','2026-10-29 16:17:35.802268','2026-12-10 16:51:05.402993',1);
+5º','[]',NULL,'[{"price": 315000.0, "date": "2026-12-01T03:15:46.416780"}]','2026-10-29 16:17:35.802268','2026-12-10 20:53:05.299879',1);
 INSERT INTO "listings" VALUES('habitaclia_55812dca-7bb3-45d9-8ae0-d248693eb53a','habitaclia','55812dca-7bb3-45d9-8ae0-d248693eb53a','https://www.habitaclia.com/comprar/atico/carrer-de-la-independencia/bonavista-bufala-morera/badalona/55812dca-7bb3-45d9-8ae0-d248693eb53a/d','Ático con terraza en venta en Carrer de la Independència',240000.0,80.0,3000.0,2,1,'ático',NULL,NULL,NULL,'bufala','badalona',NULL,'1/36
 1
 240.000 €
@@ -79595,7 +79595,7 @@ Molins de Rei, Barcelona
 95 m²
 3 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-10-30 14:29:56.499496','2026-12-10 16:51:05.356333',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-10-30 14:29:56.499496','2026-12-10 20:53:05.274912',1);
 INSERT INTO "listings" VALUES('idealista_112951931','idealista','112951931','https://www.idealista.com/inmueble/112951931/','Piso en venta en Ferradura, La Verneda I La Pau, Barcelona',275000.0,65.0,4.23076923076923048e+03,3,1,'2ª planta',NULL,41.4220174,2.1971576,'la verneda i la pau','barcelona',NULL,'con ascensor · piso interior · buen estado
 Te presentamos esta vivienda situada en Carrer Santander, Barcelona, con una superficie de 65 m² construidos y 58 m² útiles, ubicada en una finca que dispone de ascensor.
 
@@ -82583,14 +82583,14 @@ Molins de Rei, Barcelona
 66 m²
 3 hab.
 1 baños
-1º','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 16:51:05.440840',1);
+1º','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 20:53:05.324465',1);
 INSERT INTO "listings" VALUES('habitaclia_8e626c55-3e50-4ddb-92f0-6d422bca4ad2','habitaclia','8e626c55-3e50-4ddb-92f0-6d422bca4ad2','https://www.habitaclia.com/comprar/bajo/molins-de-rei/8e626c55-3e50-4ddb-92f0-6d422bca4ad2/d','Bajo en venta en Av Mancomunitat',215000.0,63.0,3.41269841269841253e+03,3,1,NULL,NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/12
 215.000 €
 Bajo en venta en Av Mancomunitat
 Molins de Rei, Barcelona
 63 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 16:51:05.596318',1);
+1 baños','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 20:53:05.423317',1);
 INSERT INTO "listings" VALUES('habitaclia_6d750135-274c-4562-b281-5163d2c74b9a','habitaclia','6d750135-274c-4562-b281-5163d2c74b9a','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/6d750135-274c-4562-b281-5163d2c74b9a/d','Piso en venta en Carrer del Canal de la Infanta, 4',30000.0,69.0,4.34782608695652186e+02,3,1,'2ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/13
 30.000 €
 Piso en venta en Carrer del Canal de la Infanta, 4
@@ -82606,7 +82606,7 @@ Barcelona
 60 m²
 3 hab.
 1 baños
-3º','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 16:51:05.907556',1);
+3º','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 20:53:05.597268',1);
 INSERT INTO "listings" VALUES('habitaclia_6d13d1c2-3e23-4f4f-aab1-7ef6f8801e57','habitaclia','6d13d1c2-3e23-4f4f-aab1-7ef6f8801e57','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/6d13d1c2-3e23-4f4f-aab1-7ef6f8801e57/d','Piso con balcón en venta en Carrer Sant Pere de Romaní',165000.0,60.0,2750.0,3,1,'4ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'Oportunidad
 1/16
 165.000 €
@@ -82623,7 +82623,7 @@ Piso en venta en Santa Creu
 Can Calders, Sant Feliu de Llobregat
 65 m²
 2 hab.
-1 baños','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 16:51:13.633552',1);
+1 baños','[]',NULL,'[]','2026-10-29 21:16:44.448747','2026-12-10 20:53:10.715935',1);
 INSERT INTO "listings" VALUES('habitaclia_e43e7ff9-7bb5-4937-ba06-3a1c811e5a97','habitaclia','e43e7ff9-7bb5-4937-ba06-3a1c811e5a97','https://www.habitaclia.com/comprar/planta-intermedia/centre-can-nadal/sant-feliu-de-llobregat/e43e7ff9-7bb5-4937-ba06-3a1c811e5a97/d','Piso en venta en Centre - Can Nadal',231140.0,68.0,3.39911764705882342e+03,3,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1
 231.140 €
 Piso en venta en Centre - Can Nadal
@@ -82648,15 +82648,14 @@ Roses - Castellbell, Sant Feliu de Llobregat
 64 m²
 3 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[{"price": 249000.0, "date": "2026-11-20T23:16:57.726105"}]','2026-10-29 21:16:44.448747','2026-12-10 16:51:13.743265',1);
-INSERT INTO "listings" VALUES('habitaclia_9c448890-1241-4d52-a827-e969e4bfc05e','habitaclia','9c448890-1241-4d52-a827-e969e4bfc05e','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/9c448890-1241-4d52-a827-e969e4bfc05e/d','Piso en venta en La Salut',221096.0,66.0,3.34993939393939399e+03,4,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
-221.096 €
-Ha bajado 7 €
+Bajos / Planta baja','[]',NULL,'[{"price": 249000.0, "date": "2026-11-20T23:16:57.726105"}]','2026-10-29 21:16:44.448747','2026-12-10 20:53:10.790770',1);
+INSERT INTO "listings" VALUES('habitaclia_9c448890-1241-4d52-a827-e969e4bfc05e','habitaclia','9c448890-1241-4d52-a827-e969e4bfc05e','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/9c448890-1241-4d52-a827-e969e4bfc05e/d','Piso en venta en La Salut',221105.0,66.0,3.3500757575757575e+03,4,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/3
+221.105 €
 Piso en venta en La Salut
 Sant Feliu de Llobregat, Barcelona
 66 m²
 4 hab.
-1 baños','[]',NULL,'[{"price": 198164.0, "date": "2026-11-03T01:32:06.472372"}, {"price": 198163.0, "date": "2026-11-03T14:33:08.766575"}, {"price": 198155.0, "date": "2026-11-04T18:28:11.146463"}, {"price": 198161.0, "date": "2026-11-04T23:56:28.003558"}, {"price": 198155.0, "date": "2026-11-05T00:34:04.119509"}, {"price": 198161.0, "date": "2026-11-05T16:52:43.920306"}, {"price": 198158.0, "date": "2026-11-06T17:21:14.210864"}, {"price": 198163.0, "date": "2026-11-09T14:43:46.781747"}, {"price": 198159.0, "date": "2026-11-09T15:56:32.568932"}, {"price": 198163.0, "date": "2026-11-09T19:04:08.339006"}, {"price": 198159.0, "date": "2026-11-10T18:41:48.193680"}, {"price": 198162.0, "date": "2026-11-10T19:05:30.078824"}, {"price": 198159.0, "date": "2026-11-10T19:22:38.823560"}, {"price": 198162.0, "date": "2026-11-11T14:47:25.226212"}, {"price": 198157.0, "date": "2026-11-12T22:19:48.780988"}, {"price": 198164.0, "date": "2026-11-13T22:28:03.434041"}, {"price": 198159.0, "date": "2026-11-16T18:15:47.604959"}, {"price": 198164.0, "date": "2026-11-17T14:22:54.084767"}, {"price": 198155.0, "date": "2026-11-18T17:17:15.638563"}, {"price": 198161.0, "date": "2026-11-19T22:04:06.731446"}, {"price": 198158.0, "date": "2026-11-20T15:29:04.980971"}, {"price": 198063.0, "date": "2026-11-23T17:12:01.058486"}, {"price": 198058.0, "date": "2026-11-24T13:22:24.002408"}, {"price": 198063.0, "date": "2026-11-25T10:07:46.814769"}, {"price": 198056.0, "date": "2026-11-26T13:47:17.716736"}, {"price": 198065.0, "date": "2026-11-27T11:04:43.669847"}, {"price": 221099.0, "date": "2026-11-30T14:56:07.103563"}, {"price": 221104.0, "date": "2026-12-01T16:30:38.469714"}, {"price": 221095.0, "date": "2026-12-02T14:11:16.411975"}, {"price": 221101.0, "date": "2026-12-03T16:15:18.883097"}, {"price": 221097.0, "date": "2026-12-04T18:38:39.904198"}, {"price": 221104.0, "date": "2026-12-07T14:05:28.028665"}, {"price": 221098.0, "date": "2026-12-08T13:17:30.592962"}, {"price": 221103.0, "date": "2026-12-09T09:33:53.930474"}]','2026-10-29 21:16:44.448747','2026-12-10 16:51:13.792577',1);
+1 baños','[]',NULL,'[{"price": 198164.0, "date": "2026-11-03T01:32:06.472372"}, {"price": 198163.0, "date": "2026-11-03T14:33:08.766575"}, {"price": 198155.0, "date": "2026-11-04T18:28:11.146463"}, {"price": 198161.0, "date": "2026-11-04T23:56:28.003558"}, {"price": 198155.0, "date": "2026-11-05T00:34:04.119509"}, {"price": 198161.0, "date": "2026-11-05T16:52:43.920306"}, {"price": 198158.0, "date": "2026-11-06T17:21:14.210864"}, {"price": 198163.0, "date": "2026-11-09T14:43:46.781747"}, {"price": 198159.0, "date": "2026-11-09T15:56:32.568932"}, {"price": 198163.0, "date": "2026-11-09T19:04:08.339006"}, {"price": 198159.0, "date": "2026-11-10T18:41:48.193680"}, {"price": 198162.0, "date": "2026-11-10T19:05:30.078824"}, {"price": 198159.0, "date": "2026-11-10T19:22:38.823560"}, {"price": 198162.0, "date": "2026-11-11T14:47:25.226212"}, {"price": 198157.0, "date": "2026-11-12T22:19:48.780988"}, {"price": 198164.0, "date": "2026-11-13T22:28:03.434041"}, {"price": 198159.0, "date": "2026-11-16T18:15:47.604959"}, {"price": 198164.0, "date": "2026-11-17T14:22:54.084767"}, {"price": 198155.0, "date": "2026-11-18T17:17:15.638563"}, {"price": 198161.0, "date": "2026-11-19T22:04:06.731446"}, {"price": 198158.0, "date": "2026-11-20T15:29:04.980971"}, {"price": 198063.0, "date": "2026-11-23T17:12:01.058486"}, {"price": 198058.0, "date": "2026-11-24T13:22:24.002408"}, {"price": 198063.0, "date": "2026-11-25T10:07:46.814769"}, {"price": 198056.0, "date": "2026-11-26T13:47:17.716736"}, {"price": 198065.0, "date": "2026-11-27T11:04:43.669847"}, {"price": 221099.0, "date": "2026-11-30T14:56:07.103563"}, {"price": 221104.0, "date": "2026-12-01T16:30:38.469714"}, {"price": 221095.0, "date": "2026-12-02T14:11:16.411975"}, {"price": 221101.0, "date": "2026-12-03T16:15:18.883097"}, {"price": 221097.0, "date": "2026-12-04T18:38:39.904198"}, {"price": 221104.0, "date": "2026-12-07T14:05:28.028665"}, {"price": 221098.0, "date": "2026-12-08T13:17:30.592962"}, {"price": 221103.0, "date": "2026-12-09T09:33:53.930474"}, {"price": 221096.0, "date": "2026-12-10T16:51:13.792577"}]','2026-10-29 21:16:44.448747','2026-12-10 20:53:10.815749',1);
 INSERT INTO "listings" VALUES('habitaclia_a8572959-1b0c-4b70-acc3-97a254771730','habitaclia','a8572959-1b0c-4b70-acc3-97a254771730','https://www.habitaclia.com/comprar/planta-intermedia/calle-de-les-roses/roses-castellbell/sant-feliu-de-llobregat/a8572959-1b0c-4b70-acc3-97a254771730/d','Piso en entresuelo con ascensor en venta en Calle de les Roses',225000.0,65.0,3.46153846153846143e+03,3,1,NULL,NULL,NULL,NULL,'roses - castellbell','sant feliu de llobregat',NULL,'1/13
 225.000 €
 Ha bajado 25.000 €
@@ -105264,7 +105263,7 @@ Piso con ascensor en venta en Carrer Verge de Nuria
 Molins de Rei, Barcelona
 70 m²
 3 hab.
-1 baños','[]',NULL,'[{"price": 280000.0, "date": "2026-12-02T14:11:11.531519"}]','2026-11-04 18:47:35.449034','2026-12-10 16:51:05.312348',1);
+1 baños','[]',NULL,'[{"price": 280000.0, "date": "2026-12-02T14:11:11.531519"}]','2026-11-04 18:47:35.449034','2026-12-10 20:53:05.250147',1);
 INSERT INTO "listings" VALUES('habitaclia_4e8d5277-b31a-4fba-8533-2fc89d7b1ba9','habitaclia','4e8d5277-b31a-4fba-8533-2fc89d7b1ba9','https://www.habitaclia.com/comprar/vivienda/joaquim-prats-2/roses-castellbell/sant-feliu-de-llobregat/4e8d5277-b31a-4fba-8533-2fc89d7b1ba9/d','Casa en venta en Joaquim Prats 2',231200.0,91.0,2.54065934065934061e+03,3,1,NULL,NULL,NULL,NULL,'roses - castellbell','sant feliu de llobregat',NULL,'1/4
 231.200 €
 Casa en venta en Joaquim Prats 2
@@ -112853,7 +112852,7 @@ Centre - Can Nadal, Sant Feliu de Llobregat
 60 m²
 3 hab.
 1 baños
-3º','[]',NULL,'[]','2026-11-06 17:31:43.798713','2026-12-10 16:51:13.597970',1);
+3º','[]',NULL,'[]','2026-11-06 17:31:43.798713','2026-12-10 20:53:10.691013',1);
 INSERT INTO "listings" VALUES('habitaclia_9a73d565-8ce9-475b-b01b-6f051ac4bc4a','habitaclia','9a73d565-8ce9-475b-b01b-6f051ac4bc4a','https://www.habitaclia.com/comprar/planta-intermedia/bonavista-bufala-morera/badalona/9a73d565-8ce9-475b-b01b-6f051ac4bc4a/d','Piso en venta en Bonavista - Bufalà - Morera',274743.0,76.0,3.6150394736842104e+03,3,2,NULL,NULL,NULL,NULL,'bufala','badalona',NULL,'1/7
 274.743 €
 Ha bajado 5 €
@@ -114279,7 +114278,7 @@ Bajo con terraza en venta en Molins de Rei
 Barcelona
 91 m²
 1 hab.
-2 baños','[]',NULL,'[]','2026-11-06 22:57:30.010033','2026-12-10 16:51:05.275577',1);
+2 baños','[]',NULL,'[]','2026-11-06 22:57:30.010033','2026-12-10 20:53:05.225027',1);
 INSERT INTO "listings" VALUES('habitaclia_e923e52e-adf9-4937-a7fc-33ae193f227f','habitaclia','e923e52e-adf9-4937-a7fc-33ae193f227f','https://www.habitaclia.com/comprar/planta-intermedia/la-gavarra/cornella-de-llobregat/e923e52e-adf9-4937-a7fc-33ae193f227f/d','Piso con balcón en venta en La Gavarra',265000.0,66.0,4.01515151515151501e+03,3,1,'5ª planta',NULL,NULL,NULL,'cornellà de llobregat','cornellà de llobregat',NULL,'1/22
 265.000 €
 Piso con balcón en venta en La Gavarra
@@ -115862,7 +115861,7 @@ Adosado en venta en Calle Sant Rafael
 Molins de Rei, Barcelona
 145 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-11-08 21:10:33.928920','2026-12-10 16:51:05.233612',1);
+1 baños','[]',NULL,'[]','2026-11-08 21:10:33.928920','2026-12-10 20:53:05.198261',1);
 INSERT INTO "listings" VALUES('habitaclia_48fc827e-7258-48e8-a37d-c0c970d059d6','habitaclia','48fc827e-7258-48e8-a37d-c0c970d059d6','https://www.habitaclia.com/comprar/planta-intermedia/montigala-sant-crist/badalona/48fc827e-7258-48e8-a37d-c0c970d059d6/d','Piso con balcón en venta en Montigalà - Sant Crist',282000.0,96.0,2937.5,3,1,'5ª planta',NULL,NULL,NULL,'montigala','badalona',NULL,'1/28
 282.000 €
 Piso con balcón en venta en Montigalà - Sant Crist
@@ -128276,14 +128275,15 @@ INSERT INTO "listings" VALUES('solvia_197202','solvia','197202','http://www.solv
 INSERT INTO "listings" VALUES('solvia_177977','solvia','177977','http://www.solvia.es/es/propiedades/comprar/Piso-Premia-de-Mar-3-dormitorio-177977-216463','Piso en C/ Elisenda de Montcada',130000.0,89.0,1.46067415730337074e+03,3,1,NULL,NULL,NULL,NULL,NULL,'premia de mar',NULL,'http://www.solvia.es/es/propiedades/comprar/Piso-Premia-de-Mar-3-dormitorio-177977-216463?utm_source=Solvia&utm_medium=Alertas&utm_campaign=BBDD"> | | | Piso en C/ Elisenda de Montcada | Premià de Mar | 89 m² 3 Dormitorios 1 Baños | | Ahora 130.000 € | | | | | | | | | <a style="text-decoration:none" href="','[]',NULL,'[]','2026-11-10 18:48:54.495078','2026-11-10 20:43:31.590023',1);
 INSERT INTO "listings" VALUES('solvia_225205','solvia','225205','http://www.solvia.es/es/propiedades/comprar/Piso-Manresa-1-dormitorio-225205-273630','Piso en C/ Na Bastardes - Manresa -',129000.0,64.0,2015.625,1,1,NULL,NULL,NULL,NULL,NULL,'manresa',NULL,'http://www.solvia.es/es/propiedades/comprar/Piso-Manresa-1-dormitorio-225205-273630?utm_source=Solvia&utm_medium=Alertas&utm_campaign=BBDD"> | | | Piso en C/ Na Bastardes - Manresa - | Manresa | 64 m² 1 Dormitorios 1 Baños | | Ahora 129.000 € | | | | | | | | | <a style="text-decoration:none" href="','[]',NULL,'[]','2026-11-10 18:48:54.529016','2026-11-10 20:43:31.613478',1);
 INSERT INTO "listings" VALUES('solvia_146256','solvia','146256','http://www.solvia.es/es/propiedades/comprar/Piso-Terrassa-1-dormitorio-146256-273316','Piso en Sant Pere de Ribes',120000.0,53.0,2.26415094339622646e+03,1,1,NULL,NULL,NULL,NULL,NULL,'terrassa',NULL,'http://www.solvia.es/es/propiedades/comprar/Piso-Terrassa-1-dormitorio-146256-273316?utm_source=Solvia&utm_medium=Alertas&utm_campaign=BBDD"> | | | Edificio de viviendas y garajes en C/ Roca i Roca - Terrassa - | Terrassa | 53 m² 1 Dormitorios 1 Baños | | Ahora 120.000 € | | | | | | | | | | | Descubre el resto de oportunidades en | nuestra web haciendo clic aquí | | | | | Avisos Tú nos dices qué buscas. | Nosotros te avisamos | cuando lo encontremos. | Crea un aviso | | | Ofertas Las mejores oportunidades | para vivir o invertir. | | Encuentra la tuya | | | | | | | Contacta con nuestro asesor ','[]',NULL,'[]','2026-11-10 18:48:54.562935','2026-11-10 20:43:31.637274',1);
-INSERT INTO "listings" VALUES('habitaclia_9d94896e-8569-46fc-97a4-7fb4bd7aeb22','habitaclia','9d94896e-8569-46fc-97a4-7fb4bd7aeb22','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/9d94896e-8569-46fc-97a4-7fb4bd7aeb22/d','Piso con terraza en venta en Av Valencia',297000.0,105.0,2.82857142857142844e+03,4,1,'1ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/20
-297.000 €
+INSERT INTO "listings" VALUES('habitaclia_9d94896e-8569-46fc-97a4-7fb4bd7aeb22','habitaclia','9d94896e-8569-46fc-97a4-7fb4bd7aeb22','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/9d94896e-8569-46fc-97a4-7fb4bd7aeb22/d','Piso con terraza en venta en Av Valencia',290000.0,105.0,2.76190476190476192e+03,4,1,'1ª planta',NULL,NULL,NULL,'molins de rei','molins de rei',NULL,'1/20
+290.000 €
+Ha bajado 7.000 €
 Piso con terraza en venta en Av Valencia
 Molins de Rei, Barcelona
 105 m²
 4 hab.
 1 baños
-1º','[]',NULL,'[]','2026-11-10 19:05:12.829391','2026-12-10 16:51:05.197227',1);
+1º','[]',NULL,'[{"price": 297000.0, "date": "2026-12-10T16:51:05.197227"}]','2026-11-10 19:05:12.829391','2026-12-10 20:53:05.155926',1);
 INSERT INTO "listings" VALUES('habitaclia_1bd4016e-3441-4d9d-a04c-940057e41e47','habitaclia','1bd4016e-3441-4d9d-a04c-940057e41e47','https://www.habitaclia.com/comprar/planta-intermedia/roses-castellbell/sant-feliu-de-llobregat/1bd4016e-3441-4d9d-a04c-940057e41e47/d','Piso en venta en Roses - Castellbell',280000.0,81.0,3.45679012345679029e+03,3,1,'3ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/10
 280.000 €
 Piso en venta en Roses - Castellbell
@@ -132103,7 +132103,7 @@ Molins de Rei, Barcelona
 100 m²
 3 hab.
 2 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-11-11 17:10:04.924831','2026-12-10 16:51:05.146860',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-11-11 17:10:04.924831','2026-12-10 20:53:05.131132',1);
 INSERT INTO "listings" VALUES('habitaclia_a51e502b-a69d-4bc6-b182-1e3a4e5aa0c9','habitaclia','a51e502b-a69d-4bc6-b182-1e3a4e5aa0c9','https://www.habitaclia.com/comprar/planta-intermedia/carrer-verge-de-la-merce/can-vidalet/esplugues-de-llobregat/a51e502b-a69d-4bc6-b182-1e3a4e5aa0c9/d','Piso con balcón en venta en Carrer Verge de la Mercè',300000.0,90.0,3.33333333333333348e+03,3,1,'4ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/9
 300.000 €
 Piso con balcón en venta en Carrer Verge de la Mercè
@@ -134934,15 +134934,14 @@ Piso con balcón en venta en Molins de Rei
 Barcelona
 80 m²
 4 hab.
-1 baños','[]',NULL,'[]','2026-11-12 22:35:03.027153','2026-12-10 16:51:05.056516',1);
-INSERT INTO "listings" VALUES('habitaclia_6022342e-349a-4dd1-9972-bc4b8815bb85','habitaclia','6022342e-349a-4dd1-9972-bc4b8815bb85','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/6022342e-349a-4dd1-9972-bc4b8815bb85/d','Piso en venta en Molins de Rei',287041.0,83.0,3.45832530120481942e+03,2,1,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/7
-287.041 €
-Ha bajado 6 €
+1 baños','[]',NULL,'[]','2026-11-12 22:35:03.027153','2026-12-10 20:53:05.080596',1);
+INSERT INTO "listings" VALUES('habitaclia_6022342e-349a-4dd1-9972-bc4b8815bb85','habitaclia','6022342e-349a-4dd1-9972-bc4b8815bb85','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/6022342e-349a-4dd1-9972-bc4b8815bb85/d','Piso en venta en Molins de Rei',287044.0,83.0,3.45836144578313269e+03,2,1,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/7
+287.044 €
 Piso en venta en Molins de Rei
 Barcelona
 83 m²
 2 hab.
-1 baños','[]',NULL,'[{"price": 287143.0, "date": "2026-11-17T14:22:46.005278"}, {"price": 287047.0, "date": "2026-11-23T17:11:55.983815"}, {"price": 287038.0, "date": "2026-11-24T13:22:18.743820"}, {"price": 287047.0, "date": "2026-11-25T10:07:41.870839"}, {"price": 287041.0, "date": "2026-11-26T13:47:11.919358"}, {"price": 287039.0, "date": "2026-11-30T14:56:01.173333"}, {"price": 287040.0, "date": "2026-12-02T14:11:11.388447"}, {"price": 287045.0, "date": "2026-12-03T16:15:13.054048"}, {"price": 287043.0, "date": "2026-12-07T14:05:18.030395"}, {"price": 287038.0, "date": "2026-12-08T13:17:25.428068"}, {"price": 287047.0, "date": "2026-12-09T09:33:47.831032"}]','2026-11-12 22:35:18.303315','2026-12-10 16:51:05.111192',1);
+1 baños','[]',NULL,'[{"price": 287143.0, "date": "2026-11-17T14:22:46.005278"}, {"price": 287047.0, "date": "2026-11-23T17:11:55.983815"}, {"price": 287038.0, "date": "2026-11-24T13:22:18.743820"}, {"price": 287047.0, "date": "2026-11-25T10:07:41.870839"}, {"price": 287041.0, "date": "2026-11-26T13:47:11.919358"}, {"price": 287039.0, "date": "2026-11-30T14:56:01.173333"}, {"price": 287040.0, "date": "2026-12-02T14:11:11.388447"}, {"price": 287045.0, "date": "2026-12-03T16:15:13.054048"}, {"price": 287043.0, "date": "2026-12-07T14:05:18.030395"}, {"price": 287038.0, "date": "2026-12-08T13:17:25.428068"}, {"price": 287047.0, "date": "2026-12-09T09:33:47.831032"}, {"price": 287041.0, "date": "2026-12-10T16:51:05.111192"}]','2026-11-12 22:35:18.303315','2026-12-10 20:53:05.106082',1);
 INSERT INTO "listings" VALUES('habitaclia_2a50455f-9632-4158-a416-504c9d8ef0be','habitaclia','2a50455f-9632-4158-a416-504c9d8ef0be','https://www.habitaclia.com/comprar/planta-intermedia/sant-ildefons/cornella-de-llobregat/2a50455f-9632-4158-a416-504c9d8ef0be/d','Piso con ascensor en venta en Sant Ildefons',225000.0,65.0,3.46153846153846143e+03,3,1,'10ª planta',NULL,NULL,NULL,'cornellà de llobregat','cornellà de llobregat',NULL,'1/20
 225.000 €
 Piso con ascensor en venta en Sant Ildefons
@@ -136072,7 +136071,7 @@ Sant Feliu de Llobregat, Barcelona
 91 m²
 3 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-11-13 22:44:11.311602','2026-12-10 16:51:13.476153',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-11-13 22:44:11.311602','2026-12-10 20:53:10.608356',1);
 INSERT INTO "listings" VALUES('habitaclia_3d94cfc2-45b0-43b0-8eaa-991eb38f0032','habitaclia','3d94cfc2-45b0-43b0-8eaa-991eb38f0032','https://www.habitaclia.com/comprar/planta-intermedia/centre-can-nadal/sant-feliu-de-llobregat/3d94cfc2-45b0-43b0-8eaa-991eb38f0032/d','Bajo en venta en Centre - Can Nadal',152720.0,72.0,2.12111111111111131e+03,3,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1
 152.720 €
 Bajo en venta en Centre - Can Nadal
@@ -136080,7 +136079,7 @@ Sant Feliu de Llobregat, Barcelona
 72 m²
 3 hab.
 1 baños
-Bajos / Planta baja','[]',NULL,'[]','2026-11-13 22:44:11.338530','2026-12-10 16:51:13.526182',1);
+Bajos / Planta baja','[]',NULL,'[]','2026-11-13 22:44:11.338530','2026-12-10 20:53:10.634171',1);
 INSERT INTO "listings" VALUES('habitaclia_87ccdaee-a4f6-4521-b191-54baefda71f7','habitaclia','87ccdaee-a4f6-4521-b191-54baefda71f7','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/87ccdaee-a4f6-4521-b191-54baefda71f7/d','Piso en venta en La Salut',192000.0,65.0,2.95384615384615381e+03,4,1,'5ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1
 192.000 €
 Piso en venta en La Salut
@@ -136088,7 +136087,7 @@ Sant Feliu de Llobregat, Barcelona
 65 m²
 4 hab.
 1 baños
-5º','[]',NULL,'[]','2026-11-13 22:44:11.364265','2026-12-10 16:51:13.561819',1);
+5º','[]',NULL,'[]','2026-11-13 22:44:11.364265','2026-12-10 20:53:10.666599',1);
 INSERT INTO "listings" VALUES('habitaclia_50e63c38-ce48-4223-8b86-20f6fe663b81','habitaclia','50e63c38-ce48-4223-8b86-20f6fe663b81','https://www.habitaclia.com/comprar/atico/can-vidalet/esplugues-de-llobregat/50e63c38-ce48-4223-8b86-20f6fe663b81/d','Ático con balcón en venta en Can Vidalet',234900.0,60.0,3915.0,2,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/10
 234.900 €
 Ático con balcón en venta en Can Vidalet
@@ -137553,7 +137552,7 @@ Molins de Rei, Barcelona
 63 m²
 3 hab.
 1 baños
-1º','[]',NULL,'[]','2026-11-16 14:07:55.746798','2026-12-10 16:51:05.011073',1);
+1º','[]',NULL,'[]','2026-11-16 14:07:55.746798','2026-12-10 20:53:05.055458',1);
 INSERT INTO "listings" VALUES('habitaclia_26875998-94ff-44bf-8c11-ce0480236174','habitaclia','26875998-94ff-44bf-8c11-ce0480236174','https://www.habitaclia.com/comprar/planta-intermedia/calle-otger/montigala-sant-crist/badalona/26875998-94ff-44bf-8c11-ce0480236174/d','Ático con terraza en venta en Calle Otger',309000.0,70.0,4.41428571428571467e+03,3,2,'ático',NULL,NULL,NULL,'montigala','badalona',NULL,'1/24
 309.000 €
 Ático con terraza en venta en Calle Otger
@@ -137823,7 +137822,7 @@ Sant Feliu de Llobregat, Barcelona
 61 m²
 2 hab.
 1 baños
-1º','[]',NULL,'[]','2026-11-16 18:36:48.542055','2026-12-10 16:51:13.440790',1);
+1º','[]',NULL,'[]','2026-11-16 18:36:48.542055','2026-12-10 20:53:10.583479',1);
 INSERT INTO "listings" VALUES('habitaclia_17d3738b-83dc-4c7d-beab-9d2461253a90','habitaclia','17d3738b-83dc-4c7d-beab-9d2461253a90','https://www.habitaclia.com/comprar/planta-intermedia/eixample/barcelona-capital/17d3738b-83dc-4c7d-beab-9d2461253a90/d','Piso con ascensor en venta en Eixample',296000.0,82.0,3.60975609756097583e+03,1,1,NULL,NULL,NULL,NULL,'sagrada familia','barcelona',NULL,'1/11
 296.000 €
 Ha bajado 24.000 €
@@ -138695,7 +138694,7 @@ Can Calders, Sant Feliu de Llobregat
 60 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-11-17 17:54:36.891868','2026-12-10 16:51:13.404486',1);
+2º','[]',NULL,'[]','2026-11-17 17:54:36.891868','2026-12-10 20:53:10.558226',1);
 INSERT INTO "listings" VALUES('habitaclia_0f493059-c876-4368-8dec-a31f207ec107','habitaclia','0f493059-c876-4368-8dec-a31f207ec107','https://www.habitaclia.com/comprar/planta-intermedia/calle-de-ramoneda/la-gavarra/cornella-de-llobregat/0f493059-c876-4368-8dec-a31f207ec107/d','Piso en venta en Calle de Ramoneda',265000.0,88.0,3.01136363636363648e+03,2,1,'1ª planta',NULL,NULL,NULL,'la gavarra','cornellà de llobregat',NULL,'1/6
 265.000 €
 Ha bajado 5.000 €
@@ -151818,7 +151817,7 @@ Can Calders, Sant Feliu de Llobregat
 78 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-11-19 16:27:03.440727','2026-12-10 16:51:13.357098',1);
+2º','[]',NULL,'[]','2026-11-19 16:27:03.440727','2026-12-10 20:53:10.532894',1);
 INSERT INTO "listings" VALUES('habitaclia_6af06b20-ab51-4ca2-98f3-c8aaa56d562b','habitaclia','6af06b20-ab51-4ca2-98f3-c8aaa56d562b','https://www.habitaclia.com/comprar/planta-intermedia/roses-castellbell/sant-feliu-de-llobregat/6af06b20-ab51-4ca2-98f3-c8aaa56d562b/d','Piso con ascensor en venta en Roses - Castellbell',289000.0,75.0,3.85333333333333348e+03,3,1,'1ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'Oportunidad
 1/22
 289.000 €
@@ -154961,7 +154960,7 @@ INSERT INTO "listings" VALUES('habitaclia_75f46be7-ce26-448a-81d5-73019340a5da',
 Piso en venta en Roses - Castellbell
 Sant Feliu de Llobregat, Barcelona
 90 m²
-1º','[]',NULL,'[]','2026-11-20 10:15:16.441596','2026-12-10 16:51:13.321158',1);
+1º','[]',NULL,'[]','2026-11-20 10:15:16.441596','2026-12-10 20:53:10.507602',1);
 INSERT INTO "listings" VALUES('habitaclia_aa434e2c-9829-4529-aadb-444d607d0b67','habitaclia','aa434e2c-9829-4529-aadb-444d607d0b67','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-galicia/bonavista-bufala-morera/badalona/aa434e2c-9829-4529-aadb-444d607d0b67/d','Piso con terraza en venta en Carrer de Galícia',292000.0,69.0,4.23188405797101404e+03,2,2,'2ª planta',NULL,NULL,NULL,'bufala','badalona',NULL,'1/13
 292.000 €
 Piso con terraza en venta en Carrer de Galícia
@@ -164762,7 +164761,7 @@ Esplugues de Llobregat, Barcelona
 60 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[{"price": 235000.0, "date": "2026-12-03T16:15:23.856430"}]','2026-11-23 17:33:41.503174','2026-12-10 16:51:21.898850',1);
+2º','[]',NULL,'[{"price": 235000.0, "date": "2026-12-03T16:15:23.856430"}]','2026-11-23 17:33:41.503174','2026-12-10 20:53:19.766488',1);
 INSERT INTO "listings" VALUES('habitaclia_703ebf1d-f8d7-452c-a6ee-1fa0a1599a04','habitaclia','703ebf1d-f8d7-452c-a6ee-1fa0a1599a04','https://www.habitaclia.com/comprar/planta-intermedia/can-vidalet/esplugues-de-llobregat/703ebf1d-f8d7-452c-a6ee-1fa0a1599a04/d','Piso en venta en Can Vidalet',207000.0,72.0,2875.0,2,1,'1ª planta',NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/19
 207.000 €
 Piso en venta en Can Vidalet
@@ -166111,7 +166110,7 @@ Centre - Can Nadal, Sant Feliu de Llobregat
 74 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-11-24 04:38:24.592598','2026-12-10 16:51:13.285591',1);
+2º','[]',NULL,'[]','2026-11-24 04:38:24.592598','2026-12-10 20:53:10.481928',1);
 INSERT INTO "listings" VALUES('habitaclia_4e489c88-3208-40b1-a3e4-a8625cc5b1e7','habitaclia','4e489c88-3208-40b1-a3e4-a8625cc5b1e7','https://www.habitaclia.com/comprar/planta-intermedia/centre-can-nadal/sant-feliu-de-llobregat/4e489c88-3208-40b1-a3e4-a8625cc5b1e7/d','Piso en venta en Centre - Can Nadal',235333.0,74.0,3.18017567567567584e+03,NULL,NULL,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/8
 1
 235.333 €
@@ -168714,7 +168713,7 @@ Piso en venta en Calle Barcelona Nº11, 2-1
 Centre - Can Nadal, Sant Feliu de Llobregat
 68 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-11-24 21:30:41.731250','2026-12-10 16:51:13.249562',1);
+1 baños','[]',NULL,'[]','2026-11-24 21:30:41.731250','2026-12-10 20:53:10.456005',1);
 INSERT INTO "listings" VALUES('habitaclia_32d28a10-e529-4bb4-b4dd-cc64c8f7aeda','habitaclia','32d28a10-e529-4bb4-b4dd-cc64c8f7aeda','https://www.habitaclia.com/comprar/planta-intermedia/can-vidalet/esplugues-de-llobregat/32d28a10-e529-4bb4-b4dd-cc64c8f7aeda/d','Piso con balcón en venta en Can Vidalet',229000.0,70.0,3.27142857142857155e+03,2,1,'2ª planta',NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/55
 229.000 €
 Piso con balcón en venta en Can Vidalet
@@ -168722,7 +168721,7 @@ Esplugues de Llobregat, Barcelona
 70 m²
 2 hab.
 1 baños
-2º','[]',NULL,'[]','2026-11-24 21:30:57.310991','2026-12-10 16:51:21.862312',1);
+2º','[]',NULL,'[]','2026-11-24 21:30:57.310991','2026-12-10 20:53:19.741783',1);
 INSERT INTO "listings" VALUES('habitaclia_c6dfcfaf-4af5-447b-8cbe-8390e98283f8','habitaclia','c6dfcfaf-4af5-447b-8cbe-8390e98283f8','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-llinars/la-gavarra/cornella-de-llobregat/c6dfcfaf-4af5-447b-8cbe-8390e98283f8/d','Piso con balcón en venta en Carrer de Llinars',270000.0,78.0,3.46153846153846143e+03,3,1,NULL,NULL,NULL,NULL,'la gavarra','cornellà de llobregat',NULL,'1/15
 270.000 €
 Piso con balcón en venta en Carrer de Llinars
@@ -174902,7 +174901,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-11-26 08:09:38.179534','2026-12-10 16:51:21.824703',1);
+4º','[]',NULL,'[]','2026-11-26 08:09:38.179534','2026-12-10 20:53:19.717153',1);
 INSERT INTO "listings" VALUES('habitaclia_e9ceeb78-d60d-4ba2-8514-3f2e0cf6b192','habitaclia','e9ceeb78-d60d-4ba2-8514-3f2e0cf6b192','https://www.habitaclia.com/comprar/planta-intermedia/can-vidalet/esplugues-de-llobregat/e9ceeb78-d60d-4ba2-8514-3f2e0cf6b192/d','Piso con balcón en venta en Can Vidalet',224900.0,66.0,3.4075757575757575e+03,3,1,'4ª planta',NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/35
 224.900 €
 Piso con balcón en venta en Can Vidalet
@@ -176471,14 +176470,14 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-11-26 15:08:42.290188','2026-12-10 16:51:21.692163',1);
+4º','[]',NULL,'[]','2026-11-26 15:08:42.290188','2026-12-10 20:53:19.642511',1);
 INSERT INTO "listings" VALUES('habitaclia_726dea9d-6756-4e69-bc31-170b0558aa16','habitaclia','726dea9d-6756-4e69-bc31-170b0558aa16','https://www.habitaclia.com/comprar/bajo/carrer-del-bruc/montesa/esplugues-de-llobregat/726dea9d-6756-4e69-bc31-170b0558aa16/d','Bajo con ascensor en venta en Carrer del Bruc',158000.0,115.0,1.37391304347826076e+03,1,1,NULL,NULL,NULL,NULL,'montesa','esplugues de llobregat',NULL,'1/18
 158.000 €
 Bajo con ascensor en venta en Carrer del Bruc
 Montesa, Esplugues de Llobregat
 115 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-11-26 15:08:42.359447','2026-12-10 16:51:21.729078',1);
+1 baños','[]',NULL,'[]','2026-11-26 15:08:42.359447','2026-12-10 20:53:19.667261',1);
 INSERT INTO "listings" VALUES('habitaclia_a9317d11-9977-4e22-81b0-f95a99abcdca','habitaclia','a9317d11-9977-4e22-81b0-f95a99abcdca','https://www.habitaclia.com/comprar/planta-intermedia/carrer-del-carme/la-plana/esplugues-de-llobregat/a9317d11-9977-4e22-81b0-f95a99abcdca/d','Piso con ascensor en venta en Carrer del Carme',270000.0,63.0,4.28571428571428532e+03,4,1,'4ª planta',NULL,NULL,NULL,'la plana','esplugues de llobregat',NULL,'1/16
 270.000 €
 Piso con ascensor en venta en Carrer del Carme
@@ -176486,7 +176485,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-11-26 15:08:42.413930','2026-12-10 16:51:21.783258',1);
+4º','[]',NULL,'[]','2026-11-26 15:08:42.413930','2026-12-10 20:53:19.692246',1);
 INSERT INTO "listings" VALUES('habitaclia_23622faa-bc74-4115-854b-c7e13053150f','habitaclia','23622faa-bc74-4115-854b-c7e13053150f','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-lluis-domenech-i-montaner/el-pedro/cornella-de-llobregat/23622faa-bc74-4115-854b-c7e13053150f/d','Piso con balcón en venta en Carrer de Lluís Domènech i Montaner',227000.0,66.0,3.43939393939393949e+03,3,1,'2ª planta',NULL,NULL,NULL,'el pedró','cornellà de llobregat',NULL,'1/19
 227.000 €
 Piso con balcón en venta en Carrer de Lluís Domènech i Montaner
@@ -178941,14 +178940,14 @@ Barcelona
 69 m²
 3 hab.
 1 baños
-3º','[]',NULL,'[]','2026-11-26 23:46:55.535532','2026-12-10 16:51:04.953988',1);
+3º','[]',NULL,'[]','2026-11-26 23:46:55.535532','2026-12-10 20:53:05.030738',1);
 INSERT INTO "listings" VALUES('habitaclia_8a3e262c-5598-433e-9f4e-1d0d4b605b75','habitaclia','8a3e262c-5598-433e-9f4e-1d0d4b605b75','https://www.habitaclia.com/comprar/planta-intermedia/sant-feliu-de-llobregat-agusti-domingo/can-calders/sant-feliu-de-llobregat/8a3e262c-5598-433e-9f4e-1d0d4b605b75/d','Piso en venta en Sant Feliu de Llobregat - Agusti Domingo',153730.0,75.0,2.04973333333333312e+03,3,1,NULL,NULL,NULL,NULL,'can calders','sant feliu de llobregat',NULL,'1
 153.730 €
 Piso en venta en Sant Feliu de Llobregat - Agusti Domingo
 Can Calders, Sant Feliu de Llobregat
 75 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-11-26 23:47:14.677844','2026-12-10 16:51:13.214032',1);
+1 baños','[]',NULL,'[]','2026-11-26 23:47:14.677844','2026-12-10 20:53:10.430490',1);
 INSERT INTO "listings" VALUES('habitaclia_9f7d1dc0-430d-4a48-b179-3e095e72c9b8','habitaclia','9f7d1dc0-430d-4a48-b179-3e095e72c9b8','https://www.habitaclia.com/comprar/planta-intermedia/centre-can-nadal/sant-feliu-de-llobregat/9f7d1dc0-430d-4a48-b179-3e095e72c9b8/d','Piso en venta en Centre - Can Nadal',295000.0,80.0,3687.5,3,1,'2ª planta',NULL,41.3836157,2.0415781,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/22
 1
 295.000 €
@@ -180016,7 +180015,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-11-27 15:21:43.054272','2026-12-10 16:51:21.633437',1);
+4º','[]',NULL,'[]','2026-11-27 15:21:43.054272','2026-12-10 20:53:19.606404',1);
 INSERT INTO "listings" VALUES('habitaclia_f66ba311-a214-4ce2-b7bb-ea073efe4839','habitaclia','f66ba311-a214-4ce2-b7bb-ea073efe4839','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-joaquim-rubio-i-ors/centre/cornella-de-llobregat/f66ba311-a214-4ce2-b7bb-ea073efe4839/d','Piso con balcón en venta en Carrer de Joaquim Rubió i Ors',194000.0,94.0,2.06382978723404266e+03,3,1,'3ª planta',NULL,NULL,NULL,'centre','cornellà de llobregat',NULL,'1/25
 194.000 €
 Piso con balcón en venta en Carrer de Joaquim Rubió i Ors
@@ -186947,7 +186946,7 @@ Piso en venta en Carrer de Picasso 12
 La Salut, Sant Feliu de Llobregat
 60 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-11-30 15:28:46.736175','2026-12-10 16:51:13.168849',1);
+1 baños','[]',NULL,'[]','2026-11-30 15:28:46.736175','2026-12-10 20:53:10.404903',1);
 INSERT INTO "listings" VALUES('habitaclia_278c44d7-2e19-4e01-b0dc-22b47bc00113','habitaclia','278c44d7-2e19-4e01-b0dc-22b47bc00113','https://www.habitaclia.com/comprar/planta-intermedia/del-carme/la-plana/esplugues-de-llobregat/278c44d7-2e19-4e01-b0dc-22b47bc00113/d','Piso con ascensor en venta en Del Carme',270000.0,63.0,4.28571428571428532e+03,4,1,'4ª planta',NULL,NULL,NULL,'la plana','esplugues de llobregat',NULL,'1/17
 270.000 €
 Piso con ascensor en venta en Del Carme
@@ -186955,7 +186954,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-11-30 15:28:59.136930','2026-12-10 16:51:21.596990',1);
+4º','[]',NULL,'[]','2026-11-30 15:28:59.136930','2026-12-10 20:53:19.578316',1);
 INSERT INTO "listings" VALUES('habitaclia_f6351151-f9da-40ce-918b-acc8ea3b1d2f','habitaclia','f6351151-f9da-40ce-918b-acc8ea3b1d2f','https://www.habitaclia.com/comprar/planta-intermedia/la-gavarra/cornella-de-llobregat/f6351151-f9da-40ce-918b-acc8ea3b1d2f/d','Piso con balcón en venta en La Gavarra',270000.0,78.0,3.46153846153846143e+03,3,1,NULL,NULL,NULL,NULL,'cornellà de llobregat','cornellà de llobregat',NULL,'1/15
 270.000 €
 Piso con balcón en venta en La Gavarra
@@ -189943,7 +189942,7 @@ Molins de Rei, Barcelona
 67 m²
 3 hab.
 1 baños
-3º','[]',NULL,'[]','2026-12-01 11:00:36.833585','2026-12-10 16:51:04.917612',1);
+3º','[]',NULL,'[]','2026-12-01 11:00:36.833585','2026-12-10 20:53:05.005895',1);
 INSERT INTO "listings" VALUES('habitaclia_225fc9b2-859d-4782-b666-6ac95ab46e54','habitaclia','225fc9b2-859d-4782-b666-6ac95ab46e54','https://www.habitaclia.com/comprar/planta-intermedia/la-plana/esplugues-de-llobregat/225fc9b2-859d-4782-b666-6ac95ab46e54/d','Piso con ascensor en venta en La Plana',270000.0,63.0,4.28571428571428532e+03,4,1,'4ª planta',NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/17
 270.000 €
 Piso con ascensor en venta en La Plana
@@ -189951,7 +189950,7 @@ Esplugues de Llobregat, Barcelona
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-12-01 11:00:53.175656','2026-12-10 16:51:21.559871',1);
+4º','[]',NULL,'[]','2026-12-01 11:00:53.175656','2026-12-10 20:53:19.553032',1);
 INSERT INTO "listings" VALUES('habitaclia_a05470f3-a9ac-4e7f-9c85-aa6baa0d1754','habitaclia','a05470f3-a9ac-4e7f-9c85-aa6baa0d1754','https://www.habitaclia.com/comprar/planta-intermedia/llinars/la-gavarra/cornella-de-llobregat/a05470f3-a9ac-4e7f-9c85-aa6baa0d1754/d','Piso en venta en Llinars',270000.0,97.0,2.78350515463917508e+03,2,1,'1ª planta',NULL,NULL,NULL,'la gavarra','cornellà de llobregat',NULL,'Oportunidad
 1/21
 1
@@ -192837,7 +192836,7 @@ Molins de Rei, Barcelona
 78 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-12-02 08:32:45.926245','2026-12-10 16:51:04.879585',1);
+4º','[]',NULL,'[]','2026-12-02 08:32:45.926245','2026-12-10 20:53:04.980741',1);
 INSERT INTO "listings" VALUES('habitaclia_584c44be-f2df-4ddc-922e-b47253d67436','habitaclia','584c44be-f2df-4ddc-922e-b47253d67436','https://www.habitaclia.com/comprar/atico/roses-castellbell/sant-feliu-de-llobregat/584c44be-f2df-4ddc-922e-b47253d67436/d','Ático con terraza en venta en Roses - Castellbell',310000.0,64.0,4843.75,2,1,'5ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/16
 1
 310.000 €
@@ -192846,7 +192845,7 @@ Sant Feliu de Llobregat, Barcelona
 64 m²
 2 hab.
 1 baños
-5º','[]',NULL,'[]','2026-12-02 08:32:58.778344','2026-12-10 16:51:13.133015',1);
+5º','[]',NULL,'[]','2026-12-02 08:32:58.778344','2026-12-10 20:53:10.380088',1);
 INSERT INTO "listings" VALUES('habitaclia_1743f4aa-40cb-4b0e-bd33-013445e828c3','habitaclia','1743f4aa-40cb-4b0e-bd33-013445e828c3','https://www.habitaclia.com/comprar/planta-intermedia/carrer-del-carme/la-plana/esplugues-de-llobregat/1743f4aa-40cb-4b0e-bd33-013445e828c3/d','Piso con ascensor en venta en Carrer del Carme',270000.0,63.0,4.28571428571428532e+03,4,1,'4ª planta',NULL,NULL,NULL,'la plana','esplugues de llobregat',NULL,'1/19
 270.000 €
 Piso con ascensor en venta en Carrer del Carme
@@ -192854,7 +192853,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-12-02 08:33:07.602201','2026-12-10 16:51:21.523260',1);
+4º','[]',NULL,'[]','2026-12-02 08:33:07.602201','2026-12-10 20:53:19.527866',1);
 INSERT INTO "listings" VALUES('habitaclia_15e92552-c7cd-4d08-a017-091c54e47ebe','habitaclia','15e92552-c7cd-4d08-a017-091c54e47ebe','https://www.habitaclia.com/comprar/planta-intermedia/la-gavarra/cornella-de-llobregat/15e92552-c7cd-4d08-a017-091c54e47ebe/d','Piso con balcón en venta en La Gavarra',270000.0,78.0,3.46153846153846143e+03,3,1,NULL,NULL,NULL,NULL,'cornellà de llobregat','cornellà de llobregat',NULL,'1/15
 270.000 €
 Piso con balcón en venta en La Gavarra
@@ -197653,7 +197652,7 @@ Loft con terraza en venta en Centre - Can Nadal
 Sant Feliu de Llobregat, Barcelona
 116 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-12-03 10:34:44.576505','2026-12-10 16:51:13.083568',1);
+1 baños','[]',NULL,'[]','2026-12-03 10:34:44.576505','2026-12-10 20:53:10.355600',1);
 INSERT INTO "listings" VALUES('habitaclia_b9e0e98c-ecbd-4c4b-b95e-8b7f3ac15d8c','habitaclia','b9e0e98c-ecbd-4c4b-b95e-8b7f3ac15d8c','https://www.habitaclia.com/comprar/planta-intermedia/del-carme/la-plana/esplugues-de-llobregat/b9e0e98c-ecbd-4c4b-b95e-8b7f3ac15d8c/d','Piso con ascensor en venta en Del Carme',270000.0,63.0,4.28571428571428532e+03,4,1,'4ª planta',NULL,NULL,NULL,'la plana','esplugues de llobregat',NULL,'Oportunidad
 1/17
 270.000 €
@@ -197662,7 +197661,7 @@ La Plana, Esplugues de Llobregat
 63 m²
 4 hab.
 1 baños
-4º','[]',NULL,'[]','2026-12-03 10:34:56.881868','2026-12-10 16:51:21.486628',1);
+4º','[]',NULL,'[]','2026-12-03 10:34:56.881868','2026-12-10 20:53:19.501912',1);
 INSERT INTO "listings" VALUES('habitaclia_ab6cb335-20eb-4c19-b96e-21df95ed6368','habitaclia','ab6cb335-20eb-4c19-b96e-21df95ed6368','https://www.habitaclia.com/comprar/planta-intermedia/carretera-reial/centre/sant-just-desvern/ab6cb335-20eb-4c19-b96e-21df95ed6368/d','Piso con piscina en venta en Carretera Reial',299000.0,63.0,4.74603174603174647e+03,1,1,'8ª planta',NULL,NULL,NULL,'centre','sant just desvern',NULL,'Oportunidad
 1/34
 299.000 €
@@ -202784,7 +202783,7 @@ Can Calders, Sant Feliu de Llobregat
 61 m²
 2 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-04 07:14:14.264068','2026-12-10 16:51:13.034307',1);
+1º','[]',NULL,'[]','2026-12-04 07:14:14.264068','2026-12-10 20:53:10.330844',1);
 INSERT INTO "listings" VALUES('habitaclia_8c778016-5ac9-4ca5-8a10-6fea3024cb28','habitaclia','8c778016-5ac9-4ca5-8a10-6fea3024cb28','https://www.habitaclia.com/comprar/planta-intermedia/cl-pubilla-casas/can-vidalet/esplugues-de-llobregat/8c778016-5ac9-4ca5-8a10-6fea3024cb28/d','Piso en venta en Cl Pubilla Casas',248000.0,90.0,2.75555555555555565e+03,4,1,'1ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/26
 248.000 €
 Piso en venta en Cl Pubilla Casas
@@ -202792,7 +202791,7 @@ Can Vidalet, Esplugues de Llobregat
 90 m²
 4 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-04 07:14:32.982550','2026-12-10 16:51:21.180236',1);
+1º','[]',NULL,'[]','2026-12-04 07:14:32.982550','2026-12-10 20:53:19.302939',1);
 INSERT INTO "listings" VALUES('habitaclia_3ba2b689-cd46-40a4-9802-461279e5ae63','habitaclia','3ba2b689-cd46-40a4-9802-461279e5ae63','https://www.habitaclia.com/comprar/planta-intermedia/calle-moli/can-vidalet/esplugues-de-llobregat/3ba2b689-cd46-40a4-9802-461279e5ae63/d','Piso en venta en Calle Moli',207000.0,72.0,2875.0,2,1,'1ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/24
 207.000 €
 Piso en venta en Calle Moli
@@ -202800,7 +202799,7 @@ Can Vidalet, Esplugues de Llobregat
 72 m²
 2 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-04 07:14:33.029437','2026-12-10 16:51:21.216706',1);
+1º','[]',NULL,'[]','2026-12-04 07:14:33.029437','2026-12-10 20:53:19.327289',1);
 INSERT INTO "listings" VALUES('habitaclia_07ab11aa-f12a-4e06-9de8-4b2d1cf523ec','habitaclia','07ab11aa-f12a-4e06-9de8-4b2d1cf523ec','https://www.habitaclia.com/comprar/planta-intermedia/placa-de-jacinto-benavente/can-vidalet/esplugues-de-llobregat/07ab11aa-f12a-4e06-9de8-4b2d1cf523ec/d','Piso con balcón en venta en Plaça de Jacinto Benavente',229000.0,70.0,3.27142857142857155e+03,2,1,'2ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/35
 229.000 €
 Piso con balcón en venta en Plaça de Jacinto Benavente
@@ -202808,7 +202807,7 @@ Can Vidalet, Esplugues de Llobregat
 70 m²
 2 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 07:14:33.072769','2026-12-10 16:51:21.254657',1);
+2º','[]',NULL,'[]','2026-12-04 07:14:33.072769','2026-12-10 20:53:19.352196',1);
 INSERT INTO "listings" VALUES('habitaclia_63436d7f-0c9e-44e6-a403-c94e17e3131a','habitaclia','63436d7f-0c9e-44e6-a403-c94e17e3131a','https://www.habitaclia.com/comprar/planta-intermedia/carrer-verge-de-la-merce/can-vidalet/esplugues-de-llobregat/63436d7f-0c9e-44e6-a403-c94e17e3131a/d','Piso con balcón en venta en Carrer Verge de la Mercè',300000.0,90.0,3.33333333333333348e+03,3,1,'4ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/15
 300.000 €
 Piso con balcón en venta en Carrer Verge de la Mercè
@@ -202816,14 +202815,14 @@ Can Vidalet, Esplugues de Llobregat
 90 m²
 3 hab.
 1 baños
-4º','[]',NULL,'[]','2026-12-04 07:14:36.077464','2026-12-10 16:51:21.295233',1);
+4º','[]',NULL,'[]','2026-12-04 07:14:36.077464','2026-12-10 20:53:19.377163',1);
 INSERT INTO "listings" VALUES('habitaclia_e57d0244-9056-4d46-8ca8-4a47d6d96070','habitaclia','e57d0244-9056-4d46-8ca8-4a47d6d96070','https://www.habitaclia.com/comprar/atico/calle-josep-gras/can-vidalet/esplugues-de-llobregat/e57d0244-9056-4d46-8ca8-4a47d6d96070/d','Ático con balcón en venta en Calle Josep Gras',312000.0,83.0,3.75903614457831326e+03,4,1,NULL,NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/44
 312.000 €
 Ático con balcón en venta en Calle Josep Gras
 Can Vidalet, Esplugues de Llobregat
 83 m²
 4 hab.
-1 baños','[]',NULL,'[]','2026-12-04 07:14:41.663212','2026-12-10 16:51:21.332235',1);
+1 baños','[]',NULL,'[]','2026-12-04 07:14:41.663212','2026-12-10 20:53:19.401657',1);
 INSERT INTO "listings" VALUES('habitaclia_508ea3e4-63b5-41e5-a337-ada2bddf891f','habitaclia','508ea3e4-63b5-41e5-a337-ada2bddf891f','https://www.habitaclia.com/comprar/planta-intermedia/calle-ave-maria/can-vidalet/esplugues-de-llobregat/508ea3e4-63b5-41e5-a337-ada2bddf891f/d','Piso en venta en Calle Ave Maria',229000.0,60.0,3.81666666666666651e+03,3,1,'2ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/31
 229.000 €
 Ha bajado 6.000 €
@@ -202832,7 +202831,7 @@ Can Vidalet, Esplugues de Llobregat
 60 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 07:14:41.720770','2026-12-10 16:51:21.368868',1);
+2º','[]',NULL,'[]','2026-12-04 07:14:41.720770','2026-12-10 20:53:19.426353',1);
 INSERT INTO "listings" VALUES('habitaclia_b2305adb-8b81-43c1-afb9-df344b612fd9','habitaclia','b2305adb-8b81-43c1-afb9-df344b612fd9','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-l-ave-maria/can-vidalet/esplugues-de-llobregat/b2305adb-8b81-43c1-afb9-df344b612fd9/d','Piso en venta en Carrer de l''Ave Maria',235000.0,60.0,3.91666666666666651e+03,3,1,'2ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/31
 235.000 €
 Piso en venta en Carrer de l''Ave Maria
@@ -202840,7 +202839,7 @@ Can Vidalet, Esplugues de Llobregat
 60 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 07:14:41.761636','2026-12-10 16:51:21.405633',1);
+2º','[]',NULL,'[]','2026-12-04 07:14:41.761636','2026-12-10 20:53:19.451524',1);
 INSERT INTO "listings" VALUES('habitaclia_bc364ef1-a540-46cc-83f9-346fe198ccdb','habitaclia','bc364ef1-a540-46cc-83f9-346fe198ccdb','https://www.habitaclia.com/comprar/planta-intermedia/placa-de-jacinto-benavente/can-vidalet/esplugues-de-llobregat/bc364ef1-a540-46cc-83f9-346fe198ccdb/d','Piso con balcón en venta en Plaça de Jacinto Benavente',229000.0,70.0,3.27142857142857155e+03,2,1,'2ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/53
 229.000 €
 Piso con balcón en venta en Plaça de Jacinto Benavente
@@ -202848,7 +202847,7 @@ Can Vidalet, Esplugues de Llobregat
 70 m²
 2 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 07:14:41.801703','2026-12-10 16:51:21.449385',1);
+2º','[]',NULL,'[]','2026-12-04 07:14:41.801703','2026-12-10 20:53:19.476666',1);
 INSERT INTO "listings" VALUES('habitaclia_d45e1799-e4e4-4675-9741-15d1d263ed4b','habitaclia','d45e1799-e4e4-4675-9741-15d1d263ed4b','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-ramoneda/la-gavarra/cornella-de-llobregat/d45e1799-e4e4-4675-9741-15d1d263ed4b/d','Piso con balcón en venta en Carrer de Ramoneda',210000.0,70.0,3000.0,3,1,'3ª planta',NULL,NULL,NULL,'la gavarra','cornellà de llobregat',NULL,'1/31
 210.000 €
 Piso con balcón en venta en Carrer de Ramoneda
@@ -209069,14 +209068,14 @@ Piso en venta en Molins de Rei
 Barcelona
 97 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:10:57.036179','2026-12-10 16:51:04.787787',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:10:57.036179','2026-12-10 20:53:04.920572',1);
 INSERT INTO "listings" VALUES('habitaclia_2e980b95-10c0-44ce-99c0-02b18dbdd8d9','habitaclia','2e980b95-10c0-44ce-99c0-02b18dbdd8d9','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/2e980b95-10c0-44ce-99c0-02b18dbdd8d9/d','Piso en venta en Molins de Rei',162730.0,97.0,1.67762886597938154e+03,1,1,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/5
 162.730 €
 Piso en venta en Molins de Rei
 Barcelona
 97 m²
 1 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:10:57.085433','2026-12-10 16:51:04.831683',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:10:57.085433','2026-12-10 20:53:04.955960',1);
 INSERT INTO "listings" VALUES('habitaclia_189bcbcd-1f14-4e0f-9e97-74af5d4a8f0a','habitaclia','189bcbcd-1f14-4e0f-9e97-74af5d4a8f0a','https://www.habitaclia.com/comprar/planta-intermedia/can-calders/sant-feliu-de-llobregat/189bcbcd-1f14-4e0f-9e97-74af5d4a8f0a/d','Piso en venta en Can Calders',258000.0,67.0,3.85074626865671643e+03,3,1,'2ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/17
 258.000 €
 Piso en venta en Can Calders
@@ -209084,7 +209083,7 @@ Sant Feliu de Llobregat, Barcelona
 67 m²
 3 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 19:11:05.349892','2026-12-10 16:51:12.892049',1);
+2º','[]',NULL,'[]','2026-12-04 19:11:05.349892','2026-12-10 20:53:10.223891',1);
 INSERT INTO "listings" VALUES('habitaclia_a16eed0d-ef83-4757-a04e-c3c7e5953d04','habitaclia','a16eed0d-ef83-4757-a04e-c3c7e5953d04','https://www.habitaclia.com/comprar/planta-intermedia/la-salut/sant-feliu-de-llobregat/a16eed0d-ef83-4757-a04e-c3c7e5953d04/d','Piso con terraza en venta en La Salut',245000.0,73.0,3.35616438356164371e+03,3,1,'1ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'Oportunidad
 1/12
 245.000 €
@@ -209093,14 +209092,14 @@ Sant Feliu de Llobregat, Barcelona
 73 m²
 3 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-04 19:11:05.386316','2026-12-10 16:51:12.927642',1);
+1º','[]',NULL,'[]','2026-12-04 19:11:05.386316','2026-12-10 20:53:10.248475',1);
 INSERT INTO "listings" VALUES('habitaclia_343a0be6-b523-4aac-aec4-d79301143379','habitaclia','343a0be6-b523-4aac-aec4-d79301143379','https://www.habitaclia.com/comprar/planta-intermedia/les-grases/sant-feliu-de-llobregat/343a0be6-b523-4aac-aec4-d79301143379/d','Piso en venta en Les Grases',226000.0,76.0,2.97368421052631583e+03,4,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1
 226.000 €
 Piso en venta en Les Grases
 Sant Feliu de Llobregat, Barcelona
 76 m²
 4 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:05.423560','2026-12-10 16:51:12.963152',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:05.423560','2026-12-10 20:53:10.277724',1);
 INSERT INTO "listings" VALUES('habitaclia_deb4d1ea-a025-4303-9f26-76b52857bff8','habitaclia','deb4d1ea-a025-4303-9f26-76b52857bff8','https://www.habitaclia.com/comprar/planta-intermedia/can-calders/sant-feliu-de-llobregat/deb4d1ea-a025-4303-9f26-76b52857bff8/d','Piso en venta en Can Calders',213000.0,91.0,2.34065934065934061e+03,3,1,NULL,NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/23
 1
 213.000 €
@@ -209108,33 +209107,33 @@ Piso en venta en Can Calders
 Sant Feliu de Llobregat, Barcelona
 91 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:08.736244','2026-12-10 16:51:12.998556',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:08.736244','2026-12-10 20:53:10.302917',1);
 INSERT INTO "listings" VALUES('habitaclia_fb7025cd-3102-445d-9143-30ca9c6048af','habitaclia','fb7025cd-3102-445d-9143-30ca9c6048af','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/fb7025cd-3102-445d-9143-30ca9c6048af/d','Piso en venta en El Centre',246820.0,87.0,2.83701149425287349e+03,NULL,NULL,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/12
 246.820 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
-87 m²','[]',NULL,'[]','2026-12-04 19:11:20.248420','2026-12-10 16:51:20.734900',1);
+87 m²','[]',NULL,'[]','2026-12-04 19:11:20.248420','2026-12-10 20:53:18.045281',1);
 INSERT INTO "listings" VALUES('habitaclia_27a27970-4e7c-446e-bc16-27fdd25a9c91','habitaclia','27a27970-4e7c-446e-bc16-27fdd25a9c91','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/27a27970-4e7c-446e-bc16-27fdd25a9c91/d','Piso en venta en El Centre',201820.0,76.0,2.65552631578947375e+03,2,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/3
 201.820 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
 76 m²
 2 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:24.444333','2026-12-10 16:51:20.773071',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:24.444333','2026-12-10 20:53:18.515328',1);
 INSERT INTO "listings" VALUES('habitaclia_d1ff3b52-939c-4554-8871-14d17f9f797f','habitaclia','d1ff3b52-939c-4554-8871-14d17f9f797f','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/d1ff3b52-939c-4554-8871-14d17f9f797f/d','Piso en venta en El Centre',252730.0,87.0,2.90494252873563209e+03,3,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/3
 252.730 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
 87 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:34.235284','2026-12-10 16:51:20.809194',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:34.235284','2026-12-10 20:53:18.894467',1);
 INSERT INTO "listings" VALUES('habitaclia_57e490ef-b9d7-40fc-9811-f1036a15e851','habitaclia','57e490ef-b9d7-40fc-9811-f1036a15e851','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/57e490ef-b9d7-40fc-9811-f1036a15e851/d','Piso en venta en El Centre',185500.0,60.0,3.09166666666666651e+03,2,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/5
 185.500 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
 60 m²
 2 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:41.992161','2026-12-10 16:51:20.846241',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:41.992161','2026-12-10 20:53:19.077389',1);
 INSERT INTO "listings" VALUES('habitaclia_d38f3deb-7437-4c3d-952f-eb2d66f3cefa','habitaclia','d38f3deb-7437-4c3d-952f-eb2d66f3cefa','https://www.habitaclia.com/comprar/planta-intermedia/placa-de-jacinto-benavente/can-vidalet/esplugues-de-llobregat/d38f3deb-7437-4c3d-952f-eb2d66f3cefa/d','Piso con balcón en venta en Plaça de Jacinto Benavente',229000.0,70.0,3.27142857142857155e+03,2,1,'2ª planta',NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/34
 229.000 €
 Piso con balcón en venta en Plaça de Jacinto Benavente
@@ -209142,41 +209141,41 @@ Can Vidalet, Esplugues de Llobregat
 70 m²
 2 hab.
 1 baños
-2º','[]',NULL,'[]','2026-12-04 19:11:42.030204','2026-12-10 16:51:20.882877',1);
+2º','[]',NULL,'[]','2026-12-04 19:11:42.030204','2026-12-10 20:53:19.103797',1);
 INSERT INTO "listings" VALUES('habitaclia_047ef664-5492-42ce-bd97-4c493df271a7','habitaclia','047ef664-5492-42ce-bd97-4c493df271a7','https://www.habitaclia.com/comprar/atico/calle-josep-gras/can-vidalet/esplugues-de-llobregat/047ef664-5492-42ce-bd97-4c493df271a7/d','Ático con balcón en venta en Calle Josep Gras',312000.0,83.0,3.75903614457831326e+03,4,1,NULL,NULL,NULL,NULL,'can vidalet','esplugues de llobregat',NULL,'1/41
 312.000 €
 Ático con balcón en venta en Calle Josep Gras
 Can Vidalet, Esplugues de Llobregat
 83 m²
 4 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:50.161140','2026-12-10 16:51:20.919640',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:50.161140','2026-12-10 20:53:19.139321',1);
 INSERT INTO "listings" VALUES('habitaclia_d48b2d05-46d6-45d1-8c44-d57fb6b2061f','habitaclia','d48b2d05-46d6-45d1-8c44-d57fb6b2061f','https://www.habitaclia.com/comprar/planta-intermedia/can-vidalet/esplugues-de-llobregat/d48b2d05-46d6-45d1-8c44-d57fb6b2061f/d','Piso en venta en Can Vidalet',146000.0,82.0,1.78048780487804879e+03,3,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/2
 146.000 €
 Piso en venta en Can Vidalet
 Esplugues de Llobregat, Barcelona
 82 m²
 3 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:50.197802','2026-12-10 16:51:20.959889',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:50.197802','2026-12-10 20:53:19.186234',1);
 INSERT INTO "listings" VALUES('habitaclia_0f5a9224-acb4-41a4-9260-d5c52af2e20b','habitaclia','0f5a9224-acb4-41a4-9260-d5c52af2e20b','https://www.habitaclia.com/comprar/planta-intermedia/can-vidalet/esplugues-de-llobregat/0f5a9224-acb4-41a4-9260-d5c52af2e20b/d','Piso en venta en Can Vidalet',306000.0,104.0,2.94230769230769237e+03,3,2,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/2
 306.000 €
 Piso en venta en Can Vidalet
 Esplugues de Llobregat, Barcelona
 104 m²
 3 hab.
-2 baños','[]',NULL,'[]','2026-12-04 19:11:50.234388','2026-12-10 16:51:20.996564',1);
+2 baños','[]',NULL,'[]','2026-12-04 19:11:50.234388','2026-12-10 20:53:19.211891',1);
 INSERT INTO "listings" VALUES('habitaclia_1e13ac2b-0b8d-4c08-9705-c683c6315765','habitaclia','1e13ac2b-0b8d-4c08-9705-c683c6315765','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/1e13ac2b-0b8d-4c08-9705-c683c6315765/d','Piso en venta en El Centre',201820.0,76.0,2.65552631578947375e+03,2,1,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/2
 201.820 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
 76 m²
 2 hab.
-1 baños','[]',NULL,'[]','2026-12-04 19:11:53.983533','2026-12-10 16:51:21.076195',1);
+1 baños','[]',NULL,'[]','2026-12-04 19:11:53.983533','2026-12-10 20:53:19.253685',1);
 INSERT INTO "listings" VALUES('habitaclia_ac7cb1a5-e0a9-4a25-9ad9-d56eb307b0ff','habitaclia','ac7cb1a5-e0a9-4a25-9ad9-d56eb307b0ff','https://www.habitaclia.com/comprar/planta-intermedia/el-centre/esplugues-de-llobregat/ac7cb1a5-e0a9-4a25-9ad9-d56eb307b0ff/d','Piso en venta en El Centre',246820.0,87.0,2.83701149425287349e+03,NULL,NULL,NULL,NULL,NULL,NULL,'esplugues de llobregat','esplugues de llobregat',NULL,'1/11
 1
 246.820 €
 Piso en venta en El Centre
 Esplugues de Llobregat, Barcelona
-87 m²','[]',NULL,'[]','2026-12-04 19:11:58.251682','2026-12-10 16:51:21.112945',1);
+87 m²','[]',NULL,'[]','2026-12-04 19:11:58.251682','2026-12-10 20:53:19.278281',1);
 INSERT INTO "listings" VALUES('habitaclia_b835c22b-be20-4497-a412-9e4eb195aa48','habitaclia','b835c22b-be20-4497-a412-9e4eb195aa48','https://www.habitaclia.com/comprar/planta-intermedia/avinguda-de-sant-ildefons/sant-ildefons/cornella-de-llobregat/b835c22b-be20-4497-a412-9e4eb195aa48/d','Piso con ascensor en venta en Avinguda de Sant Ildefons',225000.0,74.0,3.0405405405405404e+03,3,1,'9ª planta',NULL,NULL,NULL,'sant ildefons','cornellà de llobregat',NULL,'1/16
 225.000 €
 Piso con ascensor en venta en Avinguda de Sant Ildefons
@@ -215070,22 +215069,20 @@ Nota legal
 La información expuesta, incluidas superficies y características, tiene carácter orientativo y no contractual. La oferta puede estar sujeta a cambios de precio o retirada sin previo aviso.
 
 El precio no incluye impuestos ni gastos. En la compraventa de viviendas de segunda mano, corresponde al comprador el pago del ITP (según normativa vigente en Cataluña), así como los honorarios de notaría y registro. En obra nueva, IVA y AJD. Otros gastos derivados de la operación no están incluidos.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcMm3cePncLC3cGCIA-gAz3o4AlyPWbqMs?Expires=1796821010&Signature=MEUCICp~Wmev10WsniKVIMeb4hM5AtNF83nZ1v4S6el5FgXcAiEA0YQl1PJb3cUT1EGXmHPYGkIp1M5BM9OswvnYEirvV2Q_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-08 12:57:03.389509','2026-12-08 12:57:03.389509',1);
-INSERT INTO "listings" VALUES('habitaclia_8e07aab9-c2df-49e3-bc30-de37983153b2','habitaclia','8e07aab9-c2df-49e3-bc30-de37983153b2','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/8e07aab9-c2df-49e3-bc30-de37983153b2/d','Piso en venta en Molins de Rei',289796.0,97.0,2.98758762886597924e+03,2,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
-289.796 €
-Ha bajado 7 €
+INSERT INTO "listings" VALUES('habitaclia_8e07aab9-c2df-49e3-bc30-de37983153b2','habitaclia','8e07aab9-c2df-49e3-bc30-de37983153b2','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/8e07aab9-c2df-49e3-bc30-de37983153b2/d','Piso en venta en Molins de Rei',289805.0,97.0,2.98768041237113402e+03,2,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
+289.805 €
 Piso en venta en Molins de Rei
 Barcelona
 97 m²
 2 hab.
-2 baños','[]',NULL,'[{"price": 289803.0, "date": "2026-12-09T09:33:48.198707"}]','2026-12-08 19:45:03.793881','2026-12-10 16:51:05.517944',1);
-INSERT INTO "listings" VALUES('habitaclia_825eb595-d7e1-4bed-a7b4-8a64e46fba93','habitaclia','825eb595-d7e1-4bed-a7b4-8a64e46fba93','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/825eb595-d7e1-4bed-a7b4-8a64e46fba93/d','Piso con ascensor en venta en Molins de Rei',237109.0,91.0,2.60559340659340659e+03,3,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
-237.109 €
-Ha bajado 7 €
+2 baños','[]',NULL,'[{"price": 289803.0, "date": "2026-12-09T09:33:48.198707"}, {"price": 289796.0, "date": "2026-12-10T16:51:05.517944"}]','2026-12-08 19:45:03.793881','2026-12-10 20:53:05.373822',1);
+INSERT INTO "listings" VALUES('habitaclia_825eb595-d7e1-4bed-a7b4-8a64e46fba93','habitaclia','825eb595-d7e1-4bed-a7b4-8a64e46fba93','https://www.habitaclia.com/comprar/planta-intermedia/molins-de-rei/825eb595-d7e1-4bed-a7b4-8a64e46fba93/d','Piso con ascensor en venta en Molins de Rei',237118.0,91.0,2.60569230769230762e+03,3,2,NULL,NULL,NULL,NULL,NULL,'molins de rei',NULL,'1/3
+237.118 €
 Piso con ascensor en venta en Molins de Rei
 Barcelona
 91 m²
 3 hab.
-2 baños','[]',NULL,'[{"price": 237116.0, "date": "2026-12-09T09:33:48.238766"}]','2026-12-08 19:45:07.764006','2026-12-10 16:51:05.556509',1);
+2 baños','[]',NULL,'[{"price": 237116.0, "date": "2026-12-09T09:33:48.238766"}, {"price": 237109.0, "date": "2026-12-10T16:51:05.556509"}]','2026-12-08 19:45:07.764006','2026-12-10 20:53:05.398486',1);
 INSERT INTO "listings" VALUES('habitaclia_4e295d04-6c06-4a12-866c-b5474f4afac9','habitaclia','4e295d04-6c06-4a12-866c-b5474f4afac9','https://www.habitaclia.com/comprar/planta-intermedia/carrer-del-bedoll-3/sant-ildefons/cornella-de-llobregat/4e295d04-6c06-4a12-866c-b5474f4afac9/d','Piso con balcón en venta en Carrer del Bedoll 3',132400.0,61.0,2.17049180327868862e+03,2,1,NULL,NULL,NULL,NULL,'sant ildefons','cornellà de llobregat',NULL,'1
 132.400 €
 Piso con balcón en venta en Carrer del Bedoll 3
@@ -215890,7 +215887,7 @@ La Salut, Sant Feliu de Llobregat
 85 m²
 4 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-09 18:00:12.517156','2026-12-10 16:51:12.766074',1);
+1º','[]',NULL,'[]','2026-12-09 18:00:12.517156','2026-12-10 20:53:10.147040',1);
 INSERT INTO "listings" VALUES('habitaclia_3ba1db4c-2051-4f3e-a75c-c6fc94f2034f','habitaclia','3ba1db4c-2051-4f3e-a75c-c6fc94f2034f','https://www.habitaclia.com/comprar/planta-intermedia/carrer-de-la-constitucio-44/la-salut/sant-feliu-de-llobregat/3ba1db4c-2051-4f3e-a75c-c6fc94f2034f/d','Piso con balcón en venta en Carrer de la Constitució 44',218000.0,85.0,2.56470588235294098e+03,4,1,'1ª planta',NULL,NULL,NULL,'la salut','sant feliu de llobregat',NULL,'1/10
 218.000 €
 Piso con balcón en venta en Carrer de la Constitució 44
@@ -215898,7 +215895,7 @@ La Salut, Sant Feliu de Llobregat
 85 m²
 4 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-09 18:00:12.566235','2026-12-10 16:51:12.804563',1);
+1º','[]',NULL,'[]','2026-12-09 18:00:12.566235','2026-12-10 20:53:10.174100',1);
 INSERT INTO "listings" VALUES('habitaclia_00063403-c4dc-4e83-9516-b12c5d1fb707','habitaclia','00063403-c4dc-4e83-9516-b12c5d1fb707','https://www.habitaclia.com/comprar/planta-intermedia/roses-castellbell/sant-feliu-de-llobregat/00063403-c4dc-4e83-9516-b12c5d1fb707/d','Piso con terraza en venta en Roses - Castellbell',245900.0,64.0,3842.1875,3,1,'1ª planta',NULL,NULL,NULL,'sant feliu de llobregat','sant feliu de llobregat',NULL,'1/13
 245.900 €
 Piso con terraza en venta en Roses - Castellbell
@@ -215906,7 +215903,7 @@ Sant Feliu de Llobregat, Barcelona
 64 m²
 3 hab.
 1 baños
-1º','[]',NULL,'[]','2026-12-09 18:00:12.607229','2026-12-10 16:51:12.840650',1);
+1º','[]',NULL,'[]','2026-12-09 18:00:12.607229','2026-12-10 20:53:10.198739',1);
 INSERT INTO "listings" VALUES('habitaclia_40f66962-a2a7-4b14-b783-c91704cd3307','habitaclia','40f66962-a2a7-4b14-b783-c91704cd3307','https://www.habitaclia.com/comprar/planta-intermedia/centre/sant-just-desvern/40f66962-a2a7-4b14-b783-c91704cd3307/d','Bajo en venta en Centre',235000.0,75.0,3.13333333333333348e+03,2,1,NULL,NULL,NULL,NULL,'sant just desvern','sant just desvern',NULL,'1/20
 1
 235.000 €
