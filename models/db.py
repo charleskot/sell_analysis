@@ -338,6 +338,42 @@ def _place_hint(listing: dict) -> str:
     return ""
 
 
+def _floor_number(raw) -> int | None:
+    """A floor as a number to compare, or None (unknown, or an ático)."""
+    from analysis.residence_scorer import parse_floor
+
+    floor = parse_floor(raw)
+    return None if floor is None or floor >= 10 else floor
+
+
+def _same_barri(a: str, b: str) -> bool:
+    """Two district names for the same barri: equal once articles and
+    trailing "(…)" are dropped, or one a cut-short start of the other."""
+    from analysis.profiles import _strip_articles, normalise
+
+    import re as _re
+
+    def parts(x: str) -> list[str]:
+        # Portals join neighbouring barris into one name ("La Salut-Lloreda-
+        # Sistrells", "Sant Roc (Artigues", "Sant Genís dels Agudells -
+        # Montbau"): any one of them names the place
+        raw = str(x or "")
+        pieces = [raw] + _re.split(r"\s*[-–(),/]\s*", raw)
+        out = []
+        for q in pieces:
+            q = _strip_articles(normalise(q).strip()).strip()
+            # "El Barri Gòtic", "Passatge de Porta", "Carrer de Sant
+            # Francesc Xavier": the words around a place are not the place
+            q = _re.sub(r"^(?:(?:barri|barrio|carrer|calle|c|cl|passatge|pasaje|"
+                        r"avinguda|avenida|av|placa|plaza|de|del|d)\s+)+", "", q).strip()
+            if q:
+                out.append(q)
+        return out
+
+    pa, pb = parts(a), parts(b)
+    return any(x == y or x.startswith(y) or y.startswith(x) for x in pa for y in pb)
+
+
 def _own_district(listing: dict) -> str:
     """The district, normalised, unless it only repeats the town.
 
@@ -416,9 +452,20 @@ def same_flat(a: dict, b: dict) -> bool:
     if sa and sb and not _compatible(sa, sb):
         return False
 
+    # Two floors that differ by two or more are two flats. Agencies count a
+    # principal or an entresuelo as different floors, so one apart is let
+    # be; an ático is no number to compare. Without this, a Baix Guinardó
+    # 3ª at 283.900 € for 70 m² was taken for an El Guinardó 1ª at
+    # 280.000 € for 65 m² already sent, and never went out.
+    fa, fb = _floor_number(a.get("floor")), _floor_number(b.get("floor"))
+    if fa is not None and fb is not None and abs(fa - fb) >= 2:
+        return False
+
     da, db_ = _own_district(a), _own_district(b)
     both_districts = bool(da) and bool(db_)
-    same_place = both_districts and (_place_matches(da, db_) or _place_matches(db_, da))
+    # The same barri, or one name cut short from the other ("Sant Andreu de
+    # Pa…"); not merely a shared word: "Baix Guinardó" is not "El Guinardó".
+    same_place = both_districts and _same_barri(a.get("district") or "", b.get("district") or "")
     if both_districts and not same_place:
         return False
 
@@ -448,7 +495,8 @@ def same_flat(a: dict, b: dict) -> bool:
 
 def was_similar_listing_sent(city: str | None, price: float | None,
                              area: float | None, district: str | None = None,
-                             rooms: int | None = None, title: str | None = None) -> bool:
+                             rooms: int | None = None, title: str | None = None,
+                             floor: str | None = None) -> bool:
     """Whether a flat that is, in all likelihood, this one has gone out.
 
     See same_flat for what "the same" means. Candidates are narrowed by
@@ -458,17 +506,17 @@ def was_similar_listing_sent(city: str | None, price: float | None,
     if not city or city == "desconocido" or not price:
         return False
     me = {"city": city, "price": price, "area_m2": area,
-          "district": district, "rooms": rooms, "title": title}
+          "district": district, "rooms": rooms, "title": title, "floor": floor}
     with session_scope() as conn:
         rows = conn.execute(
             select(listings.c.city, listings.c.district, listings.c.price,
-                   listings.c.area_m2, listings.c.rooms, listings.c.title)
+                   listings.c.area_m2, listings.c.rooms, listings.c.title, listings.c.floor)
             .select_from(alerts_sent.join(listings, listings.c.id == alerts_sent.c.listing_id))
             .where(listings.c.price.between(price * 0.98, price * 1.02))
         ).fetchall()
-    for c, d, p, a, r, t in rows:
+    for c, d, p, a, r, t, f in rows:
         if same_flat(me, {"city": c, "district": d, "price": p, "area_m2": a,
-                          "rooms": r, "title": t}):
+                          "rooms": r, "title": t, "floor": f}):
             return True
     return False
 
