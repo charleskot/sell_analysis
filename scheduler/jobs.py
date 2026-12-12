@@ -1212,7 +1212,8 @@ class PipelineOrchestrator:
                 continue
             if was_similar_listing_sent(listing.get("city"), listing.get("price"),
                                         listing.get("area_m2"), listing.get("district"),
-                                        listing.get("rooms"), listing.get("title")):
+                                        listing.get("rooms"), listing.get("title"),
+                                        floor=listing.get("floor")):
                 continue
             verdict = get_verify_verdict(listing["id"])
             if verdict and verdict[0] == "rechazada":
@@ -1631,7 +1632,8 @@ class PipelineOrchestrator:
             elif self.alerter.already_sent(listing["id"], self.alerter.property_signature(listing)) \
                     or was_similar_listing_sent(listing.get("city"), listing.get("price"),
                                           listing.get("area_m2"), listing.get("district"),
-                                          listing.get("rooms"), listing.get("title")):
+                                          listing.get("rooms"), listing.get("title"),
+                                        floor=listing.get("floor")):
                 counts["repetidos"] += 1
             elif verdict and verdict[0] == "rechazada":
                 counts["descartados"] += 1

@@ -109,7 +109,8 @@ class TelegramAlerter:
                                     listing.get("area_m2"),
                                     listing.get("district"),
                                     listing.get("rooms"),
-                                    listing.get("title")):
+                                    listing.get("title"),
+                                    floor=listing.get("floor")):
             logger.info(f"{listing_id}: mismo piso ya enviado con otras medidas")
             from models.db import bump_daily
             bump_daily("duplicado")
