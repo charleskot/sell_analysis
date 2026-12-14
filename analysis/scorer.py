@@ -1,5 +1,6 @@
 """Investment scoring engine: 0-100 weighted score."""
 import logging
+from analysis import zone_cache
 from dataclasses import dataclass, asdict
 
 logger = logging.getLogger(__name__)
@@ -121,6 +122,13 @@ class InvestmentScorer:
 
     def get_zone_avg_price_per_m2(self, city: str, district: str | None) -> float | None:
         """Compute zone average from DB listings."""
+        return zone_cache.cached(("avg", city, district),
+                                 lambda: self._zone_avg_price_per_m2(city, district))
+
+    def _zone_avg_price_per_m2(self, city: str, district: str | None) -> float | None:
+        if zone_cache.active():
+            vals = zone_cache.prices(city, district or None)
+            return float(sum(vals) / len(vals)) if vals and sum(vals) else None
         try:
             from sqlalchemy import select, func, and_
             from models.db import get_engine
