@@ -39,7 +39,7 @@ class _Sweep:
         self.alerter = _Alerter()
         self._entries = entries
 
-    def digest_entries(self):
+    def digest_entries(self, **_):
         return self._entries
 
     def verify(self, listing, metrics):

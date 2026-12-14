@@ -90,6 +90,13 @@ def zone_market_stats(city: str | None, district: str | None) -> dict | None:
         return None
 
     def _prices(use_district: bool) -> list[float]:
+        from analysis import zone_cache
+
+        if zone_cache.active():
+            if use_district and not district:
+                return []
+            vals = zone_cache.prices(city, district if use_district else None)
+            return sorted(v for v in vals if v > 200)
         conds = [listings.c.city == city, listings.c.price_per_m2.isnot(None),
                  listings.c.price_per_m2 > 200]
         if use_district:
@@ -100,14 +107,20 @@ def zone_market_stats(city: str | None, district: str | None) -> dict | None:
             rows = conn.execute(select(listings.c.price_per_m2).where(*conds)).fetchall()
         return sorted(r[0] for r in rows)
 
-    for use_district, scope in ((True, district), (False, city)):
-        vals = _prices(use_district)
-        if len(vals) >= 5:
-            def pct(p):
-                return vals[min(len(vals) - 1, int(p * len(vals)))]
-            return {"n": len(vals), "scope": scope,
-                    "p25": pct(0.25), "median": pct(0.5), "p75": pct(0.75)}
-    return None
+    def _stats() -> dict | None:
+        for use_district, scope in ((True, district), (False, city)):
+            vals = _prices(use_district)
+            if len(vals) >= 5:
+                def pct(p):
+                    return vals[min(len(vals) - 1, int(p * len(vals)))]
+                return {"n": len(vals), "scope": scope,
+                        "p25": pct(0.25), "median": pct(0.5), "p75": pct(0.75)}
+        return None
+
+    from analysis import zone_cache
+
+    stats = zone_cache.cached(("market", city, district), _stats)
+    return dict(stats) if stats else None
 
 
 def digest_due(now: datetime, last_sent_date: str, hour_utc: int = DIGEST_HOUR_UTC) -> bool:
@@ -1816,7 +1829,7 @@ class PipelineOrchestrator:
         cutoff = datetime.now(timezone.utc) - timedelta(hours=fresh_hours)
 
         sent = 0
-        for entry in self.digest_entries():
+        for entry in self.digest_entries(first_seen_since=cutoff):
             listing = entry["listing"]
             first_seen = listing.get("first_seen_at")
             if isinstance(first_seen, str):
@@ -1848,14 +1861,14 @@ class PipelineOrchestrator:
             logger.info(f"Pendientes enviados: {sent}")
         return sent
 
-    def digest_entries(self, hours: int = 24) -> list[dict]:
+    def digest_entries(self, hours: int = 24, first_seen_since=None) -> list[dict]:
         """Every current match, deduplicated, newest-first within each price."""
         from datetime import datetime, timedelta, timezone
 
         since = datetime.now(timezone.utc) - timedelta(hours=hours)
 
         merged: dict = {}
-        for listing, metrics, profile, reason in self._current_matches():
+        for listing, metrics, profile, reason in self._current_matches(first_seen_since):
             # The same flat reaches us through several agencies and portals.
             # A listing that cannot be fingerprinted — Idealista truncates
             # the line before the surface on half its alerts — keeps its own
@@ -1963,14 +1976,24 @@ class PipelineOrchestrator:
             "<i>Respondo en la siguiente pasada, o sea en 3 minutos o menos.</i>"
         )
 
-    def _current_matches(self) -> list[tuple[dict, dict, object, str]]:
-        """Every stored listing that still satisfies a profile."""
+    def _current_matches(self, since=None) -> list[tuple[dict, dict, object, str]]:
+        """Every stored listing that still satisfies a profile.
+
+        `since` keeps only listings first seen from then on. The whole table
+        is 45.000 listings and growing; the sweep that only sends news has
+        no business scoring all of them every three minutes.
+        """
         from models.db import get_engine
         from models.schema import listings as listings_tbl
         from sqlalchemy import select
 
+        query = select(listings_tbl)
+        if since is not None:
+            if since.tzinfo is not None:
+                since = since.astimezone(timezone.utc).replace(tzinfo=None)
+            query = query.where(listings_tbl.c.first_seen_at >= since)
         with get_engine().connect() as conn:
-            rows = [dict(r._mapping) for r in conn.execute(select(listings_tbl))]
+            rows = [dict(r._mapping) for r in conn.execute(query)]
 
         found = []
         for listing in rows:

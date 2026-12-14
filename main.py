@@ -335,9 +335,14 @@ def tick(verbose: bool = typer.Option(False, "--verbose", "-v")):
     config = load_config()
     init_db(config)
 
+    from analysis import zone_cache
     from scheduler import heartbeat
     from scheduler.jobs import PipelineOrchestrator
 
+    # Each zone's prices asked once per tick, not once per listing: the
+    # per-listing queries made the tick outrun its 20 minutes and it was
+    # killed before sending anything.
+    zone_cache.enable()
     orchestrator = PipelineOrchestrator(config)
 
     # Answer the chat before doing anything slow or failure-prone. Reading
