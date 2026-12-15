@@ -143,14 +143,16 @@ search_profiles:
     # per m² than its zone's median, and not so much less (max_discount_pct)
     # that it is a warning rather than a deal.
     near_miss:
-      area_m2: 0          # never under 70 m²: "más de 70 m²"
+      area_m2: 0          # never under the minimum (60 m² since 15 December)
       price_pct: 10       # up to 330.000 €
       rooms: 1            # one bedroom fewer
       min_discount_pct: 8
       max_discount_pct: 25
 
-    # "Quiero buenos pisos iluminados, altos, más de 70 m², para entrar a vivir"
-    min_area_m2: 70
+    # "Quiero buenos pisos iluminados, altos, más de 70 m², para entrar a vivir";
+    # lowered to 60 m² on 15 December: "baja a 60m2 a partir de ahora", when
+    # too few flats over 70 m² came out in his barris
+    min_area_m2: 60
     min_rooms: 2
 
     # A lift, or a walk-up no higher than the second floor. Only a stated
