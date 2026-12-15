@@ -1060,6 +1060,34 @@ apify:
         - adrianagamez_inmo
         - hogarenosinmobiliaria
         - espaihabitatbcn
+  # Hashtags (scraper/instagram_hashtags.py): "tienes que usar los #". A
+  # tag gathers agencies off the list and owners selling themselves. The
+  # actor cannot be given a date: each pass takes a tag's latest posts and
+  # only those published since the last pass are kept. It bills every post
+  # it returns (~0,0023 $): 10 tags x 8 x 3 passes ≈ 0,55 $ a day.
+  instagram_hashtags:
+    enabled: true
+    interval_minutes: 360
+    seed_first_run: false
+    first_window_hours: 24
+    silent_alert_hours: 72
+    timeout_seconds: 900
+    max_photos: 3
+    photo_px: 1000
+    input:
+      resultsType: posts
+      resultsLimit: 8          # per tag and pass: the cost lever
+      hashtags:
+        - pisosbarcelona
+        - pisoenventabarcelona
+        - pisosenventabarcelona
+        - inmobiliariabarcelona
+        - pisenvenda
+        - elclot
+        - campdelarpa
+        - lasagrera
+        - pisosmaresme
+        - inmobiliariamaresme
 
 browser_scraping:
   habitaclia:
