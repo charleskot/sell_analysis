@@ -426,6 +426,17 @@ def tick(verbose: bool = typer.Option(False, "--verbose", "-v")):
     except Exception as e:
         console.print(f"[yellow]Fotocasa (Apify) falló:[/yellow] {e}")
 
+    # The agencies' Instagram posts: flats some of them never put on a portal
+    try:
+        insta = orchestrator.run_instagram_apify()
+        if insta.get("runs"):
+            console.print(
+                f"[green]Instagram (Apify):[/green] {insta['parsed']} pisos · "
+                f"{insta['new']} nuevos · {insta['alerts_sent']} alertas"
+            )
+    except Exception as e:
+        console.print(f"[yellow]Instagram (Apify) falló:[/yellow] {e}")
+
     tg_cfg = config.get("alerts", {}).get("telegram", {})
     pulse_minutes = tg_cfg.get("pulse_minutes", 0)
     failure_minutes = tg_cfg.get("failure_notice_minutes", 60)
