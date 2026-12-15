@@ -50203,9 +50203,9 @@ INSERT INTO "investment_metrics" VALUES('pisos_70072101756_109300',4.36,3.27,3.2
 INSERT INTO "investment_metrics" VALUES('pisos_70031859101_109300',4.05,3.04,3.04,32.9,790.5,234080.0,26.9,'{"gross_yield_score": 31.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 10.8, "total": 26.9}','2026-12-15 03:44:33.583054');
 INSERT INTO "investment_metrics" VALUES('pisos_70081208197_109300',3.67,2.75,2.75,36.4,1092.0,357280.0,22.8,'{"gross_yield_score": 23.4, "price_per_m2_score": 6.7, "location_score": 50.0, "condition_score": 20.0, "roi_score": 9.2, "total": 22.8}','2026-12-15 03:44:29.882217');
 INSERT INTO "investment_metrics" VALUES('idealista_113302492',3.8,2.85,2.85,35.1,990.0,313000.0,28.9,'{"gross_yield_score": 26.0, "price_per_m2_score": 15.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.5, "total": 28.9}','2026-12-14 16:13:54.880661');
-INSERT INTO "investment_metrics" VALUES('idealista_113302685',4.32,3.24,3.24,30.9,1246.0,346080.0,40.3,'{"gross_yield_score": 36.4, "price_per_m2_score": 44.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.8, "total": 40.3}','2026-12-14 16:13:54.899368');
+INSERT INTO "investment_metrics" VALUES('idealista_113302685',4.32,3.24,3.24,30.9,1246.0,346080.0,40.4,'{"gross_yield_score": 36.4, "price_per_m2_score": 44.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 14.8, "total": 40.4}','2026-12-15 03:48:54.051314');
 INSERT INTO "investment_metrics" VALUES('idealista_112754531',4.08,3.06,3.06,32.7,1332.0,392000.0,44.9,'{"gross_yield_score": 31.6, "price_per_m2_score": 70.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.2, "total": 44.9}','2026-12-14 16:13:54.907761');
-INSERT INTO "investment_metrics" VALUES('idealista_113302788',7.27,5.45,5.45,18.3,1350.0,222880.0,74.6,'{"gross_yield_score": 82.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 56.8, "total": 74.6}','2026-12-14 16:13:54.917326');
+INSERT INTO "investment_metrics" VALUES('idealista_113302788',7.27,5.45,5.45,18.3,1350.0,222880.0,74.6,'{"gross_yield_score": 82.7, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 56.8, "total": 74.6}','2026-12-15 03:48:53.972624');
 INSERT INTO "investment_metrics" VALUES('idealista_113300786',3.63,2.73,2.73,36.7,1116.0,368480.0,29.6,'{"gross_yield_score": 22.6, "price_per_m2_score": 23.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.1, "total": 29.6}','2026-12-14 16:13:54.927141');
 INSERT INTO "investment_metrics" VALUES('idealista_113302034',5.96,4.47,4.47,22.4,1085.0,218400.0,59.9,'{"gross_yield_score": 64.4, "price_per_m2_score": 73.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 59.9}','2026-12-14 16:13:54.934592');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191649230',5.24,3.93,3.93,25.4,1120.0,256480.0,51.9,'{"gross_yield_score": 53.6, "price_per_m2_score": 61.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.9}','2026-12-14 16:19:19.884028');
@@ -50333,16 +50333,16 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_13306004060766',6.03,4.53,4.
 INSERT INTO "investment_metrics" VALUES('habitaclia_13306004060632',4.85,3.64,3.64,27.5,984.0,243600.0,48.6,'{"gross_yield_score": 47.0, "price_per_m2_score": 59.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.8, "total": 48.6}','2026-12-14 18:12:22.086234');
 INSERT INTO "investment_metrics" VALUES('habitaclia_28976000013250',2.75,2.06,2.06,48.5,493.5,215369.28,18.9,'{"gross_yield_score": 9.2, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 6.9, "total": 18.9}','2026-12-14 18:12:22.110023');
 INSERT INTO "investment_metrics" VALUES('pisos_70076646285_104700',2.58,1.94,1.94,51.7,783.0,364000.0,25.1,'{"gross_yield_score": 8.6, "price_per_m2_score": 5.9, "location_score": 50.0, "condition_score": 100.0, "roi_score": 6.5, "total": 25.1}','2026-12-15 03:44:35.925149');
-INSERT INTO "investment_metrics" VALUES('idealista_113303670',5.64,4.23,4.23,23.6,990.0,210560.0,52.7,'{"gross_yield_score": 59.6, "price_per_m2_score": 53.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.6, "total": 52.7}','2026-12-14 17:47:55.151689');
-INSERT INTO "investment_metrics" VALUES('idealista_113303313',6.53,4.89,4.89,20.4,1882.1,346080.0,67.2,'{"gross_yield_score": 73.0, "price_per_m2_score": 87.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 47.8, "total": 67.2}','2026-12-14 17:47:55.163795');
+INSERT INTO "investment_metrics" VALUES('idealista_113303670',5.64,4.23,4.23,23.6,990.0,210560.0,52.8,'{"gross_yield_score": 59.6, "price_per_m2_score": 53.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 34.6, "total": 52.8}','2026-12-15 03:48:53.787969');
+INSERT INTO "investment_metrics" VALUES('idealista_113303313',6.53,4.89,4.89,20.4,1882.1,346080.0,67.0,'{"gross_yield_score": 73.0, "price_per_m2_score": 86.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 47.8, "total": 67.0}','2026-12-15 03:48:53.887292');
 INSERT INTO "investment_metrics" VALUES('idealista_113303814',3.39,2.54,2.54,39.4,1152.0,408320.0,27.4,'{"gross_yield_score": 17.8, "price_per_m2_score": 21.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.5, "total": 27.4}','2026-12-14 17:47:55.172342');
-INSERT INTO "investment_metrics" VALUES('idealista_113303871',5.26,3.94,3.94,25.3,1080.0,246400.0,36.7,'{"gross_yield_score": 53.9, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.8, "total": 36.7}','2026-12-14 17:47:55.178905');
+INSERT INTO "investment_metrics" VALUES('idealista_113303871',5.26,3.94,3.94,25.3,1080.0,246400.0,36.7,'{"gross_yield_score": 53.9, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.8, "total": 36.7}','2026-12-15 03:48:53.756707');
 INSERT INTO "investment_metrics" VALUES('idealista_113303837',4.52,3.39,3.39,29.5,1602.0,425600.0,41.1,'{"gross_yield_score": 40.4, "price_per_m2_score": 40.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.8, "total": 41.1}','2026-12-14 17:47:55.186005');
-INSERT INTO "investment_metrics" VALUES('idealista_113302885',5.38,4.03,4.03,24.8,1350.0,301280.0,53.7,'{"gross_yield_score": 55.7, "price_per_m2_score": 64.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.6, "total": 53.7}','2026-12-14 17:47:55.192892');
+INSERT INTO "investment_metrics" VALUES('idealista_113302885',5.38,4.03,4.03,24.8,1350.0,301280.0,53.6,'{"gross_yield_score": 55.7, "price_per_m2_score": 64.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.6, "total": 53.6}','2026-12-15 03:48:53.934318');
 INSERT INTO "investment_metrics" VALUES('idealista_113303226',5.22,3.92,3.92,25.5,1584.0,364000.0,51.2,'{"gross_yield_score": 53.3, "price_per_m2_score": 58.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.4, "total": 51.2}','2026-12-14 17:47:59.401411');
 INSERT INTO "investment_metrics" VALUES('idealista_113303366',4.41,3.31,3.31,30.2,616.0,167552.0,40.3,'{"gross_yield_score": 38.2, "price_per_m2_score": 41.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 16.2, "total": 40.3}','2026-12-14 17:47:59.407865');
 INSERT INTO "investment_metrics" VALUES('idealista_113301085',4.96,3.72,3.72,26.9,1620.0,392000.0,42.3,'{"gross_yield_score": 49.2, "price_per_m2_score": 30.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.4, "total": 42.3}','2026-12-14 17:47:59.415049');
-INSERT INTO "investment_metrics" VALUES('idealista_113303360',5.06,3.8,3.8,26.3,992.0,235200.0,46.7,'{"gross_yield_score": 50.9, "price_per_m2_score": 45.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.0, "total": 46.7}','2026-12-14 17:47:59.422330');
+INSERT INTO "investment_metrics" VALUES('idealista_113303360',5.06,3.8,3.8,26.3,992.0,235200.0,46.7,'{"gross_yield_score": 50.9, "price_per_m2_score": 45.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.0, "total": 46.7}','2026-12-15 03:48:53.812512');
 INSERT INTO "investment_metrics" VALUES('habitaclia_57234000000048',3.74,2.81,2.81,35.6,870.0,278880.0,30.4,'{"gross_yield_score": 24.8, "price_per_m2_score": 23.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.4, "total": 30.4}','2026-12-14 18:25:18.870684');
 INSERT INTO "investment_metrics" VALUES('pisos_70021426409_103700',5.26,3.94,3.94,25.3,1080.0,246400.0,36.2,'{"gross_yield_score": 53.9, "price_per_m2_score": 9.8, "location_score": 50.0, "condition_score": 20.0, "roi_score": 28.8, "total": 36.2}','2026-12-15 03:44:27.370558');
 INSERT INTO "investment_metrics" VALUES('pisos_70083433753_103700',4.17,3.13,3.13,32.0,954.0,274400.0,34.3,'{"gross_yield_score": 33.4, "price_per_m2_score": 25.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.6, "total": 34.3}','2026-12-15 03:44:27.374747');
@@ -50375,18 +50375,18 @@ INSERT INTO "investment_metrics" VALUES('solvia_198205',5.27,3.96,3.96,25.3,1206
 INSERT INTO "investment_metrics" VALUES('pisos_70055391990_100200',3.93,2.95,2.95,33.9,990.0,302400.0,34.4,'{"gross_yield_score": 28.6, "price_per_m2_score": 33.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.8, "total": 34.4}','2026-12-15 03:44:27.366713');
 INSERT INTO "investment_metrics" VALUES('pisos_70048728454_103700',3.59,2.69,2.69,37.1,1271.0,424480.0,24.3,'{"gross_yield_score": 21.8, "price_per_m2_score": 15.2, "location_score": 50.0, "condition_score": 20.0, "roi_score": 9.0, "total": 24.3}','2026-12-15 03:44:33.558007');
 INSERT INTO "investment_metrics" VALUES('pisos_70035196023_501506',5.82,4.37,4.37,22.9,1206.0,248640.0,54.4,'{"gross_yield_score": 62.3, "price_per_m2_score": 55.6, "location_score": 50.0, "condition_score": 50.0, "roi_score": 37.4, "total": 54.4}','2026-12-15 03:44:27.362740');
-INSERT INTO "investment_metrics" VALUES('idealista_113304267',4.95,3.71,3.71,27.0,900.0,218400.0,41.5,'{"gross_yield_score": 49.0, "price_per_m2_score": 27.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.2, "total": 41.5}','2026-12-14 19:20:37.396891');
+INSERT INTO "investment_metrics" VALUES('idealista_113304267',4.95,3.71,3.71,27.0,900.0,218400.0,41.6,'{"gross_yield_score": 49.0, "price_per_m2_score": 28.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.2, "total": 41.6}','2026-12-15 03:48:53.489064');
 INSERT INTO "investment_metrics" VALUES('idealista_112721608',6.76,5.07,5.07,19.7,1087.5,193154.08,66.1,'{"gross_yield_score": 76.4, "price_per_m2_score": 76.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 51.1, "total": 66.1}','2026-12-14 19:20:37.408091');
-INSERT INTO "investment_metrics" VALUES('idealista_113304264',4.83,3.62,3.62,27.6,840.0,208880.0,40.3,'{"gross_yield_score": 46.6, "price_per_m2_score": 27.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.4, "total": 40.3}','2026-12-14 19:20:37.415215');
-INSERT INTO "investment_metrics" VALUES('idealista_113305249',5.74,4.3,4.3,23.2,1050.0,219520.0,55.7,'{"gross_yield_score": 61.1, "price_per_m2_score": 62.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 55.7}','2026-12-14 19:20:37.423446');
+INSERT INTO "investment_metrics" VALUES('idealista_113304264',4.83,3.62,3.62,27.6,840.0,208880.0,40.5,'{"gross_yield_score": 46.6, "price_per_m2_score": 27.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 22.4, "total": 40.5}','2026-12-15 03:48:53.593188');
+INSERT INTO "investment_metrics" VALUES('idealista_113305249',5.74,4.3,4.3,23.2,1050.0,219520.0,55.6,'{"gross_yield_score": 61.1, "price_per_m2_score": 62.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 36.0, "total": 55.6}','2026-12-15 03:48:53.187713');
 INSERT INTO "investment_metrics" VALUES('idealista_110824937',4.15,3.11,3.11,32.1,938.0,271040.0,36.8,'{"gross_yield_score": 33.0, "price_per_m2_score": 36.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 12.2, "total": 36.8}','2026-12-14 19:20:37.429635');
 INSERT INTO "investment_metrics" VALUES('idealista_101910296',7.35,5.51,5.51,18.1,1152.0,188160.0,65.3,'{"gross_yield_score": 83.5, "price_per_m2_score": 61.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 57.6, "total": 65.3}','2026-12-14 19:20:37.435765');
 INSERT INTO "investment_metrics" VALUES('idealista_113304172',3.23,2.42,2.42,41.3,1080.0,400960.0,20.9,'{"gross_yield_score": 14.6, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 8.1, "total": 20.9}','2026-12-14 19:20:37.444315');
-INSERT INTO "investment_metrics" VALUES('idealista_113304935',6.01,4.51,4.51,22.2,1296.0,258880.0,63.2,'{"gross_yield_score": 65.1, "price_per_m2_score": 85.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.2, "total": 63.2}','2026-12-14 19:20:37.450089');
-INSERT INTO "investment_metrics" VALUES('idealista_113304589',6.01,4.51,4.51,22.2,1296.0,258880.0,63.2,'{"gross_yield_score": 65.1, "price_per_m2_score": 85.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 40.2, "total": 63.2}','2026-12-14 19:20:37.455977');
+INSERT INTO "investment_metrics" VALUES('idealista_113304935',6.98,5.23,5.23,19.1,1296.0,222880.0,69.5,'{"gross_yield_score": 79.7, "price_per_m2_score": 85.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 53.5, "total": 69.5}','2026-12-15 03:48:53.270020');
+INSERT INTO "investment_metrics" VALUES('idealista_113304589',6.98,5.23,5.23,19.1,1296.0,222880.0,69.5,'{"gross_yield_score": 79.7, "price_per_m2_score": 85.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 53.5, "total": 69.5}','2026-12-15 03:48:53.433652');
 INSERT INTO "investment_metrics" VALUES('idealista_113305251',3.97,2.98,2.98,33.6,1350.0,407680.0,42.8,'{"gross_yield_score": 29.4, "price_per_m2_score": 66.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.9, "total": 42.8}','2026-12-14 19:20:37.461341');
 INSERT INTO "investment_metrics" VALUES('idealista_113304939',3.59,2.69,2.69,37.1,1271.0,424480.0,25.4,'{"gross_yield_score": 21.8, "price_per_m2_score": 7.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.0, "total": 25.4}','2026-12-14 19:20:37.466609');
-INSERT INTO "investment_metrics" VALUES('idealista_113304023',5.11,3.83,3.83,26.1,930.0,218400.0,54.1,'{"gross_yield_score": 51.7, "price_per_m2_score": 73.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.6, "total": 54.1}','2026-12-14 19:20:37.473309');
+INSERT INTO "investment_metrics" VALUES('idealista_113304023',5.11,3.83,3.83,26.1,930.0,218400.0,54.1,'{"gross_yield_score": 51.7, "price_per_m2_score": 73.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.6, "total": 54.1}','2026-12-15 03:48:53.676283');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191651591',4.49,3.37,3.37,29.7,960.0,256480.0,38.1,'{"gross_yield_score": 39.8, "price_per_m2_score": 29.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.4, "total": 38.1}','2026-12-14 19:24:31.390967');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191651588',5.24,3.93,3.93,25.4,1120.0,256480.0,51.9,'{"gross_yield_score": 53.6, "price_per_m2_score": 61.1, "location_score": 50.0, "condition_score": 50.0, "roi_score": 28.6, "total": 51.9}','2026-12-14 19:24:31.397457');
 INSERT INTO "investment_metrics" VALUES('fotocasa_191650964',4.95,3.71,3.71,27.0,900.0,218400.0,45.4,'{"gross_yield_score": 49.0, "price_per_m2_score": 43.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.2, "total": 45.4}','2026-12-14 19:24:31.415685');
@@ -50499,7 +50499,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_489a9711-07fa-4aa4-bd06-e8d1
 INSERT INTO "investment_metrics" VALUES('habitaclia_46b5dcdd-baf0-4753-a16f-503bb04346ab',4.74,3.55,3.55,28.1,1278.0,323680.0,40.0,'{"gross_yield_score": 44.8, "price_per_m2_score": 29.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.0, "total": 40.0}','2026-12-15 03:43:45.746984');
 INSERT INTO "investment_metrics" VALUES('habitaclia_500719bb-b899-4115-86b3-2307a8169c98',4.74,3.55,3.55,28.1,1278.0,323680.0,40.0,'{"gross_yield_score": 44.8, "price_per_m2_score": 29.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.0, "total": 40.0}','2026-12-15 03:43:45.751397');
 INSERT INTO "investment_metrics" VALUES('habitaclia_3a03b015-6564-4eb3-b6ca-1ad9c21575c9',5.34,4.01,4.01,25.0,1476.0,331520.0,60.5,'{"gross_yield_score": 55.1, "price_per_m2_score": 92.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 30.2, "total": 60.5}','2026-12-15 03:44:05.939936');
-INSERT INTO "investment_metrics" VALUES('fotocasa_191652290',2.26,1.7,1.7,58.9,469.0,248640.0,30.7,'{"gross_yield_score": 7.5, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 5.7, "total": 30.7}','2026-12-15 03:45:44.408110');
+INSERT INTO "investment_metrics" VALUES('fotocasa_191652290',2.26,1.7,1.7,58.9,469.0,248640.0,30.7,'{"gross_yield_score": 7.5, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 5.7, "total": 30.7}','2026-12-15 03:48:54.145599');
 INSERT INTO "investment_metrics" VALUES('idealista_110222784',2.53,1.9,1.9,52.6,707.0,334880.0,35.8,'{"gross_yield_score": 8.4, "price_per_m2_score": 68.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 6.3, "total": 35.8}','2026-12-14 20:53:01.476238');
 INSERT INTO "investment_metrics" VALUES('pisos_70024826275_534875',4.68,3.51,3.51,28.5,1440.0,369600.0,39.0,'{"gross_yield_score": 43.6, "price_per_m2_score": 26.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 20.2, "total": 39.0}','2026-12-15 03:44:27.335501');
 INSERT INTO "investment_metrics" VALUES('pisos_68393601175_100500',5.03,3.77,3.77,26.5,1080.0,257600.0,49.8,'{"gross_yield_score": 50.5, "price_per_m2_score": 70.2, "location_score": 50.0, "condition_score": 20.0, "roi_score": 25.4, "total": 49.8}','2026-12-15 03:44:33.550200');
@@ -50513,6 +50513,13 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_6ec2a93e-74cb-46c1-bf66-fc89
 INSERT INTO "investment_metrics" VALUES('habitaclia_60701a1b-3da2-4103-958e-301c3ebf6f25',4.51,3.38,3.38,29.6,1242.0,330400.0,36.3,'{"gross_yield_score": 40.2, "price_per_m2_score": 21.8, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.6, "total": 36.3}','2026-12-15 03:44:10.426723');
 INSERT INTO "investment_metrics" VALUES('habitaclia_2046b336-2fb5-45d2-b673-c3b6d40655b3',5.11,3.83,3.83,26.1,930.0,218400.0,49.0,'{"gross_yield_score": 51.7, "price_per_m2_score": 53.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 26.6, "total": 49.0}','2026-12-15 03:44:22.103010');
 INSERT INTO "investment_metrics" VALUES('pisos_70018515112_109100',3.9,2.93,2.93,34.2,1494.0,459200.0,30.8,'{"gross_yield_score": 28.0, "price_per_m2_score": 0.0, "location_score": 50.0, "condition_score": 100.0, "roi_score": 9.8, "total": 30.8}','2026-12-15 03:44:27.328115');
+INSERT INTO "investment_metrics" VALUES('idealista_113305856',5.27,3.96,3.96,25.3,1206.0,274400.0,55.2,'{"gross_yield_score": 54.0, "price_per_m2_score": 73.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 29.2, "total": 55.2}','2026-12-15 03:48:53.140525');
+INSERT INTO "investment_metrics" VALUES('idealista_113305439',8.68,6.51,6.51,15.4,1782.0,246400.0,81.1,'{"gross_yield_score": 96.8, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 72.6, "total": 81.1}','2026-12-15 03:48:53.165230');
+INSERT INTO "investment_metrics" VALUES('idealista_113304985',6.25,4.69,4.69,21.3,1827.0,350560.0,56.0,'{"gross_yield_score": 68.8, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 43.8, "total": 56.0}','2026-12-15 03:48:53.229570');
+INSERT INTO "investment_metrics" VALUES('idealista_113304807',2.25,1.69,1.69,59.3,462.0,246400.0,30.7,'{"gross_yield_score": 7.5, "price_per_m2_score": 50.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 5.6, "total": 30.7}','2026-12-15 03:48:53.301946');
+INSERT INTO "investment_metrics" VALUES('idealista_113304450',5.96,4.47,4.47,22.4,1224.0,246400.0,47.1,'{"gross_yield_score": 64.4, "price_per_m2_score": 22.5, "location_score": 50.0, "condition_score": 50.0, "roi_score": 39.4, "total": 47.1}','2026-12-15 03:48:53.472795');
+INSERT INTO "investment_metrics" VALUES('idealista_113304116',3.74,2.81,2.81,35.6,1080.0,346080.0,26.7,'{"gross_yield_score": 24.8, "price_per_m2_score": 0.4, "location_score": 60.0, "condition_score": 50.0, "roi_score": 9.4, "total": 26.7}','2026-12-15 03:48:53.626394');
+INSERT INTO "investment_metrics" VALUES('idealista_113302913',6.79,5.09,5.09,19.6,1515.0,267680.0,72.0,'{"gross_yield_score": 76.8, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 51.3, "total": 72.0}','2026-12-15 03:48:53.920676');
 CREATE TABLE listings (
 	id VARCHAR NOT NULL, 
 	portal VARCHAR NOT NULL, 
@@ -234721,36 +234728,7 @@ Entre sus acabados y equipamientos destacan:
 Una excelente opción para quienes buscan su primera vivienda o para familias que desean disfrutar de un hogar cómodo y funcional sin necesidad de afrontar una reforma integral.
 
 ¡Contacta con Galisan Fincas y ven a descubrir tu próximo hogar! Estaremos encantados de acompañarte durante todo el proceso de compra.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1znf3enceCHcGDCUlCAh6gICjyPWbqMs?Expires=1797351229&Signature=MEQCIB7ARG66a7p~f9AswgojKH0xihXDn176QJPMeDuCbo6iAiB93BubOsVxlabOoPiKhH7UnFmtvitMY8ScWFqJcdIfgg__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 16:13:54.790419','2026-12-14 16:13:54.790419',1);
-INSERT INTO "listings" VALUES('idealista_113302685','idealista','113302685','https://www.idealista.com/inmueble/113302685/','Piso en venta en Avenida de Santa Coloma, Riu, Santa Coloma De Gramenet',309000.0,89.0,3.47191011235955056e+03,4,1,'3ª planta',NULL,41.4467735,2.2074771,'riu','santa coloma de gramenet',NULL,'con ascensor · piso exterior · buen estado
-FANTÁSTICO PISO CON ASCENSOR.
-
-El piso de 80 metros de distribuye de la siguiente manera:
-
--Salón exterior muy luminoso con salida a balcón.
-- 4 habitaciones, 2 dobles y 2 individuales.
-- Cocina tipo office eléctrica, con galeria
-- Baño de 4 piezas con planto de ducha
-- Carpintería interior de madera lacada.
--Carpintería exterior de aluminio doble
-- Suelos porcelánicos.
-- 3ª planta con ascensor.
--Calefacción individual a gas.
--Aire acondicionado.
--Balcón.
-- Cerca del transporte público, línea 1 de metro, parada Santa Coloma, y autobuses.
-- Próximo a comercios, ayuntamiento, colegios, CAP y servicios esencia
-
-¿Quieres visitar este inmueble? Llámanos.
-
-En Grocasa contamos con más de 40 oficinas en Catalunya y Com. Valenciana y más de 10 años de experiencia en el sector inmobiliario.
-Te acompañamos en todo el proceso de compraventa, desde la publicación hasta la firma, con apoyo legal especializado.
-
-Además, a través de nuestro partner GoHipoteca, cuentas con un estudio personalizado y sin compromiso de tu caso: negocian con más de 20 entidades para conseguirte la mejor financiación posible según tu perfil, con posibilidad de financiación de hasta el 100%, incluso en situaciones que otros consideran complicadas.
-
-El precio no incluye los gastos derivados de la compraventa, tales como notaría, gestoría, registro de la propiedad, ITP, AJD ni honorarios de intermediación. Nuestros asesores te informarán con detalle antes de realizar la visita.
-Este inmueble es comercializado por la oficina Grocasa Santa Coloma de Gramanet, ubicada en Carrer de la Cultura, 5 08922 Santa Coloma de Gramenet, con razón social GR 501 SL y CIF B72678394. Registro AICAT 11968.
-
-Para más información sobre Grocasa, nuestras oficinas y nuestros servicios, puedes visitar nuestra web.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfOencGgHd693cGDCUlCAwlCD56yPWbqMs?Expires=1797351230&Signature=MEYCIQClSq7JakgNa--iRk7QvMI39Q9fJ~46mugS896zUp-jywIhAJuyhx4nAgsQNGUcUSf2b6PD8hNaYknpkKXv3UU2XKSK&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 16:13:54.896617','2026-12-14 16:13:54.896617',1);
+INSERT INTO "listings" VALUES('idealista_113302685','idealista','113302685','https://www.idealista.com/inmueble/113302685/','Piso en Avenida de Santa Coloma, Riu, Santa Coloma de Gramenet',309000.0,89.0,3.47191011235955056e+03,4,NULL,'3',NULL,NULL,NULL,'riu','santa coloma de gramenet',NULL,'https://www.idealista.com/inmueble/113302685/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Avenida de Santa Coloma, Riu, Santa Coloma de Gramenet"> | | Novedad | | | Piso en Avenida de Santa Coloma, Riu, Santa Coloma de Gramenet | | | 309.000 € 3.','[]',NULL,'[]','2026-12-14 16:13:54.896617','2026-12-15 03:48:54.006673',1);
 INSERT INTO "listings" VALUES('idealista_112754531','idealista','112754531','https://www.idealista.com/inmueble/112754531/','Piso en venta en La Sagrada Família, La Sagrada Família, Barcelona',350000.0,74.0,4729.72972972973,3,1,'5ª planta',NULL,41.4045699,2.1745982,'la sagrada família','barcelona',NULL,'con ascensor · piso interior · buen estado
 Piso en Venta - Calle Mallorca, Barcelona
 Te presentamos este encantador piso de 74 m² construidos (67 m² útiles) situado en la 5. ª planta con ascensor de un edificio clásico de 1968, ubicado en la esquina de calle Mallorca con Lepant, a tan solo unos metros de la majestuosa Sagrada Família. Una oportunidad única para vivir en el corazón del Eixample, rodeado de comercios, supermercados, centros educativos y una excelente red de transporte público.
@@ -234758,24 +234736,7 @@ El piso cuenta con una distribución muy funcional y acogedora. Dispone de 3 hab
 Este piso se encuentra en buen estado de conservación, con posibilidades de actualización y personalización según tus gustos. El edificio, construido en 1968, cuenta con 2 ascensores y servicio de conserjería, garantizando comodidad y seguridad. La vivienda dispone de ITE realizada y certificado de aptitud en regla. Incluye garaje, trastero y plaza de aparcamiento, complementos ideales para la vida en la ciudad. La clase energética es E, con un consumo de 154,00 kWh/m² año y emisiones de CO₂ de 32,00 kg/m² año.
 Información adicional: La propiedad no tiene la condición de gran tenedor. Nº API: 3457
 AICAT Nº 7295 Referencia de la cédula de habitabilidad: CHB3730711001 Certificado energético Emisiones: 32,5 kg CO₂/m2 año – Calificación E. Consumo de energía: 154,4 kWh/m2 año – Calificación E. Impuestos y gastos adicionales A cargo de la parte compradora: gastos de Notaría, Registro, Gestoría y demás servicios relacionados con la compraventa. ITP: tipo vigente según la normativa aplicable. Contacte con nosotros para ampliar información o concertar una visita. Estaremos encantados de mostrarle personalmente esta vivienda y todas sus posibilidades.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3o3cM93d6tXcGCD4lgD4MC6MGyPWbqMs?Expires=1797351231&Signature=MEQCICNb9ILGwx0iCIEqNCECuZC8Y1yDtuV3X2eV2C~nudKfAiBkYD3HGUvtKL9II8HhTdCGaAoZP6SD1XC4II6gwMfDYg__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 16:13:54.904961','2026-12-14 16:13:54.904961',1);
-INSERT INTO "listings" VALUES('idealista_113302788','idealista','113302788','https://www.idealista.com/inmueble/113302788/','Piso en venta en Calle de Riudoms, La Marina Del Prat Vermell, Barcelona',199000.0,75.0,2.65333333333333348e+03,2,1,'3ª planta',NULL,41.3521833,2.1444397,'la marina del prat vermell','barcelona',NULL,'con ascensor · piso exterior · buen estado
-Descubre esta vivienda situada en Calle Riudoms, en el entorno de La Marina de Port, una zona urbana en crecimiento que cuenta con servicios, comercios y establecimientos para el día a día. Su ubicación permite disfrutar de un entorno residencial con buena conexión con diferentes puntos de Barcelona y del área metropolitana, además de tener cerca zonas comerciales, centros educativos y servicios de proximidad.
-
-La vivienda dispone de dos habitaciones, un baño completo de cuatro piezas, cocina independiente con salida a galería y un amplio salón-comedor con acceso directo a un balcón, un espacio ideal para disfrutar del aire libre y aportar luminosidad a la estancia. El inmueble se encuentra parcialmente reformado, aunque todavía necesita finalizar algunos trabajos de acondicionamiento, ofreciendo la posibilidad de adaptar los espacios y acabados al gusto del futuro propietario.
-
-Una excelente oportunidad para compradores que buscan una vivienda a un precio más ajustado y con potencial de revalorización. Gracias a que necesita reforma, podrás personalizarla y convertirla en el hogar que siempre has querido o plantear un proyecto de inversión. Si buscas una propiedad con posibilidades en Barcelona, esta puede ser la oportunidad que estabas esperando
-
-¿Quieres visitar este inmueble? Llámanos.
-
-En Grocasa contamos con más de 40 oficinas en Catalunya y Com. Valenciana y más de 10 años de experiencia en el sector inmobiliario.
-Te acompañamos en todo el proceso de compraventa, desde la publicación hasta la firma, con apoyo legal especializado.
-
-Además, a través de nuestro partner GoHipoteca, cuentas con un estudio personalizado y sin compromiso de tu caso: negocian con más de 20 entidades para conseguirte la mejor financiación posible según tu perfil, con posibilidad de financiación de hasta el 100%, incluso en situaciones que otros consideran complicadas.
-
-El precio no incluye los gastos derivados de la compraventa, tales como notaría, gestoría, registro de la propiedad, ITP, AJD ni honorarios de intermediación. Nuestros asesores te informarán con detalle antes de realizar la visita.
-Este inmueble es comercializado por la oficina Grocasa L''H Bellvitge, ubicada en Rambla de la Marina, 147, Local B 08907 L''Hospitalet de Llobregat, con razón social Gr Ocellets S. L y CIF B16937369. Registro AICAT 11486.
-
-Para más información sobre Grocasa, nuestras oficinas y nuestros servicios, puedes visitar nuestra web.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeoCHeoJXeo2ncGDCUlCAwlowsMyPWbqMs?Expires=1797351231&Signature=MEUCIBID4fz59a7~ggW~UtP8433rY8HtQJx~xxMqtyzVc-epAiEA9lrXKR9hnsZv21VjmPQyaIthbNmbXH66sW9Rlip6Jm8_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 16:13:54.914569','2026-12-14 16:13:54.914569',1);
+INSERT INTO "listings" VALUES('idealista_113302788','idealista','113302788','https://www.idealista.com/inmueble/113302788/','Piso en Calle de Riudoms, La Marina del Prat Vermell, Barcelona',199000.0,75.0,2.65333333333333348e+03,2,NULL,'3',NULL,NULL,NULL,'la marina del prat vermell','barcelona',NULL,'https://www.idealista.com/inmueble/113302788/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle de Riudoms, La Marina del Prat Vermell, Barcelona"> | | Novedad | | | Piso en Calle de Riudoms, La Marina del Prat Vermell, Barcelona | | | 199.000 € ','[]',NULL,'[]','2026-12-14 16:13:54.914569','2026-12-15 03:48:53.970205',1);
 INSERT INTO "listings" VALUES('idealista_113300786','idealista','113300786','https://www.idealista.com/inmueble/113300786/','Piso en venta en Calle valencia, El Camp De L''Arpa Del Clot, Barcelona',329000.0,62.0,5.30645161290322539e+03,2,1,'7ª planta',NULL,41.407801,2.1850894,'el camp de l''arpa del clot','barcelona',NULL,'con ascensor · piso exterior · buen estado
 Espectacular piso reformado de 62 m² en finca de 1965 con ascensor, en el barrio de Camp de l’Arpa del Clot.
 
@@ -235686,64 +235647,8 @@ Precio y aparcamiento
 🖼️ Las imágenes y los planos son orientativos y no contractuales. El mobiliario y la decoración se muestran con fines ilustrativos. Las superficies y características definitivas serán las recogidas en la documentación contractual de la promoción.
 
 Nota: Los precios indicados no incluyen impuestos, gastos notariales, registrales ni honorarios de intermediación inmobiliaria o hipotecaria.','[]','39d695737ffd780d','[]','2026-12-14 17:36:39.949358','2026-12-15 03:44:35.922938',1);
-INSERT INTO "listings" VALUES('idealista_113303670','idealista','113303670','https://www.idealista.com/inmueble/113303670/','Piso en venta en Sant Ildefons, Sant Ildefons, Cornellà De Llobregat',188000.0,66.0,2.84848484848484849e+03,3,1,'9ª planta',NULL,41.3633856,2.0852197,'sant ildefons','cornellà de llobregat',NULL,'con ascensor · piso exterior · buen estado
-PISO EN VENTA EN PLENO CORAZON DE SANT ILDEFONS EN CORNELLA DE LLOBREGAT
-
-Flores y Burgos te presenta esta interesante oportunidad en pleno centro del barrio de Sant Ildefons, en Cornellà de Llobregat.
-
-Descubre esta vivienda totalmente exterior, situada en una novena planta de altura real, que destaca por su luminosidad y por ofrecer espacios ideales para disfrutar del día a día.
-
-El piso se distribuye en tres habitaciones, una doble y dos individuales, todas exteriores y con luz natural. Dispone de un amplio salón-comedor, perfecto para compartir agradables momentos en familia o con amigos, una cocina independiente equipada con mobiliario y electrodomésticos básicos, y un baño completo con bañera y mampara.
-La finca cuenta con ascensor, aportando comodidad y accesibilidad a la vivienda.
-
-Entre sus características encontramos ventanas de aluminio, carpintería interior de sapelly, suelos de gres y puerta de entrada blindada.
-
-Una ubicación privilegiada para disfrutar de todos los servicios a tu alcance: excelente conexión con el transporte público, con varias líneas de autobús y metro L5 (parada Sant Ildefons), a pocos pasos del Mercat Municipal de Sant Ildefons, fácil acceso a la salida 14 de la Ronda de Dalt, muy cerca del Parque de Can Mercader, un entorno ideal para pasear, desconectar y disfrutar del aire libre y rodeado de supermercados, centros médicos, comercios y zonas de ocio.
-
-Si buscas una vivienda luminosa, bien comunicada y con todos los servicios a tu alrededor, esta puede ser tu oportunidad.
-¡Ven a visitarla y descubre todo su potencial!
-Flores y Burgos, te acompañamos a encontrar tu nuevo hogar.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclDHcMznfOBncGDCUlCAuACyUIyPWbqMs?Expires=1797356866&Signature=MEUCID61gEFUqyGFFSrdFgcU~zDi-ZufMjkyRi6JHhSnE~jaAiEA6jZ73M9KA92O7TJo7SGob-YkxLH6oJ4gU6vc2UbtD9I_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.148207','2026-12-14 17:47:55.148207',1);
-INSERT INTO "listings" VALUES('idealista_113303313','idealista','113303313','https://www.idealista.com/inmueble/113303313/','Piso en venta en Av. Caritg, Sistrells, Badalona',309000.0,134.0,2.3059701492537315e+03,4,2,'4ª planta',NULL,41.4479695,2.2245756,'sistrells','badalona',NULL,'con ascensor · piso exterior · buen estado
-LA CASA AGENCY PRESENTA EN EXCLUSIVA
-
-Amplio piso de 134 m² con balcón y terraza privada, ubicado en una excelente zona de Badalona, a tan solo 7 minutos a pie del Centro Comercial Màgic Badalona. Situado en una 4ª planta real con ascensor, destaca por su luminosidad, amplitud y gran potencial.
-
-Distribución y espacios:
-
-Zona de día: Salón-comedor muy espacioso y luminoso con salida directa a un balcón exterior, ideal para colocar una mesa con dos sillas y disfrutar del aire libre con vistas despejadas a la ciudad.
-
-Cocina: Amplia cocina independiente, equipada con gran capacidad de almacenaje y con acceso directo al balcón.
-
-Zona de noche: Consta de 4 dormitorios; 2 habitaciones dobles exteriores (una de ellas en suite) y 2 habitaciones individuales orientadas a patio interior, perfectas como dormitorios juveniles, vestidor o zona de teletrabajo.
-
-Baños: Dispone de 2 baños completos; uno principal de 3 piezas con plato de ducha y otro en suite de 4 piezas con bañera.
-
-El gran valor añadido (Terrado):
-En la cubierta del edificio, de forma independiente a la vivienda, la propiedad cuenta con una zona de terraza privativa debidamente delimitada, ofreciendo múltiples posibilidades para crear un espacio chill-out, solárium o zona de reuniones. En este mismo espacio dispone además de un trastero adaptado.
-
-Calidades y equipamiento:
-
-- Carpintería exterior de aluminio blanco.
-- Suelos de gres y puertas interiores en perfecto estado de conservación.
-- Aire acondicionado y calefacción en óptimo funcionamiento.
-
-Ubicación y entorno:
-Situado en un entorno consolidado y perfectamente comunicado mediante transporte público, rodeado de comercios, colegios y todo tipo de servicios. Una oportunidad fantástica tanto para familias que buscan espacio y exterior como para inversores.
-
-¡No dejes pasar la oportunidad de visitar este piso con terraza en Badalona! Contáctanos para más información.
-
-Sobre La Casa Agency
-
-Somos una agencia inmobiliaria con presencia en todo el territorio nacional y más de 70 oficinas, ofreciendo una cobertura integral en las principales ciudades del país.
-
-Nos encargamos de todos los trámites y gestiones necesarias para la intermediación inmobiliaria, poniendo a tu disposición una amplia cartera de inmuebles y servicios complementarios de alta calidad:
-
-- Gestión vertical y/u horizontal de propiedades.
-- Soluciones de financiación para la compra o el alquiler.
-- Tramitación de seguros y asesoramiento jurídico y fiscal para garantizar una operación segura y sin complicaciones.
-- Proyectos de reformas y diseño de interiores.
-
-*El precio del inmueble no incluye impuestos, gastos notariales y registrales, honorarios de agencia ni gestión hipotecaria.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1CHd6JXcI2ncGDCUlCAv3CAYLyPWbqMs?Expires=1797356866&Signature=MEUCIFpoAJOqNrH-ZJJZwxXOpCgDF2fCQpPnyu2DcZiGytTcAiEAsuZjwIfvwMExRe7M1UlBhxO6TiaZkyVnoN9Otc0imTQ_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.161088','2026-12-14 17:47:55.161088',1);
+INSERT INTO "listings" VALUES('idealista_113303670','idealista','113303670','https://www.idealista.com/inmueble/113303670/','Piso en Sant Ildefons, Cornellà de Llobregat',188000.0,66.0,2.84848484848484849e+03,3,NULL,'9',NULL,NULL,NULL,'sant ildefons','cornellà de llobregat',NULL,'https://www.idealista.com/inmueble/113303670/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Sant Ildefons, Cornellà de Llobregat"> | | Novedad | | | Piso en Sant Ildefons, Cornellà de Llobregat | | | 188.000 € 2.848 €/m² | | | | 3 hab. 66 m² 9ª pla','[]',NULL,'[]','2026-12-14 17:47:55.148207','2026-12-15 03:48:53.781999',1);
+INSERT INTO "listings" VALUES('idealista_113303313','idealista','113303313','https://www.idealista.com/inmueble/113303313/','Piso en Av. Caritg, Sistrells, Badalona',309000.0,134.0,2.3059701492537315e+03,4,NULL,'4',NULL,NULL,NULL,'sistrells','badalona',NULL,'https://www.idealista.com/inmueble/113303313/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Av. Caritg, Sistrells, Badalona"> | | Novedad | | | Piso en Av. Caritg, Sistrells, Badalona | | | 309.000 € 2.306 €/m² | | | | 4 hab. 134 m² 4ª planta exter','[]',NULL,'[]','2026-12-14 17:47:55.161088','2026-12-15 03:48:53.849157',1);
 INSERT INTO "listings" VALUES('idealista_113303814','idealista','113303814','https://www.idealista.com/inmueble/113303814/','Piso en venta en Padilla, El Baix Guinardó, Barcelona',336000.0,64.0,5250.0,3,1,'2ª planta',NULL,41.4098788,2.1695651,'el baix guinardó','barcelona',NULL,'con ascensor · piso interior · para reformar
 Piso en Baix Guinardó - ¡Tu hogar te espera!
 
@@ -235754,20 +235659,7 @@ El piso cuenta con una distribución inteligente que aprovecha al máximo cada r
 La vivienda incluye una terraza adicional y balcón, espacios ideales para disfrutar del aire libre sin salir de casa. El edificio cuenta con ITE pasada, lo que certifica su buen estado estructural. Aunque requiere algunos trabajos de reforma, esta es una oportunidad perfecta para personalizar tu nuevo hogar según tus gustos. La excelente ubicación en Baix Guinardó te brinda acceso a todos los servicios, transporte público y zonas verdes cercanas.
 
 ¡No dejes pasar esta oportunidad! Contacta con nosotros para concertar una visita.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfaJXejDHejm3cGDCUlCD4ICIB6yPWbqMs?Expires=1797356866&Signature=MEUCIQDYHVfy4K-bQ-feOfDnYHRsHaPhdQYCjSmpYYhIKoDHqgIgX9yRc66X2bclAhYXlyUSjwDsR9GMyIK-WkkycOPIkaM_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.169940','2026-12-14 17:47:55.169940',1);
-INSERT INTO "listings" VALUES('idealista_113303871','idealista','113303871','https://www.idealista.com/inmueble/113303871/','Piso en venta en Calle de Jaume Pinent, Les Roquetes, Barcelona',220000.0,60.0,3.66666666666666651e+03,2,1,'1ª planta',NULL,41.4449382,2.1758532,'les roquetes','barcelona',NULL,'sin ascensor · piso exterior · buen estado
-60 m² · 2 HABITACIONES · REFORMADO · ARMARIOS EMPOTRADOS · PATIO INTERIOR
-
-LA CASA AGENCY presenta esta vivienda reformada de 60 m², situada en el barrio de Roquetes.
-
-El piso cuenta actualmente con dos habitaciones. Originalmente tenía tres, pero se eliminó una para ampliar el salón y ganar espacio en la zona de día. Dispone también de armarios empotrados, que aportan capacidad de almacenamiento y ayudan a aprovechar mejor el espacio.
-
-Además, cuenta con un patio interior compartido con el vecino, un espacio práctico para tender la ropa.
-
-La vivienda se encuentra en una primera planta de una finca sin ascensor.
-
-Una opción interesante para quienes buscan un piso reformado y bien aprovechado en Roquetes.
-
-Contacta con LA CASA AGENCY para más información o concertar una visita.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcI2neoHnceDHcGDCUlCD6ABgh6yPWbqMs?Expires=1797356866&Signature=MEQCIHmDAITbgM5YIHJf6e8lpLOjkyrtuuycHHxtrsIi3qbzAiAZY~bDpjrV-lQHT~a46nx0Bi3eAogntce4ZrJJ-hmS0g__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.176539','2026-12-14 17:47:55.176539',1);
+INSERT INTO "listings" VALUES('idealista_113303871','idealista','113303871','https://www.idealista.com/inmueble/113303871/','Piso en Calle de Jaume Pinent, Les Roquetes, Barcelona',220000.0,60.0,3.66666666666666651e+03,2,NULL,'1',NULL,NULL,NULL,'les roquetes','barcelona',NULL,'https://www.idealista.com/inmueble/113303871/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle de Jaume Pinent, Les Roquetes, Barcelona"> | | Novedad | | | Piso en Calle de Jaume Pinent, Les Roquetes, Barcelona | | | 220.000 € 3.667 €/m² | | | |','[]',NULL,'[]','2026-12-14 17:47:55.176539','2026-12-15 03:48:53.711687',1);
 INSERT INTO "listings" VALUES('idealista_113303837','idealista','113303837','https://www.idealista.com/inmueble/113303837/','Piso en venta en Paseo Maragall, Vilapicina I La Torre Llobeta, Barcelona',380000.0,89.0,4.26966292134831474e+03,3,2,'en',NULL,41.4285435,2.1668891,'vilapicina i la torre llobeta','barcelona',NULL,'sin ascensor · piso interior · buen estado
 Magnífico piso reformado de 89 m² construidos, situado en Passeig Maragall, en el distrito de Horta-Guinardó, una zona residencial muy bien comunicada y rodeada de todos los servicios necesarios para el día a día.
 
@@ -235783,14 +235675,7 @@ Nota: al precio indicado se añadirán ITP, notaría y registro de la propiedad.
 API: 4192
 AICAT: 12666
 Te esperamos en SERCAS Immobiliària.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcLC3ceznceqHcGDCUlCD4IowyAyPWbqMs?Expires=1797356867&Signature=MEUCIQCdsTTC68cd5ejP4aguFrPojNrSX~XjIAvbRvobnitpIQIgUzhj~h3VauxE2YNv2SftUhgKs9vXhnwTaISMTwzW78o_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.183236','2026-12-14 17:47:55.183236',1);
-INSERT INTO "listings" VALUES('idealista_113302885','idealista','113302885','https://www.idealista.com/inmueble/113302885/','Piso en venta en Calle de la Mare de Déu de Port, 397, La Marina Del Port, Barcelona',269000.0,75.0,3.58666666666666651e+03,3,1,'12ª planta',NULL,41.3604459,2.1407234,'la marina del port','barcelona',NULL,'con ascensor · piso exterior · buen estado
-**Piso de 75 m² en planta 12 con vistas a Montjuïc, luz todo el día y listo para entrar a vivir**
-
-En una de las zonas mejor comunicadas de la ciudad, este piso de 75 m², en buen estado y para entrar a vivir, ofrece lo que más se valora: luz, vistas despejadas y una distribución que aprovecha al máximo cada metro.
-
-Situado en la planta 12, goza de preciosas vistas a Montjuïc y de mucha luz natural durante toda la jornada. La distribución es muy buena: salón-comedor de unos 18 m², cocina independiente, tres dormitorios (dos de ellos totalmente exteriores y muy luminosos), baño completo y balcón.
-
-La ubicación es su otro gran punto a favor: zona muy bien comunicada en todas las direcciones, con paradas de metro, FGC (Ferrocarrils de la Generalitat de Catalunya) y múltiples líneas de autobús a menos de 5 metros del portal. Todo lo necesario para el día a día está a un paso.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfODHfOznfagHcGDCUlCKOA96OAyPWbqMs?Expires=1797356867&Signature=MEQCIFcxJw-6I-15TzDRsWcvc7eSb9Bx8wDy4hpNlMIaEDvgAiAHvl3hUkrX9JSrp2OP-NlfXak3qsBQl7QpimQXuJncUQ__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:55.190537','2026-12-14 17:47:55.190537',1);
+INSERT INTO "listings" VALUES('idealista_113302885','idealista','113302885','https://www.idealista.com/inmueble/113302885/','Piso en Calle de la Mare de Déu de Port, 397, La Marina del Port, Barc...',269000.0,75.0,3.58666666666666651e+03,3,NULL,'12',NULL,NULL,NULL,'la marina del port','barcelona',NULL,'https://www.idealista.com/inmueble/113302885/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle de la Mare de Déu de Port, 397, La Marina del Port, Barcelona"> | | Novedad | | | Piso en Calle de la Mare de Déu de Port, 397, La Marina del Port, Ba','[]',NULL,'[]','2026-12-14 17:47:55.190537','2026-12-15 03:48:53.929558',1);
 INSERT INTO "listings" VALUES('idealista_113303226','idealista','113303226','https://www.idealista.com/inmueble/113303226/','Piso en venta en Paseo de la Zona Franca, La Marina Del Port, Barcelona',325000.0,88.0,3.69318181818181801e+03,4,1,'4ª planta',NULL,41.3603052,2.1371876,'la marina del port','barcelona',NULL,'con ascensor · piso exterior · buen estado
 PASSEIG DE ZONA FRANCA - 4 HABITACIONES CON BALCON Y ASCENSOR
 
@@ -235863,18 +235748,7 @@ Características principales:
 Una excelente oportunidad para quienes buscan una vivienda cómoda, luminosa y bien distribuida, ideal tanto para familias como para quienes desean disfrutar de espacios versátiles y funcionales.
 
 ¡No dejes escapar esta oportunidad y solicita tu visita!','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcLgHd693clzncGDCUl94AL9wYMyPWbqMs?Expires=1797356867&Signature=MEUCIQCXRz5aFP05Zf-grzKHXolvMvCf8K2jv61fb1Q5CspN0wIgT8otbnaqcKM0ZNK5UlmSc4~6JVSOin4BR9ZuPCGKZxY_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:59.412126','2026-12-14 17:47:59.412126',1);
-INSERT INTO "listings" VALUES('idealista_113303360','idealista','113303360','https://www.idealista.com/inmueble/113303360/','Piso en venta en La Torrasa, La Torrasa, Hospitalet De Llobregat',210000.0,64.0,3281.25,3,1,'2ª planta',NULL,41.3727313,2.128595,'la torrasa','hospitalet de llobregat',NULL,'sin ascensor · buen estado
-bonito piso en venta en Hospitalet, una vivienda acogedora y con una distribución práctica, ideal para quienes buscan un hogar cómodo en un entorno urbano bien comunicado. Este piso, cuenta con dos balcones, un atractivo añadido que permite disfrutar del aire libre sin salir de casa y aporta luminosidad y una agradable sensación de amplitud a las estancias. Los balcones ofrecen un espacio perfecto para tomar un café, leer o simplemente hacer una pausa durante el día, además de conectar el interior de la vivienda con la vida del barrio.
-
-La vivienda resulta adecuada tanto para quienes desean establecer su residencia en Barcelona como para quienes buscan una propiedad con potencial en una zona consolidada. Su condición de piso y apartamento permite imaginar un espacio funcional, adaptable a distintas necesidades y estilos de vida. La distribución invita a aprovechar cada estancia de manera cómoda, ya sea para crear una zona de descanso, un rincón de trabajo o un ambiente acogedor para compartir con familiares y amistades. Los dos balcones son uno de sus rasgos más destacados y aportan un valor diferencial, especialmente para quienes aprecian contar con espacios exteriores propios en plena ciudad.
-
-Las líneas de metro y autobús cercanas permiten desplazarse cómodamente por Barcelona y conectar con otros barrios y puntos de interés. Esta buena comunicación, junto con la cercanía de centros educativos y servicios, convierte la vivienda en una oportunidad atractiva para quienes desean vivir en una zona práctica y bien conectada. Un piso con dos balcones y una ubicación conveniente, preparado para convertirse en un hogar agradable en Barcelona. ( El PVP indicado no incluye impuestos ni gastos de Escritura ). 
-PARA PROPIETARIOS:
-¿Necesitas vender para comprar? te ayudamos coordinándolo todo y con hipoteca cambio de casa.
-¿Tienes prisa en vender? te ofrecemos una venta rápida con todas las garantías.
-¿Necesitas una hipoteca? en donpiso la encuentras y en condiciones preferentes.
-¿Herencias? , ¿Divorcios? , te ayudamos y coordinamos todo.
-Infórmate: 93 007 87 15 -.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1znej93d6BncGDCUlCKOAegsIyPWbqMs?Expires=1797356868&Signature=MEYCIQCHReOuuHMPypd1XBLe2MeLRR56e6zO6cC51FvezyptrAIhAIzNU8NL-lAByuOzyPkm5MRgGmc0CLLOzd~k3~WP9Jhc&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 17:47:59.419848','2026-12-14 17:47:59.419848',1);
+INSERT INTO "listings" VALUES('idealista_113303360','idealista','113303360','https://www.idealista.com/inmueble/113303360/','Piso en La Torrasa, Hospitalet de Llobregat',210000.0,64.0,3281.25,3,NULL,'2',NULL,NULL,NULL,'la torrasa','hospitalet de llobregat',NULL,'https://www.idealista.com/inmueble/113303360/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en La Torrasa, Hospitalet de Llobregat"> | | Novedad | | | Piso en La Torrasa, Hospitalet de Llobregat | | | 210.000 € 3.281 €/m² | | | | 3 hab. 64 m² 2ª plant','[]',NULL,'[]','2026-12-14 17:47:59.419848','2026-12-15 03:48:53.802880',1);
 INSERT INTO "listings" VALUES('habitaclia_57234000000048','habitaclia','57234000000048','https://www.habitaclia.com/i57234000000048/28119239/live_t28119239202612141423352430/alertas/email/lo-10/20261214-t_precio_relajado_modprecio_werise-education_img.htm','Piso en Cubelles - Bardaji-El Molí de...',249000.0,87.0,2.86206896551724139e+03,2,NULL,NULL,NULL,NULL,NULL,'bardaji-el molí de','cubelles',NULL,'https://www.habitaclia.com/i57234000000048/28119239/live_t28119239202612141423352430/alertas/email/lo-10/20261214-t_precio_relajado_modprecio_werise-education_img.htm" target="_blank" style="text-decoration:none"> | | Un 3% más caro de lo que buscabas | | | | | | | | 249.000 € | | Piso en Cubelles - Bardaji-El Molí de... | Piso en venta en Cubelles | 87m 2 | 2 hab. Piso reformado de 87 m² con balcón, parking y trastero Una vivienda que dest... | | | | | | Ha bajado 10.000 € | | | | | | | | | <a href="','[]',NULL,'[]','2026-12-14 18:12:21.926036','2026-12-14 18:25:18.868411',1);
 INSERT INTO "listings" VALUES('pisos_70021426409_103700','pisos','70021426409_103700','https://www.pisos.com/comprar/piso-nou_barris_roquetes-70021426409_103700/','Piso en Barcelona',220000.0,60.0,3.66666666666666651e+03,2,1,NULL,'reformar',NULL,NULL,'roquetes','barcelona',NULL,'60 m² · 2 habitaciones · reformado · armarios empotrados · patio interior
 
@@ -235944,16 +235818,7 @@ Información legal: El precio indicado no incluye impuestos (ITP, IVA o AJD), ga
 INSERT INTO "listings" VALUES('pisos_70035196023_501506','pisos','70035196023_501506','https://www.pisos.com/comprar/piso-la_teixonera08032-70035196023_501506/','Piso en Carrer de Santa Albina',222000.0,67.0,3.31343283582089543e+03,3,1,'2ª planta','desconocido',NULL,NULL,'la teixonera','barcelona',NULL,'Luminoso piso exterior de 3 habitaciones en la teixonera, barcelona
 
 Acogedor piso de 67 m² construidos según catastro (63 m² útil...','[]','0ffbd9213d8153e3','[]','2026-12-14 18:49:41.249237','2026-12-15 03:44:27.360498',1);
-INSERT INTO "listings" VALUES('idealista_113304267','idealista','113304267','https://www.idealista.com/inmueble/113304267/','Piso en venta en Calle sant jeroni, Riera, Cornellà De Llobregat',195000.0,60.0,3250.0,3,1,'1ª planta',NULL,41.3506489,2.0729904,'riera','cornellà de llobregat',NULL,'sin ascensor · piso interior · buen estado
-¡Oportunidad Perfecta! Piso de 3 Habitaciones en Excelente Ubicación. MAS IMAGENES PROXIMAMENTE.
-
-¿Buscas un hogar acogedor en una zona bien comunicada? Te presentamos este fantástico piso de 60 m² construidos ubicado en el primer piso sin ascensor, ideal para quienes buscan una vivienda funcional y lista para entrar a vivir. Con una buena distribución de espacios, este inmueble te ofrece todo lo que necesitas para comenzar una nueva etapa.
-
-Este piso cuenta con 3 dormitorios espaciosos y 1 baño completo, perfecto para familias o personas que necesitan espacio adicional. La vivienda es muy luminosa gracias a su excelente orientación, lo que crea un ambiente cálido y agradable durante todo el día. Construido en 1960, el piso se encuentra en buen estado de conservación y ha sido cuidadosamente mantenido, garantizando que puedas disfrutar de tu nuevo hogar sin preocupaciones.
-
-La ubicación es simplemente inmejorable: a tan solo 3 minutos de la parada de Ferrocarriles Catalanes y a 4 minutos del Splau, tendrás acceso rápido a transporte público y a una amplia variedad de comercios y servicios. El barrio ofrece una buena calidad de vida con todos los servicios a tu alcance. Se trata de un piso interior en planta primera que te brinda tranquilidad y privacidad.
-
-Todo está listo para que disfrutes de tu nuevo espacio sin realizar obras. Por tan solo 195.000 €, esta es una oportunidad que no puedes dejar pasar. ¡Contáctanos hoy y agenda tu visita!','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXceHnf3PncICHcGDCUlCICAeggGyPWbqMs?Expires=1797362428&Signature=MEQCIGtyrOKah6MDWVv9kcawKIWp2cWi8I9rYMYzgDwiiOZOAiAIjooP5BdA-T6tjc~qjyzdIMMAYn1P9PewT8f6JBNclQ__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.393509','2026-12-14 19:20:37.393509',1);
+INSERT INTO "listings" VALUES('idealista_113304267','idealista','113304267','https://www.idealista.com/inmueble/113304267/','Piso en Calle sant jeroni, Riera, Cornellà de Llobregat',195000.0,60.0,3250.0,3,NULL,'1',NULL,NULL,NULL,'riera','cornellà de llobregat',NULL,'https://www.idealista.com/inmueble/113304267/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle sant jeroni, Riera, Cornellà de Llobregat"> | | Novedad | | | Piso en Calle sant jeroni, Riera, Cornellà de Llobregat | | | 195.000 € 3.250 €/m² | | |','[]',NULL,'[]','2026-12-14 19:20:37.393509','2026-12-15 03:48:53.482340',1);
 INSERT INTO "listings" VALUES('idealista_112721608','idealista','112721608','https://www.idealista.com/inmueble/112721608/','Ático en venta en Calle de l''Estadi, La Salut, Badalona',172459.0,75.0,2.29945333333333337e+03,3,1,'5ª planta (ático)',NULL,41.4487301,2.2256532,'la salut','badalona',NULL,'sin ascensor · piso exterior · buen estado
 TECNOCASA DESARROLLO SANT SEBASTIÀ S. L. PRESENTA EN EXCLUSIVA.
 
@@ -235974,55 +235839,8 @@ Situada en una quinta planta real sin ascensor, es una opción para quienes valo
 Ofrecemos estudios financieros personalizados para analizar la viabilidad económica de préstamos hipotecarios. Tenemos convenios con las principales entidades bancarias a nivel nacional.
 
 Información al consumidor: El precio de venta no incluye los honorarios de intermediación inmobiliaria, los impuestos derivados de la compraventa ni los gastos notariales, registrales y de gestión que correspondan legalmente al comprador. La superficie indicada es aproximada.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeAznfaHneACHcGCAuAPggGCAgIyPWbqMs?Expires=1797362428&Signature=MEUCIQCiJmK-a~5cH9PM48N1FL~EX9~ThgZEA65kiEiqskJM2gIgYQkpF4IMKsabeu7r3RxhR4LG7C~-3CNvtx54r7eott4_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.405685','2026-12-14 19:20:37.405685',1);
-INSERT INTO "listings" VALUES('idealista_113304264','idealista','113304264','https://www.idealista.com/inmueble/113304264/','Piso en venta en Doctor Torras I Bages, Santa Rosa - Can Mariner, Santa Coloma De Gramenet',186500.0,60.0,3.10833333333333348e+03,4,1,'en',NULL,41.4481763,2.2111143,'santa rosa - can mariner','santa coloma de gramenet',NULL,'sin ascensor · piso interior · buen estado
-Piso de 4 habitaciones junto a la avenida Generalitat, en Santa Coloma de Gramenet
-
-Te presentamos esta vivienda situada en la calle Torres i Bages, en Santa Coloma de Gramenet, a tan solo 30 metros de la avenida Generalitat, en una excelente ubicación que destaca por su buena comunicación y la comodidad de disponer de todos los servicios necesarios para el día a día.
-
-La vivienda cuenta con 60 m² construidos y 55 m² útiles, distribuidos de manera funcional, aprovechando al máximo el espacio disponible.
-
-Distribución de la vivienda:
-
-- Salón-comedor.
-- Cuatro habitaciones.
-- Cocina independiente.
-- Galería.
-
-Uno de los principales atractivos de esta propiedad es su ubicación, en una zona consolidada, rodeada de comercios, supermercados, centros educativos, farmacias y con fácil acceso al transporte público.
-
-Sus cuatro habitaciones ofrecen diferentes posibilidades de distribución y adaptación, tanto para familias como para quienes necesitan disponer de un espacio adicional de trabajo o estudio.
-
-Una interesante oportunidad para quienes buscan una vivienda bien comunicada, con todos los servicios a pocos metros y en una ubicación estratégica de Santa Coloma de Gramenet.
-
-Contacta con nosotros para ampliar información o concertar una visita.
-
-INFORMACIÓN ADICIONAL
-Las superficies, planos, fotografías, infografías y demás información publicada tienen carácter meramente orientativo y carecen de valor contractual, pudiendo estar sujetas a modificaciones.
-El precio de venta no incluye los impuestos, gastos notariales, registrales, honorarios de intermediación ni cualquier otro gasto derivado de la compraventa que corresponda a las partes conforme a la legislación vigente.
-De acuerdo con la normativa estatal y autonómica aplicable, la documentación informativa de la vivienda se encuentra a disposición de los interesados en nuestras oficinas.
-Algunas de las imágenes publicadas pueden corresponder a recreaciones virtuales (renders o Home Staging Virtual) realizadas con el objetivo de mostrar el potencial de la vivienda tras una posible reforma o mejora estética. Estas imágenes son meramente ilustrativas y no tienen carácter contractual
-
-¿NECESITAS FINANCIACIÓN?
-Comprar una vivienda es una de las decisiones económicas más importantes de tu vida, por eso queremos acompañarte también en la financiación.
-Si tu banco no te concede la hipoteca o quieres comparar mejores condiciones, nuestro departamento financiero estudiará tu caso de forma personalizada para ayudarte a encontrar la mejor solución entre las principales entidades bancarias del país.
-Te asesoramos durante todo el proceso para que puedas comprar con la máxima tranquilidad.
-Posibilidad de financiación de hasta el 100%, sujeta al perfil económico del comprador, a la tasación del inmueble y a la aprobación de la entidad financiera.
-CONTACTO
-Para obtener más información o concertar una visita, puedes llamarnos o escribirnos por teléfono o WhatsApp al 676629721.
-
-"Más de 20 años ayudando a compradores y vendedores a realizar una de las decisiones más importantes de su vida, ofreciendo un asesoramiento cercano, transparente y profesional durante todo el proceso.".','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeoDHcGCHeoC3cGDCUlCICAPgYGyPWbqMs?Expires=1797362429&Signature=MEUCIDMNQMuF9PKEdw8xIPWOOdYPuvoGhT-MZk3QunCeBOcKAiEAlWeY5fjcLgWTavcpCC-MKYbhhmkePGDdcZfCpSWChC8_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.412740','2026-12-14 19:20:37.412740',1);
-INSERT INTO "listings" VALUES('idealista_113305249','idealista','113305249','https://www.idealista.com/inmueble/113305249/','Piso en venta en córdoba, Singuerlín, Santa Coloma De Gramenet',196000.0,75.0,2.61333333333333348e+03,3,1,'en',NULL,41.4635165,2.2027062,'singuerlín','santa coloma de gramenet',NULL,'sin ascensor · piso exterior · buen estado
-Piso con Vistas Panorámicas a Barcelona
-
-¡Descubre tu nuevo hogar en una ubicación privilegiada! Te presentamos este encantador piso de entreplanta de 75 m² construidos (65 m² útiles) que combina comodidad, luminosidad y vistas espectaculares. Situado en una zona tranquila con acceso directo a campo, farmacia y líneas de autobús, este inmueble es perfecto para quienes buscan calidad de vida sin renunciar a la conectividad.
-
-El piso distribuye tres dormitorios espaciosos y un completo baño de 4 piezas con plato de ducha. El salón-comedor se abre a un balcón con vistas a toda Barcelona, inundando el espacio de luz natural gracias a su orientación sur totalmente exterior. La cocina funcional cuenta con lavadero, facilitando las tareas del hogar. Todos los espacios están equipados con suelo de gres de fácil mantenimiento y ventanas de aluminio.
-
-Disfruta del máximo confort con calefacción de gas natural en toda la vivienda y aire acondicionado, garantizando temperatura perfecta en cualquier estación. El inmueble se encuentra en perfecto estado para entrar a vivir, sin necesidad de reformas. 
-
-Dispone de trastero en la misma finca, el cual permite un desahogo para la vivienda. 
-
-Construido en 1974 con excelente mantenimiento, este piso ofrece la seguridad de una vivienda consolidada. Con clase energética E, es una opción accesible en consumo. No pierdas esta oportunidad de vivir en Santa Coloma de Gramenet con vistas privilegiadas y todas las comodidades que mereces.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1C3ebo3ce2ncGDCUlDPf3DKMMyPWbqMs?Expires=1797362429&Signature=MEUCIQDthXotfaihmqnFm45R7rObJgCDGPH6iDAcCcde8YQEdAIgQjVHrHgNAcSXurtw-r7D39w7RZyAxZgJIKvVfoyhTrU_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.420909','2026-12-14 19:20:37.420909',1);
+INSERT INTO "listings" VALUES('idealista_113304264','idealista','113304264','https://www.idealista.com/inmueble/113304264/','Piso en Doctor Torras I Bages, Santa Rosa - Can Mariner, Santa Coloma ...',186500.0,60.0,3.10833333333333348e+03,4,NULL,NULL,NULL,NULL,NULL,'santa rosa - can mariner','santa coloma de gramenet',NULL,'https://www.idealista.com/inmueble/113304264/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Doctor Torras I Bages, Santa Rosa - Can Mariner, Santa Coloma de Gramenet"> | | Novedad | | | Piso en Doctor Torras I Bages, Santa Rosa - Can Mariner, Santa','[]',NULL,'[]','2026-12-14 19:20:37.412740','2026-12-15 03:48:53.526769',1);
+INSERT INTO "listings" VALUES('idealista_113305249','idealista','113305249','https://www.idealista.com/inmueble/113305249/','Piso en córdoba, Singuerlín, Santa Coloma de Gramenet',196000.0,75.0,2.61333333333333348e+03,3,NULL,NULL,NULL,NULL,NULL,'singuerlín','santa coloma de gramenet',NULL,'https://www.idealista.com/inmueble/113305249/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en córdoba, Singuerlín, Santa Coloma de Gramenet"> | | Novedad | | | Piso en córdoba, Singuerlín, Santa Coloma de Gramenet | | | 196.000 € 2.613 €/m² | | | | 3','[]',NULL,'[]','2026-12-14 19:20:37.420909','2026-12-15 03:48:53.184578',1);
 INSERT INTO "listings" VALUES('idealista_110824937','idealista','110824937','https://www.idealista.com/inmueble/110824937/','Piso en venta en Paseo de la Salzereda, Riu, Santa Coloma De Gramenet',242000.0,67.0,3.61194029850746255e+03,3,1,'1ª planta',NULL,41.4464604,2.208687,'riu','santa coloma de gramenet',NULL,'sin ascensor · piso interior · buen estado
 Zona Fincas te presenta esta vivienda situada en el Passatge Salzereda, en la zona Fluvial de Santa Coloma de Gramenet.
 
@@ -236074,58 +235892,8 @@ API: 3501
 
 Chrysol Value
 The Art of Living.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcLenfao3ejo3cGDCUlCIALCwgIyPWbqMs?Expires=1797362429&Signature=MEYCIQDAXhXHvvBiYnI4fHFDTvxwKWWZieBLL4jYdQmMbD2ItQIhAPghiiC9DwEsGtO5-Lf23QLicqdme5ka7fKUr6ONkyJX&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.439637','2026-12-14 19:20:37.439637',1);
-INSERT INTO "listings" VALUES('idealista_113304935','idealista','113304935','https://www.idealista.com/inmueble/113304935/','Ático en venta en El Carmel, El Carmel, Barcelona',199000.0,72.0,2.76388888888888868e+03,3,1,'4ª planta (ático)',NULL,41.4222654,2.1571081,'el carmel','barcelona',NULL,'sin ascensor · piso exterior · para reformar
-PISO EN VENTA EN EL CARMEL - BARCELONA
-
-¡Oportunidad de compra en el barrio de El Carmel!
-
-Se vende vivienda situada en el barrio de El Carmel (Barcelona), en una zona bien comunicada y a tan solo 7 minutos de la estación de metro de El Carmel.
-
-La vivienda cuenta con una distribución funcional y dispone de:
-
-3 habitaciones.
-
-Salón-comedor independiente.
-
-Cocina independiente.
-
-1 baño.
-
-Patio privado.
-
-Una vivienda con diferentes posibilidades de distribución y aprovechamiento de los espacios, ideal tanto para quienes buscan su nuevo hogar como para quienes desean invertir en Barcelona.
-
-Situada en un entorno con comercios, servicios y transporte público cercano.
-A solo 7 minutos andando del metro de El Carmel.
-Ubicación: El Carmel, Barcelona.
-
-¡No dejes pasar esta oportunidad y ven a visitarlo!','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3tXcMHnfaPncGDCUlDHr3BgZ6yPWbqMs?Expires=1797362429&Signature=MEUCICNQB3mBtHUO-e-WDWeOWc7mU94j7fkGraWeuCARFRylAiEArYY3mYTA~-168H0hW-f-uqGgSdlU263982d6o9CH4hg_&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.447837','2026-12-14 19:20:37.447837',1);
-INSERT INTO "listings" VALUES('idealista_113304589','idealista','113304589','https://www.idealista.com/inmueble/113304589/','Ático en venta en El Carmel, El Carmel, Barcelona',199000.0,72.0,2.76388888888888868e+03,3,1,'4ª planta (ático)',NULL,41.4236425,2.1539246,'el carmel','barcelona',NULL,'sin ascensor · piso exterior · para reformar
-PISO EN VENTA EN EL CARMEL - BARCELONA
-
-¡Oportunidad de compra en el barrio de El Carmel!
-
-Se vende vivienda situada en el barrio de El Carmel (Barcelona), en una zona bien comunicada y a tan solo 7 minutos de la estación de metro de El Carmel.
-
-La vivienda cuenta con una distribución funcional y dispone de:
-
-3 habitaciones.
-
-Salón-comedor independiente.
-
-Cocina independiente.
-
-1 baño.
-
-Patio privado.
-
-Una vivienda con diferentes posibilidades de distribución y aprovechamiento de los espacios, ideal tanto para quienes buscan su nuevo hogar como para quienes desean invertir en Barcelona.
-
-Situada en un entorno con comercios, servicios y transporte público cercano.
-? A solo 7 minutos andando del metro de El Carmel.
-? Ubicación: El Carmel, Barcelona.
-
-¡No dejes pasar esta oportunidad y ven a visitarlo!','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclHnd6m3clHncGDCUlDCWA94AGyPWbqMs?Expires=1797362429&Signature=MEYCIQD9H9h-JiE2Dj~SR6Q~R7ObwSmWovydAZHEaXWSToHF0gIhANsnvKnHgA6T0x~rE2I3S~hCt7WJ~e-npjC6Zwaze-jh&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.453857','2026-12-14 19:20:37.453857',1);
+INSERT INTO "listings" VALUES('idealista_113304935','idealista','113304935','https://www.idealista.com/inmueble/113304935/','Ático en El Carmel, Barcelona',199000.0,72.0,2.76388888888888868e+03,3,NULL,'Ático',NULL,NULL,NULL,'el carmel','barcelona',NULL,'https://www.idealista.com/inmueble/113304935/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Ático en El Carmel, Barcelona"> | | Novedad | | | Ático en El Carmel, Barcelona | | | 199.000 € 2.764 €/m² | | | | 3 hab. 72 m² 4ª planta exterior sin ascensor | | ','[]',NULL,'[]','2026-12-14 19:20:37.447837','2026-12-15 03:48:53.267481',1);
+INSERT INTO "listings" VALUES('idealista_113304589','idealista','113304589','https://www.idealista.com/inmueble/113304589/','Ático en El Carmel, Barcelona',199000.0,72.0,2.76388888888888868e+03,3,NULL,'Ático',NULL,NULL,NULL,'el carmel','barcelona',NULL,'https://www.idealista.com/inmueble/113304589/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Ático en El Carmel, Barcelona"> | | Novedad | | | Ático en El Carmel, Barcelona | | | 199.000 € 2.764 €/m² | | | | 3 hab. 72 m² 4ª planta exterior sin ascensor | | ','[]',NULL,'[]','2026-12-14 19:20:37.453857','2026-12-15 03:48:53.353938',1);
 INSERT INTO "listings" VALUES('idealista_113305251','idealista','113305251','https://www.idealista.com/inmueble/113305251/','Piso en venta en Avenida de Gaudí, 44, La Sagrada Família, Barcelona',364000.0,75.0,4.85333333333333303e+03,2,1,'en',NULL,41.4077819,2.1742938,'la sagrada família','barcelona',NULL,'con ascensor · piso exterior · buen estado
 Pis en venda Eixample
 Venda Particular Gestió privada / RefCates 
@@ -236176,30 +235944,7 @@ Servicios y ocio a pie de calle: CAP, farmacias, panaderías, biblioteca, oferta
 Conexiones excelentes: Metro (L10S y L9S), FGC (Europa/Fira), Rodalies y autobuses, a minutos de Ciudad de la Justicia, C. C. Gran Via 2 y Fira de Barcelona, y a unos 15 minutos del aeropuerto y 20 minutos de la playa en coche.
 
 Información legal: El precio indicado no incluye impuestos (ITP, IVA o AJD), gastos notariales, registrales, ni honorarios de intermediación inmobiliaria o gestión de financiación.','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcegHc-JXfaDHcGDCUlDHoGegYGyPWbqMs?Expires=1797362431&Signature=MEYCIQDKjz-p9UBgdeYkNt2UFvWANdB700NuYgAW79Z3zsrJhAIhAO0Tt6YOMz7L5obhzqQqdAoKBd9MaHx-EKwZbd3-RMV0&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.464550','2026-12-14 19:20:37.464550',1);
-INSERT INTO "listings" VALUES('idealista_113304023','idealista','113304023','https://www.idealista.com/inmueble/113304023/','Piso en venta en Calle d''Amadeu Torner, Santa Eulàlia, Hospitalet De Llobregat',195000.0,60.0,3250.0,3,1,'2ª planta',NULL,41.3602729,2.1217413,'santa eulàlia','hospitalet de llobregat',NULL,'sin ascensor · piso exterior · buen estado
-¡PISO TOTALMENTE EXTERIOR CON BALCÓN Y ORIENTACIÓN SUR EN SANTA EULÀLIA! 
-
-La Casa Agency presenta esta vivienda situada en el barrio de Santa Eulàlia, una oportunidad para quienes buscan un piso luminoso, totalmente exterior y con espacios bien distribuidos. 
-
-La vivienda cuenta con un salón-comedor con salida directa a un agradable balcón orientado al sur, ideal para disfrutar de luz natural durante gran parte del día. 
-
-Dispone de tres habitaciones, una doble y dos individuales, una cocina independiente de buen tamaño y un baño completo. 
-
-Se encuentra en una segunda planta real de una finca sin ascensor. 
-
-Una vivienda con mucha luz natural y una distribución que ofrece distintas posibilidades para adaptarla a tus necesidades. 
-
-Algunas imágenes del anuncio han sido retocadas mediante inteligencia artificial para mejorar su iluminación y presentación.
-
-¡NO PIERDA LA OPORTUNIDAD DE VENIR A VERLO, LE ENCANTARÁ! 
-
-¿Necesitas vender para comprar? VALORAMOS TU PISO GRATIS. Llámanos, tasamos a precio de mercado, te asesoraremos y resolveremos tus dudas. 
-
-¿Necesitas asesoramiento financiero? Nuestros asesores financieros profesionales te orientarán sin compromiso en el trámite de hipotecas ¡DE MANERA TOTALMENTE GRATUITA! 
-
-Te esperamos en LA CASA AGENCY, juntos encontraremos tu hogar! 
-
-El precio de venta del inmueble aquí expuesto no incluye ni impuestos ni gastos que gravan la compraventa (ITP o IVA), gastos notariales o registrales, tampoco honorarios de agencia por intermediación inmobiliaria ni gestión hipotecaria (si procede).','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcMCHejJXfOm3cGDCUlCIB6oyWAyPWbqMs?Expires=1797362431&Signature=MEQCIDP8fFaVxxw6wCDoKtNjw2rOUuchRzhOFT3UD6MZDDw8AiBOvJvC1K221q7i1jGedcefTFllDKPBJZzZmTbJCFL56Q__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 19:20:37.471242','2026-12-14 19:20:37.471242',1);
+INSERT INTO "listings" VALUES('idealista_113304023','idealista','113304023','https://www.idealista.com/inmueble/113304023/','Piso en Calle d''Amadeu Torner, Santa Eulàlia, Hospitalet de Llobregat',195000.0,60.0,3250.0,3,NULL,'2',NULL,NULL,NULL,'santa eulàlia','hospitalet de llobregat',NULL,'https://www.idealista.com/inmueble/113304023/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle d''Amadeu Torner, Santa Eulàlia, Hospitalet de Llobregat"> | | Novedad | | | Piso en Calle d''Amadeu Torner, Santa Eulàlia, Hospitalet de Llobregat | | ','[]',NULL,'[]','2026-12-14 19:20:37.471242','2026-12-15 03:48:53.635509',1);
 INSERT INTO "listings" VALUES('fotocasa_191651591','fotocasa','191651591','https://www.fotocasa.es/es/comprar/vivienda/esplugues-de-llobregat/can-vidalet/191651591/d','Piso en venta, Can Vidalet, Esplugues de Llobregat',229000.0,60.0,3.81666666666666651e+03,3,1,NULL,NULL,4.13694569551249244e+01,2.09763814212393118e+00,'can vidalet','esplugues de llobregat',NULL,'REFERENCIA LCB45481
 
 LA CASA AGENCY PRESENTA:
@@ -237428,7 +237173,7 @@ Eixample, Barcelona Capital
 82 m²
 1 hab.
 1 baños','[]',NULL,'[]','2026-12-14 20:37:26.136660','2026-12-15 03:44:05.937042',1);
-INSERT INTO "listings" VALUES('fotocasa_191652290','fotocasa','191652290','https://www.fotocasa.es/es/comprar/vivienda/barcelona-capital/aire-acondicionado-calefaccion/191652290/d','Piso de compra en Calle Santa Albina',222000.0,67.0,3.31343283582089543e+03,NULL,1,'2',NULL,NULL,NULL,NULL,'calle santa albina',NULL,'https://www.fotocasa.es/es/comprar/vivienda/barcelona-capital/aire-acondicionado-calefaccion/191652290/d?stc=em-product-contact_copy-view_ad&utm_medium=email&utm_source=product&utm_campaign=contact_copy&utm_content=view_ad" target="_blank"> | | | | | | | | | | | 222.000 € | | | | | | Ver inmueble › | | | | | | | | | | Piso de compra en Calle Santa Albina | | Calle Santa Albina, Horta - Guinardó, Barcelona | | 3+ habs 1 baño 67 m² 2ª Planta Calefacción Aire acondicionado Cocina equipada Gres | | | | | Has contactado con FINQUES MAJES 2000, SL | | | ¡Una llamada marca la diferencia! Contacta dir','[]',NULL,'[]','2026-12-14 20:47:45.890140','2026-12-15 03:45:44.405313',1);
+INSERT INTO "listings" VALUES('fotocasa_191652290','fotocasa','191652290','https://www.fotocasa.es/es/comprar/vivienda/barcelona-capital/aire-acondicionado-calefaccion/191652290/d','Piso de compra en Calle Santa Albina',222000.0,67.0,3.31343283582089543e+03,NULL,1,'2',NULL,NULL,NULL,NULL,'calle santa albina',NULL,'https://www.fotocasa.es/es/comprar/vivienda/barcelona-capital/aire-acondicionado-calefaccion/191652290/d?stc=em-product-contact_copy-view_ad&utm_medium=email&utm_source=product&utm_campaign=contact_copy&utm_content=view_ad" target="_blank"> | | | | | | | | | | | 222.000 € | | | | | | Ver inmueble › | | | | | | | | | | Piso de compra en Calle Santa Albina | | Calle Santa Albina, Horta - Guinardó, Barcelona | | 3+ habs 1 baño 67 m² 2ª Planta Calefacción Aire acondicionado Cocina equipada Gres | | | | | Has contactado con FINQUES MAJES 2000, SL | | | ¡Una llamada marca la diferencia! Contacta dir','[]',NULL,'[]','2026-12-14 20:47:45.890140','2026-12-15 03:48:54.112527',1);
 INSERT INTO "listings" VALUES('idealista_110222784','idealista','110222784','https://www.idealista.com/inmueble/110222784/','Piso en venta en Calle de Miquel Moragas, Centre, Premiá De Mar',299000.0,101.0,2.96039603960396061e+03,3,2,'1ª planta',NULL,41.4892396,2.3570483,'centre','premiá de mar',NULL,'sin ascensor · piso interior · buen estado
  Se vende magnífico dúplex de 101 m² situado en pleno centro de Premià de Mar, una vivienda con gran potencial y una ubicación realmente privilegiada, ideal tanto como residencia habitual como inversión; la propiedad se distribuye en dos plantas, con una cómoda planta principal que dispone de hall de entrada, luminoso salón-comedor, cocina independiente, 1 cuarto de baño, 2 dormitorios y una agradable terraza de 11 m² perfecta para disfrutar del exterior, mientras que en la planta superior se encuentra un práctico desván de 21 m² construidos, un espacio versátil que puede adaptarse como despacho, zona de ocio o dormitorio adicional; ubicada a tan solo 300 metros del Ayuntamiento y a 250 metros de la playa, esta vivienda se encuentra perfectamente conectada y a solo 20 km de Barcelona, contando además con todos los servicios necesarios en su entorno inmediato como supermercados, comercios, centros educativos, centros de salud, farmacias, transporte público (tren y autobús), restaurantes, zonas verdes y equipamientos deportivos, lo que convierte esta propiedad en una excelente oportunidad para quienes buscan comodidad, calidad de vida y una inversión segura en una de las mejores zonas del Maresme.  Más información en Nolon con la referencia interna 222185.  .','["https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcI93e193cIzncG94A-gAwIPgYMyPWbqMs?Expires=1797367973&Signature=MEQCIHIBaosw7RhobFZndN4MUTU-Z-GwMci~iryjQxRcLhx7AiBC-NKgTlk6gVTqUZqe02LPR7iAN~Py9vI6zeCyurOgpg__&Key-Pair-Id=K20EOYVFELHOX5"]',NULL,'[]','2026-12-14 20:53:01.417972','2026-12-14 20:53:01.417972',1);
 INSERT INTO "listings" VALUES('pisos_70024826275_534875','pisos','70024826275_534875','https://www.pisos.com/comprar/piso-horta_guinardo_horta08042-70024826275_534875/','Piso en Passeig de Valldaura, 1',330000.0,80.0,4125.0,4,1,'3ª planta','desconocido',NULL,NULL,'horta','barcelona',NULL,'Piso exterior de 4 habitaciones, balcón y ascensor en passeig valldaura, barcelona.
@@ -237506,6 +237251,13 @@ Santa Eulàlia, L''Hospitalet de Llobregat
 1 baños
 2º','[]',NULL,'[]','2026-12-14 22:29:12.490519','2026-12-15 03:44:22.099606',1);
 INSERT INTO "listings" VALUES('pisos_70018515112_109100','pisos','70018515112_109100','https://www.pisos.com/comprar/piso-la_marina_del_prat_vermell_zona_franca_port08038-70018515112_109100/','Piso en Próximo A Centro Comercial Gran Vía 2',410000.0,83.0,4.9397590361445782e+03,2,2,'4ª planta','nuevo',NULL,NULL,'la marina del prat vermell-zona franca-port','barcelona',NULL,'Vivienda a estrenar con terraza privada y espectaculares zonas comunitarias. Descubre esta magnífica vivienda a estrenar, entregad...','[]','785b17302a33f6d8','[]','2026-12-14 22:29:20.275212','2026-12-15 03:44:27.323770',1);
+INSERT INTO "listings" VALUES('idealista_113305856','idealista','113305856','https://www.idealista.com/inmueble/113305856/','Piso en Calle de Piquer, El Poble Sec - Parc de Montjuïc, Barcelona',245000.0,67.0,3.65671641791044794e+03,2,NULL,NULL,NULL,NULL,NULL,'el poble sec - parc de montjuïc','barcelona',NULL,'https://www.idealista.com/inmueble/113305856/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle de Piquer, El Poble Sec - Parc de Montjuïc, Barcelona"> | | Novedad | | | Piso en Calle de Piquer, El Poble Sec - Parc de Montjuïc, Barcelona | | | 24','[]',NULL,'[]','2026-12-15 03:48:53.021750','2026-12-15 03:48:53.021750',1);
+INSERT INTO "listings" VALUES('idealista_113305439','idealista','113305439','https://www.idealista.com/inmueble/113305439/','Piso en Paseo de Fabra i Puig, Vilapicina i la Torre Llobeta, Barcelon...',220000.0,99.0,2.22222222222222217e+03,2,NULL,NULL,NULL,NULL,NULL,'vilapicina i la torre llobeta','barcelona',NULL,'https://www.idealista.com/inmueble/113305439/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Paseo de Fabra i Puig, Vilapicina i la Torre Llobeta, Barcelona"> | | Novedad | | | Piso en Paseo de Fabra i Puig, Vilapicina i la Torre Llobeta, Barcelon..','[]',NULL,'[]','2026-12-15 03:48:53.161111','2026-12-15 03:48:53.161111',1);
+INSERT INTO "listings" VALUES('idealista_113304985','idealista','113304985','https://www.idealista.com/inmueble/113304985/','Dúplex en Calle de Jacint Verdaguer, 20, Molins de Rei',313000.0,135.0,2.3185185185185187e+03,4,NULL,'bajo',NULL,NULL,NULL,'calle de jacint verdaguer','molins de rei',NULL,'https://www.idealista.com/inmueble/113304985/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Dúplex en Calle de Jacint Verdaguer, 20, Molins de Rei"> | | Novedad | | | Dúplex en Calle de Jacint Verdaguer, 20, Molins de Rei | | | 313.000 € 2.319 €/m² | | | |','[]',NULL,'[]','2026-12-15 03:48:53.191335','2026-12-15 03:48:53.191335',1);
+INSERT INTO "listings" VALUES('idealista_113304807','idealista','113304807','https://www.idealista.com/inmueble/113304807/','Piso en Calle Pedraforca, 24 -26, Ciutat Meridiana - Torre Baró - Vall...',220000.0,66.0,3.33333333333333348e+03,3,NULL,'bajo',NULL,NULL,NULL,'24 -26','ciutat meridiana - torre baró - vall',NULL,'https://www.idealista.com/inmueble/113304807/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle Pedraforca, 24 -26, Ciutat Meridiana - Torre Baró - Vallbona, Barcelona"> | | Novedad | | | Piso en Calle Pedraforca, 24 -26, Ciutat Meridiana - Torre','[]',NULL,'[]','2026-12-15 03:48:53.291748','2026-12-15 03:48:53.291748',1);
+INSERT INTO "listings" VALUES('idealista_113304450','idealista','113304450','https://www.idealista.com/inmueble/113304450/','Piso en Les Roquetes, Barcelona',220000.0,68.0,3.23529411764705901e+03,3,NULL,'bajo',NULL,NULL,NULL,'les roquetes','barcelona',NULL,'https://www.idealista.com/inmueble/113304450/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Les Roquetes, Barcelona"> | | Novedad | | | Piso en Les Roquetes, Barcelona | | | 220.000 € 3.235 €/m² | | | | 3 hab. 68 m² bajo interior sin ascensor | | |','[]',NULL,'[]','2026-12-15 03:48:53.464118','2026-12-15 03:48:53.464118',1);
+INSERT INTO "listings" VALUES('idealista_113304116','idealista','113304116','https://www.idealista.com/inmueble/113304116/','Piso en Mateu Ferran 2, Sant Andreu, Barcelona',309000.0,60.0,5150.0,2,NULL,NULL,NULL,NULL,NULL,'sant andreu','barcelona',NULL,'https://www.idealista.com/inmueble/113304116/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Mateu Ferran 2, Sant Andreu, Barcelona"> | | Novedad | | | Piso en Mateu Ferran 2, Sant Andreu, Barcelona | | | 309.000 € 5.150 €/m² | | | | 2 hab. 60 m² en','[]',NULL,'[]','2026-12-15 03:48:53.617635','2026-12-15 03:48:53.617635',1);
+INSERT INTO "listings" VALUES('idealista_113302913','idealista','113302913','https://www.idealista.com/inmueble/113302913/','Piso en Calle de les Planes, Les Planes, Sant Joan Despí',239000.0,101.0,2.36633663366336622e+03,3,NULL,'1',NULL,NULL,NULL,'les planes','sant joan despí',NULL,'https://www.idealista.com/inmueble/113302913/?utm_medium=email&utm_campaign=daily_oneSearch_full_sale&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-15T044827&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&origin=alertOneDailyFull&savedSearchAlertId=118438238&genericSearch=false&utm_notification_id=9a0f0a50-111a-4d12-bc75-fb3f74255516" title="Piso en Calle de les Planes, Les Planes, Sant Joan Despí"> | | Novedad | | | Piso en Calle de les Planes, Les Planes, Sant Joan Despí | | | 239.000 € 2.366 €/m² | |','[]',NULL,'[]','2026-12-15 03:48:53.911615','2026-12-15 03:48:53.911615',1);
 CREATE TABLE rent_zone_averages (
 	id INTEGER NOT NULL, 
 	district VARCHAR, 
@@ -237521,7 +237273,7 @@ CREATE TABLE telegram_state (
 	updated_at DATETIME, 
 	PRIMARY KEY ("key")
 );
-INSERT INTO "telegram_state" VALUES('gmail_last_internal_date_ms','1797281132000','2026-12-14 20:47:45.881621');
+INSERT INTO "telegram_state" VALUES('gmail_last_internal_date_ms','1797306507000','2026-12-15 03:48:52.952976');
 INSERT INTO "telegram_state" VALUES('last_update_id','832113681','2026-08-19 10:43:00.824849');
 INSERT INTO "telegram_state" VALUES('last_pulse_at','2026-08-15T16:31:12.296296+00:00','2026-08-15 16:31:12.296310');
 INSERT INTO "telegram_state" VALUES('sent_today','{"day": "2026-12-14", "counts": {"stock": 4, "control": 1}}','2026-12-14 20:38:18.846924');
