@@ -800,11 +800,22 @@ class PipelineOrchestrator:
         """
         return self._run_apify("fotocasa", force)
 
+    def run_instagram_apify(self, force: bool = False) -> dict:
+        """Read the agencies' newest Instagram posts through Apify.
+
+        "Publican cosas que ni siquiera están en Idealista": each agency on
+        its own account, no account gathering them. Only posts newer than
+        the last pass are read and billed.
+        """
+        return self._run_apify("instagram", force)
+
     # Per source: the actor, how its rows become listings, and the input
     # switch that makes it deliver only flats no earlier run has seen.
     _APIFY_SOURCES = {
         "idealista": ("scraper.idealista_apify", {"monitoringMode": True}),
         "fotocasa": ("scraper.fotocasa_apify", {"monitorMode": True, "monitorKey": "pisos-bot"}),
+        # No monitor mode: the input asks only for posts since the last pass
+        "instagram": ("scraper.instagram_apify", {}),
     }
 
     def _run_apify(self, source: str, force: bool = False) -> dict:
@@ -833,10 +844,10 @@ class PipelineOrchestrator:
             return stats
 
         now = datetime.now(timezone.utc)
+        last = get_telegram_state(f"apify_{source}_last_run_at", "")
         if not force:
             if is_quiet(self.config, now):
                 return stats
-            last = get_telegram_state(f"apify_{source}_last_run_at", "")
             try:
                 if last and now - datetime.fromisoformat(last) < timedelta(
                         minutes=cfg.get("interval_minutes", 90)):
@@ -851,11 +862,27 @@ class PipelineOrchestrator:
 
         module_name, monitor = self._APIFY_SOURCES[source]
         module = importlib.import_module(module_name)
-        actor_input = {**(cfg.get("input") or {}), **monitor,
-                       "maxItems": cfg.get("max_items", 60)}
-        searches = actor_input.get("locations") or actor_input.get("startUrls") or []
+        if hasattr(module, "actor_input"):
+            # Posts since the last pass, with half an hour's overlap so a
+            # post published while the actor ran is not lost between two
+            since = None
+            try:
+                if last:
+                    since = (datetime.fromisoformat(last) - timedelta(minutes=30)) \
+                        .astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except ValueError:
+                pass
+            actor_input = module.actor_input(cfg, since)
+        else:
+            actor_input = {**(cfg.get("input") or {}), **monitor,
+                           "maxItems": cfg.get("max_items", 60)}
+        searches = (actor_input.get("locations") or actor_input.get("startUrls")
+                    or actor_input.get("username") or [])
         signature = json.dumps(sorted(searches), ensure_ascii=False)
-        first_time = get_telegram_state(f"apify_{source}_seeded", "") != signature
+        # A source that asks only for what is new has nothing to seed: the
+        # agencies' last day of posts is news he has not seen anywhere
+        first_time = (cfg.get("seed_first_run", True)
+                      and get_telegram_state(f"apify_{source}_seeded", "") != signature)
         name = source.capitalize()
         try:
             if cfg.get("per_search"):
@@ -925,7 +952,8 @@ class PipelineOrchestrator:
         seed_date = now - timedelta(hours=fresh_hours + 1)
         portal_stats = stats["by_portal"].setdefault(source, {"parsed": 0, "alerts": 0})
         for item in items:
-            raw_dict = module.to_raw(item)
+            raw_dict = (module.to_raw(item, self.config) if getattr(module, "NEEDS_CONFIG", False)
+                        else module.to_raw(item))
             if not raw_dict:
                 continue
             stats["parsed"] += 1
@@ -1673,13 +1701,13 @@ class PipelineOrchestrator:
     def daily_control_text(report: dict) -> str:
         """The report as the phone shows it: title line, then the facts."""
         names = {"habitaclia": "Habitaclia", "idealista": "Idealista", "fotocasa": "Fotocasa",
-                 "pisos": "Pisos.com"}
+                 "pisos": "Pisos.com", "instagram": "Instagram"}
         lines = [f"Control del {report['day'][8:10]}/{report['day'][5:7]}: "
                  + ("todo en orden" if not report["escaped"]
                     else f"se escaparon {len(report['escaped'])}")]
-        for portal in ("habitaclia", "idealista", "fotocasa", "pisos"):
+        for portal in ("habitaclia", "idealista", "fotocasa", "pisos", "instagram"):
             c = report["portals"].get(portal)
-            if not c and portal == "pisos":
+            if not c and portal in ("pisos", "instagram"):
                 continue
             if not c:
                 lines.append(f"{names[portal]}: no entró nada nuevo")

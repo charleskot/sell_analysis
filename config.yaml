@@ -1003,6 +1003,63 @@ apify:
         - "https://www.fotocasa.es/es/comprar/viviendas/teia/todas-las-zonas/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/alella/todas-las-zonas/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/cabrils/todas-las-zonas/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
+  # The agencies' own Instagram accounts (scraper/instagram_apify.py): flats
+  # some of them post before, or instead of, a portal. Only posts newer than
+  # the last pass are read (about 0,0017 $ each); Claude reads price, m²,
+  # floor and barri off the caption and the first photos. Accounts taken
+  # from each agency's own website (14 December): agencies active in his
+  # postcodes and towns, Tecnocasa left out at his request.
+  instagram:
+    enabled: true
+    interval_minutes: 180
+    seed_first_run: false     # nothing to seed: the window is the last pass
+    first_window: 1 day
+    silent_alert_hours: 72    # agencies do not post every day
+    timeout_seconds: 900
+    max_photos: 3             # photos sent to Claude per post (prices are often on them)
+    photo_px: 1000
+    input:
+      resultsLimit: 6         # per account and pass, a ceiling should one post a burst
+      skipPinnedPosts: true
+      dataDetailLevel: basicData
+      username:
+        # Barcelona — his barris
+        - lacasaagencyclot
+        - lacasa_sagradafamilia
+        - lacasa_soldemayo
+        - dolcallar
+        - estudiclot
+        - sirealestate_bcn
+        - flamat_immobiliaria
+        - flamat_barcelona
+        - homekers.es
+        - teva.immobiliaria.barcelones
+        - inmovipkel_barcelona
+        - finquesauger1909
+        - lugoproperty
+        - finquesgiramon1
+        - peraire.inmobiliaria
+        - agenciabcn_realestate
+        - cuatrocasas_inmobiliaria
+        - fincaseva
+        - ariinversions
+        - puntohabitat
+        - rocaimmobiliaria
+        - grocasa_horta_guinardo
+        - atenmo_group
+        # Maresme
+        - flamat_masnou
+        - mesmetres_immobiliaria
+        - setclaus
+        - cadorniga.info
+        - nova_vitia
+        - inmogestionbynilmoure
+        - fimar.immobiliaria
+        - pousgrup
+        - maresmellar
+        - adrianagamez_inmo
+        - hogarenosinmobiliaria
+        - espaihabitatbcn
 
 browser_scraping:
   habitaclia:
