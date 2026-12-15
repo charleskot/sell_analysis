@@ -800,6 +800,15 @@ class PipelineOrchestrator:
         """
         return self._run_apify("fotocasa", force)
 
+    def run_instagram_hashtags(self, force: bool = False) -> dict:
+        """Read the newest posts under a few hashtags through Apify.
+
+        "Tienes que usar los #": a tag gathers the agencies not on the list
+        and owners selling by themselves. Only posts since the last pass are
+        kept.
+        """
+        return self._run_apify("instagram_hashtags", force)
+
     def run_instagram_apify(self, force: bool = False) -> dict:
         """Read the agencies' newest Instagram posts through Apify.
 
@@ -816,6 +825,7 @@ class PipelineOrchestrator:
         "fotocasa": ("scraper.fotocasa_apify", {"monitorMode": True, "monitorKey": "pisos-bot"}),
         # No monitor mode: the input asks only for posts since the last pass
         "instagram": ("scraper.instagram_apify", {}),
+        "instagram_hashtags": ("scraper.instagram_hashtags", {}),
     }
 
     def _run_apify(self, source: str, force: bool = False) -> dict:
@@ -862,10 +872,10 @@ class PipelineOrchestrator:
 
         module_name, monitor = self._APIFY_SOURCES[source]
         module = importlib.import_module(module_name)
+        since = None
         if hasattr(module, "actor_input"):
             # Posts since the last pass, with half an hour's overlap so a
             # post published while the actor ran is not lost between two
-            since = None
             try:
                 if last:
                     since = (datetime.fromisoformat(last) - timedelta(minutes=30)) \
@@ -877,7 +887,7 @@ class PipelineOrchestrator:
             actor_input = {**(cfg.get("input") or {}), **monitor,
                            "maxItems": cfg.get("max_items", 60)}
         searches = (actor_input.get("locations") or actor_input.get("startUrls")
-                    or actor_input.get("username") or [])
+                    or actor_input.get("username") or actor_input.get("hashtags") or [])
         signature = json.dumps(sorted(searches), ensure_ascii=False)
         # A source that asks only for what is new has nothing to seed: the
         # agencies' last day of posts is news he has not seen anywhere
@@ -927,6 +937,9 @@ class PipelineOrchestrator:
                                                f"cuenta se ha quedado sin saldo ({redact(e)[:120]}).")
             return stats
         stats["runs"] += 1
+        # Only what was published since the last pass, whatever the actor sent
+        if hasattr(module, "filter_items"):
+            items = module.filter_items(items, since, cfg.get("first_window_hours", 24))
 
         # A source that stops bringing anything is told too, whatever the cause
         last_items = get_telegram_state(f"apify_{source}_last_items_at", "")

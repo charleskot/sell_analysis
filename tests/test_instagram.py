@@ -109,3 +109,39 @@ def test_the_runner_reads_since_the_last_pass_and_alerts_from_the_first(db, monk
     assert sent_inputs[0]["onlyPostsNewerThan"] == "2026-12-15T08:30:00Z"
     assert sent_inputs[0]["username"] == ["lacasaagencyclot"] and "maxItems" not in sent_inputs[0]
     assert ingested == [("DAbc123", True)]
+
+
+def test_only_posts_since_the_last_pass_are_kept():
+    old = {**POST, "shortCode": "old", "timestamp": "2026-11-02T10:00:00.000Z"}
+    new = {**POST, "shortCode": "new", "timestamp": "2026-12-15T09:10:00.000Z"}
+    kept = ig.filter_items([old, new, {**POST, "timestamp": None}], "2026-12-15T08:30:00Z")
+    assert [i["shortCode"] for i in kept] == ["new"]
+
+
+def test_hashtags_are_read_with_no_date_and_filtered_after(db, monkeypatch):
+    from scheduler.jobs import PipelineOrchestrator
+    import scraper.idealista_apify as apify
+    import scraper.instagram_hashtags as tags
+
+    sent_inputs, ingested = [], []
+    old = {**POST, "shortCode": "old", "timestamp": "2026-11-02T10:00:00.000Z"}
+    new = {**POST, "shortCode": "new", "timestamp": "2026-12-15T09:10:00.000Z"}
+    monkeypatch.setenv("APIFY_TOKEN", "bueno")
+    monkeypatch.setattr(apify, "run", lambda token, inp, **k: sent_inputs.append((inp, k)) or [old, new])
+    monkeypatch.setattr(tags, "to_raw", lambda item, config: ig.from_facts(item, FACTS))
+    o = SimpleNamespace(config={"alerts": {"fresh_hours": 10_000},
+                                "apify": {"instagram_hashtags": {
+                                    "enabled": True, "seed_first_run": False,
+                                    "input": {"hashtags": ["#elclot", "pisosbarcelona"]}}}})
+    o._run_apify = PipelineOrchestrator._run_apify.__get__(o)
+    o._warn_once = lambda *a, **k: None
+    o._APIFY_SOURCES = PipelineOrchestrator._APIFY_SOURCES
+    o._ingest_listing = lambda raw, stats, ps, alert=True: ingested.append(raw["external_id"])
+
+    db.set_telegram_state("apify_instagram_hashtags_last_run_at",
+                          datetime(2026, 12, 15, 9, 0, tzinfo=timezone.utc).isoformat())
+    o._run_apify("instagram_hashtags", force=True)
+    inp, kw = sent_inputs[0]
+    assert inp["hashtags"] == ["elclot", "pisosbarcelona"] and "onlyPostsNewerThan" not in inp
+    assert kw["actor"] == "apify~instagram-hashtag-scraper"
+    assert ingested == ["new"]

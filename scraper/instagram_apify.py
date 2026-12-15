@@ -251,6 +251,32 @@ def to_raw(item: dict, config: dict) -> dict | None:
     return raw
 
 
+def filter_items(items: list[dict], since_iso: str | None, first_window_hours: int = 24) -> list[dict]:
+    """Only posts published since the last pass — whatever the actor returned.
+
+    The hashtag actor cannot be told a date and answers with a tag's latest
+    and top posts, some of them weeks old: those are not news.
+    """
+    from datetime import datetime, timedelta, timezone
+
+    if since_iso:
+        since = datetime.fromisoformat(since_iso.replace("Z", "+00:00"))
+    else:
+        since = datetime.now(timezone.utc) - timedelta(hours=first_window_hours)
+    out = []
+    for item in items:
+        stamp = item.get("timestamp")
+        try:
+            when = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        if when >= since:
+            out.append(item)
+    return out
+
+
 def actor_input(cfg: dict, since_iso: str | None) -> dict:
     """The actor's input for one pass: only posts since the last one."""
     base = dict(cfg.get("input") or {})

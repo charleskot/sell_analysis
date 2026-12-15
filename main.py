@@ -437,6 +437,17 @@ def tick(verbose: bool = typer.Option(False, "--verbose", "-v")):
     except Exception as e:
         console.print(f"[yellow]Instagram (Apify) falló:[/yellow] {e}")
 
+    # And the hashtags, where agencies off the list and owners post too
+    try:
+        tags = orchestrator.run_instagram_hashtags()
+        if tags.get("runs"):
+            console.print(
+                f"[green]Instagram #:[/green] {tags['parsed']} pisos · "
+                f"{tags['new']} nuevos · {tags['alerts_sent']} alertas"
+            )
+    except Exception as e:
+        console.print(f"[yellow]Instagram # falló:[/yellow] {e}")
+
     tg_cfg = config.get("alerts", {}).get("telegram", {})
     pulse_minutes = tg_cfg.get("pulse_minutes", 0)
     failure_minutes = tg_cfg.get("failure_notice_minutes", 60)
