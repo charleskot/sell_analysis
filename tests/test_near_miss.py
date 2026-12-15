@@ -64,7 +64,7 @@ def test_missing_by_more_than_a_little_is_still_refused(home):
 
 
 def test_two_misses_is_not_a_near_miss(home):
-    assert casi(home, area_m2=62, rooms=1, price=210000) is None
+    assert casi(home, area_m2=55, rooms=1, price=180000) is None
 
 
 def test_hard_limits_are_never_eased(home):

@@ -65,8 +65,8 @@ def test_above_the_stretch_ceiling_nothing_passes(home):
 
 # ── Size ──────────────────────────────────────────────────────────────────
 
-def test_under_65_square_metres_is_refused(home):
-    assert not ok(home, area_m2=63)[0]
+def test_under_60_square_metres_is_refused(home):
+    assert not ok(home, area_m2=58)[0]
 
 
 # ── Lift, or a low enough walk-up ─────────────────────────────────────────
@@ -181,11 +181,12 @@ def test_a_barri_is_not_the_district_habitaclia_appends(home):
     assert ok(home, district="Guinardó (Horta G")[0]
 
 
-def test_70_square_metres_and_300000_euros_pass(home):
-    # 18 November: "más de 70 m²"
+def test_60_square_metres_and_300000_euros_pass(home):
+    # 18 November: "más de 70 m²"; 15 December: "baja a 60m2 a partir de ahora"
     assert ok(home, area_m2=71)[0]
+    assert ok(home, area_m2=61)[0]
     assert ok(home, price=298000)[0]
-    assert not ok(home, area_m2=66)[0]
+    assert not ok(home, area_m2=58)[0]
 
 
 # ── 2 November: up to 350.000 € round Maragall and the Sagrada Família ────
