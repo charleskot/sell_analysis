@@ -49999,7 +49999,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_c608652a-c7f5-4d62-9063-326b
 INSERT INTO "investment_metrics" VALUES('habitaclia_7f1ef261-2a00-45fd-9d85-8c709d7383eb',4.74,3.55,3.55,28.1,1278.0,323680.0,40.8,'{"gross_yield_score": 44.8, "price_per_m2_score": 31.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.0, "total": 40.8}','2026-12-20 23:01:13.546321');
 INSERT INTO "investment_metrics" VALUES('habitaclia_bf9fc614-1cc5-4856-8eaa-c350ef88ab64',4.74,3.55,3.55,28.1,1278.0,323680.0,40.8,'{"gross_yield_score": 44.8, "price_per_m2_score": 31.9, "location_score": 50.0, "condition_score": 50.0, "roi_score": 21.0, "total": 40.8}','2026-12-20 23:01:13.550575');
 INSERT INTO "investment_metrics" VALUES('habitaclia_978cd093-7c51-4a1e-9697-36cc1534d909',4.94,3.7,3.7,27.0,1314.0,319200.0,45.4,'{"gross_yield_score": 48.8, "price_per_m2_score": 43.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.0, "total": 45.4}','2026-12-20 23:01:38.640926');
-INSERT INTO "investment_metrics" VALUES('idealista_113291529',4.12,3.09,3.09,32.4,1134.0,330400.0,38.6,'{"gross_yield_score": 32.4, "price_per_m2_score": 44.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.8, "total": 38.6}','2026-12-20 23:05:26.961265');
+INSERT INTO "investment_metrics" VALUES('idealista_113291529',4.12,3.09,3.09,32.4,1134.0,330400.0,38.6,'{"gross_yield_score": 32.4, "price_per_m2_score": 44.3, "location_score": 50.0, "condition_score": 50.0, "roi_score": 11.8, "total": 38.6}','2026-12-20 23:08:35.069228');
 INSERT INTO "investment_metrics" VALUES('pisos_70074922847_108700',4.12,3.09,3.09,32.4,1134.0,330400.0,35.8,'{"gross_yield_score": 32.4, "price_per_m2_score": 45.0, "location_score": 50.0, "condition_score": 20.0, "roi_score": 11.8, "total": 35.8}','2026-12-14 16:45:13.058667');
 INSERT INTO "investment_metrics" VALUES('pisos_70051516960_105000',4.51,3.38,3.38,29.6,1242.0,330400.0,43.5,'{"gross_yield_score": 40.2, "price_per_m2_score": 50.7, "location_score": 50.0, "condition_score": 50.0, "roi_score": 17.6, "total": 43.5}','2026-12-14 17:02:14.615230');
 INSERT INTO "investment_metrics" VALUES('pisos_70094307349_105000',4.58,3.44,3.44,29.1,1368.0,358400.0,51.5,'{"gross_yield_score": 41.6, "price_per_m2_score": 80.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 18.8, "total": 51.5}','2026-12-14 17:02:14.619314');
@@ -53666,6 +53666,7 @@ INSERT INTO "investment_metrics" VALUES('habitaclia_26096004038287',6.33,4.74,4.
 INSERT INTO "investment_metrics" VALUES('idealista_113344439',5.03,3.78,3.78,26.5,1386.0,330400.0,43.8,'{"gross_yield_score": 50.5, "price_per_m2_score": 34.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 25.6, "total": 43.8}','2026-12-20 21:13:57.272968');
 INSERT INTO "investment_metrics" VALUES('idealista_109691625',4.96,3.72,3.72,26.9,1476.0,357280.0,54.0,'{"gross_yield_score": 49.2, "price_per_m2_score": 77.4, "location_score": 50.0, "condition_score": 50.0, "roi_score": 24.4, "total": 54.0}','2026-12-20 22:22:48.076225');
 INSERT INTO "investment_metrics" VALUES('habitaclia_4b8f3c00-14f7-4ed7-b739-0a0e19efa272',12.1,9.07,9.07,11.0,1530.0,151760.0,85.0,'{"gross_yield_score": 100.0, "price_per_m2_score": 100.0, "location_score": 50.0, "condition_score": 50.0, "roi_score": 100.0, "total": 85.0}','2026-12-20 22:04:09.314776');
+INSERT INTO "investment_metrics" VALUES('idealista_113350972',3.9,2.92,2.92,34.2,1160.0,357280.0,31.1,'{"gross_yield_score": 28.0, "price_per_m2_score": 21.2, "location_score": 50.0, "condition_score": 50.0, "roi_score": 9.7, "total": 31.1}','2026-12-20 23:08:35.052616');
 CREATE TABLE listings (
 	id VARCHAR NOT NULL, 
 	portal VARCHAR NOT NULL, 
@@ -234097,7 +234098,7 @@ Sant Martí, Barcelona Capital
 73 m²
 3 hab.
 1 baños','[]',NULL,'[]','2026-12-11 23:46:19.676546','2026-12-20 23:01:38.638198',1);
-INSERT INTO "listings" VALUES('idealista_113291529','idealista','113291529','https://www.idealista.com/inmueble/113291529/','Piso en La Font de la Guatlla, Barcelona',295000.0,63.0,4.68253968253968287e+03,2,NULL,'1',NULL,NULL,NULL,'la font de la guatlla','barcelona',NULL,'https://www.idealista.com/inmueble/113291529/?utm_medium=email&utm_campaign=express_priceDrop_sale_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-20T232149&utm_link=propertyLowPricePhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&utm_notification_id=106171b9-bc78-41ed-bad3-397d35dd51aa" target="_blank"> | | | | | | | | | | | | | | Ver 20 fotos | | | | | | | | | | | | | | Piso en La Font de la Guatlla, Barcelona | | | | | | | | | | | | | | | 295.000€ ↓5% | | 280.000 € 4.683 €/m² | | 2 hab. 63 m² 1ª planta exterior','[]',NULL,'[]','2026-12-11 23:49:15.611356','2026-12-20 23:05:26.882737',1);
+INSERT INTO "listings" VALUES('idealista_113291529','idealista','113291529','https://www.idealista.com/inmueble/113291529/','Piso en La Font de la Guatlla, Barcelona',295000.0,63.0,4.68253968253968287e+03,2,NULL,'1',NULL,NULL,NULL,'la font de la guatlla','barcelona',NULL,'https://www.idealista.com/inmueble/113291529/?utm_medium=email&utm_campaign=express_priceDrop_sale_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-20T232149&utm_link=propertyLowPricePhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&utm_notification_id=106171b9-bc78-41ed-bad3-397d35dd51aa" target="_blank"> | | | | | | | | | | | | | | Ver 20 fotos | | | | | | | | | | | | | | Piso en La Font de la Guatlla, Barcelona | | | | | | | | | | | | | | | 295.000€ ↓5% | | 280.000 € 4.683 €/m² | | 2 hab. 63 m² 1ª planta exterior','[]',NULL,'[]','2026-12-11 23:49:15.611356','2026-12-20 23:08:35.063418',1);
 INSERT INTO "listings" VALUES('pisos_70074922847_108700','pisos','70074922847_108700','https://www.pisos.com/comprar/piso-la_font_de_la_guatlla08004-70074922847_108700/','Piso en La Font de la Guatlla',295000.0,63.0,4.68253968253968287e+03,2,1,'1ª planta','reformar',NULL,NULL,'la font de la guatlla','barcelona',NULL,'Referencia: 1103568
 
 ¡Oportunidad de venta! Acogedor piso reformado en sants-montjuïc, a un paso de plaza españa
@@ -257984,6 +257985,7 @@ Horta - Guinardó, Barcelona Capital
 85 m²
 2 hab.
 2 baños','[]',NULL,'[]','2026-12-20 21:30:16.562473','2026-12-20 22:04:09.311685',1);
+INSERT INTO "listings" VALUES('idealista_113350972','idealista','113350972','https://www.idealista.com/inmueble/113350972/','Piso en Gorg, Badalona',319000.0,80.0,3987.5,3,NULL,'4',NULL,NULL,NULL,'gorg','badalona',NULL,'https://www.idealista.com/inmueble/113350972/?utm_medium=email&utm_campaign=express_newAd_sale_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-21T000716&utm_link=propertyNewPhoto&utm_recipient_id=JGowRyE0F2b9Qxc/0kUcxFHh0TsyIioZ9ccuY0WP3NE=&utm_notification_id=af82982f-1d24-4237-8d26-b10b71a55e52" target="_blank"> | | | | | | | | | | | | | | Ver 23 fotos | | | | | | | | | | | | | | Piso en Gorg, Badalona | | | | | | | | | | | | | | | 319.000 € 3.988 €/m² | | 3 hab. 80 m² 4ª planta con ascensor | | | | | | | | | | | | | | | | Descubr','[]',NULL,'[]','2026-12-20 23:08:34.967307','2026-12-20 23:08:34.967307',1);
 CREATE TABLE rent_zone_averages (
 	id INTEGER NOT NULL, 
 	district VARCHAR, 
@@ -257999,7 +258001,7 @@ CREATE TABLE telegram_state (
 	updated_at DATETIME, 
 	PRIMARY KEY ("key")
 );
-INSERT INTO "telegram_state" VALUES('gmail_last_internal_date_ms','1797805310000','2026-12-20 22:22:48.046886');
+INSERT INTO "telegram_state" VALUES('gmail_last_internal_date_ms','1797808037000','2026-12-20 23:08:34.958348');
 INSERT INTO "telegram_state" VALUES('last_update_id','832113681','2026-08-19 10:43:00.824849');
 INSERT INTO "telegram_state" VALUES('last_pulse_at','2026-08-15T16:31:12.296296+00:00','2026-08-15 16:31:12.296310');
 INSERT INTO "telegram_state" VALUES('sent_today','{"day": "2026-12-20", "counts": {"control": 1, "fallo": 1, "piso": 1}}','2026-12-20 16:48:04.911170');
