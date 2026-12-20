@@ -21,7 +21,7 @@ class Orchestrator:
 
         self.config = {"apify": {"idealista": {"enabled": True, "input": {"locations": ["Badalona"]}}}}
         self.pulses = []
-        self.alerter = SimpleNamespace(send_pulse=lambda error=None, stats=None: self.pulses.append(error) or True)
+        self.alerter = SimpleNamespace(send_pulse=lambda error=None, stats=None, **_: self.pulses.append(error) or True)
         self._run_apify = PipelineOrchestrator._run_apify.__get__(self)
         self._warn_once = PipelineOrchestrator._warn_once.__get__(self)
         self._APIFY_SOURCES = PipelineOrchestrator._APIFY_SOURCES

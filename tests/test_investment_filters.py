@@ -834,7 +834,7 @@ class _Orchestrator:
         self._warn_if_reader_failing = PipelineOrchestrator._warn_if_reader_failing.__get__(self)
         self.config = {}       # defaults: must_read_portals = habitaclia, fotocasa
         self.alerter = type("A", (), {"pulses": [], "send_pulse":
-                                      lambda me, stats=None, error=None: me.pulses.append(error) or True})()
+                                      lambda me, stats=None, error=None, **_: me.pulses.append(error) or True})()
         self._page = page
         self.profile_matcher = ProfileMatcher({"search_profiles": [INVERSION]})
         self._matches = matches

@@ -231,3 +231,16 @@ def test_a_town_without_barrio_is_just_the_town():
 def test_an_unverified_flat_says_so_on_the_phone():
     _, body = TelegramAlerter._push_text(FLAT, {"unverified": True})
     assert "sin verificar" in body
+
+
+def test_a_warning_headline_names_what_broke():
+    """An unreadable advert page arrived as "falla la lectura del correo"
+    (20 December) while the mailbox was fine: the headline is now the
+    caller's, and only the mailbox keeps the mailbox's."""
+    from alerts.telegram_bot import TelegramAlerter
+
+    fichas = TelegramAlerter({})._pulse_text(None, "No he podido leer 30 fichas hoy",
+                                             "no puedo leer las fichas de los pisos")
+    assert "no puedo leer las fichas" in fichas
+    assert "correo" not in fichas
+    assert "falla la lectura del correo" in TelegramAlerter({})._pulse_text(None, "Gmail 401")

@@ -617,7 +617,8 @@ class TelegramAlerter:
         except Exception as e:
             logger.debug(f"editMessageReplyMarkup failed: {e}")
 
-    def send_pulse(self, stats: dict | None = None, error: str | None = None) -> bool:
+    def send_pulse(self, stats: dict | None = None, error: str | None = None,
+                   title: str = "falla la lectura del correo") -> bool:
         """Proof of life, whether or not there is anything to report.
 
         Silence is ambiguous: a quiet mailbox and a dead bot read exactly
@@ -627,15 +628,18 @@ class TelegramAlerter:
         """
         if not self._can_notify():
             return False
-        return bool(self._send_sync(self._pulse_text(stats, error), kind="fallo"))
+        return bool(self._send_sync(self._pulse_text(stats, error, title), kind="fallo"))
 
-    def _pulse_text(self, stats: dict | None, error: str | None) -> str:
+    def _pulse_text(self, stats: dict | None, error: str | None,
+                    title: str = "falla la lectura del correo") -> str:
         from datetime import datetime
 
         now = datetime.now().strftime("%H:%M")
         if error:
-            return (f"🔴 <b>{now}</b> · sigo en marcha, pero <b>falla la lectura del "
-                    f"correo</b>\n<i>{self._esc(error)}</i>")
+            # The headline names what broke: an unreadable advert page once
+            # arrived as "falla la lectura del correo" while the mailbox was fine.
+            return (f"🔴 <b>{now}</b> · sigo en marcha, pero <b>{self._esc(title)}</b>"
+                    f"\n<i>{self._esc(error)}</i>")
 
         stats = stats or {}
         alerts = stats.get("alerts_sent") or 0

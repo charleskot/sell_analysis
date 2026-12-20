@@ -555,6 +555,7 @@ class PipelineOrchestrator:
                 reason = (f"{stats['errors']} búsquedas fallaron" if stats["errors"]
                           else "todas las páginas vinieron vacías")
                 if self.alerter.send_pulse(
+                        title="falla el navegador de Habitaclia",
                         error=f"Habitaclia: el navegador no encuentra ningún piso en "
                               f"{len(cfg['searches'])} búsquedas ({reason}). Puede que "
                               f"hayan cambiado la web o bloqueado el acceso."):
@@ -1594,7 +1595,7 @@ class PipelineOrchestrator:
         set_verify_verdict(lid, "limpia")
         return listing, metrics
 
-    def _warn_once(self, key: str, text: str) -> bool:
+    def _warn_once(self, key: str, text: str, title: str = "falla Apify") -> bool:
         """A problem told to the phone at most once a day per kind."""
         from datetime import datetime, timezone
         from models.db import get_telegram_state, set_telegram_state
@@ -1603,7 +1604,7 @@ class PipelineOrchestrator:
         if get_telegram_state(f"aviso_{key}_dia", "") == today:
             return False
         try:
-            if self.alerter.send_pulse(error=text):
+            if self.alerter.send_pulse(error=text, title=title):
                 set_telegram_state(f"aviso_{key}_dia", today)
                 return True
         except Exception as e:
@@ -1625,6 +1626,7 @@ class PipelineOrchestrator:
             today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
             if count >= threshold and get_telegram_state("reader_failing_notice_day", "") != today:
                 if self.alerter.send_pulse(
+                        title="no puedo leer las fichas de los pisos",
                         error=f"No he podido leer {count} fichas hoy: esos pisos quedan "
                               f"retenidos sin avisarte. Puede que el lector de páginas esté "
                               f"fallando y me esté perdiendo pisos."):
