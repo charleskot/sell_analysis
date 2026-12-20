@@ -35,7 +35,7 @@ class _Alerter:
         self.sent.append(listing_id)
         return True
 
-    def send_pulse(self, stats=None, error=None):
+    def send_pulse(self, stats=None, error=None, **_):
         return True
 
 
@@ -217,7 +217,7 @@ class _PulseAlerter(_Alerter):
         super().__init__()
         self.pulses = []
 
-    def send_pulse(self, stats=None, error=None):
+    def send_pulse(self, stats=None, error=None, **_):
         self.pulses.append(error)
         return True
 

@@ -45,8 +45,55 @@ _DESCRIPTION_SELECTORS = [
 _MAX_CHARS = 4000
 
 
+def fetch_page_text_direct(url: str) -> str | None:
+    """The advert page's visible text, read straight from the portal.
+
+    Habitaclia answers the runner with the whole page, and its advert text
+    is in it. On 20 December the public reader below started answering 401
+    to every request; for four hours every Habitaclia flat was held as
+    unreadable although the page itself was there all along. So the page is
+    asked for first, and the reader is only the fallback for the portals
+    that refuse the runner (Idealista, Fotocasa).
+
+    Like the reader's text, this includes the portal's own navigation, so it
+    is used only to scan for disqualifying wording and for the header's
+    barri and floor, never as the flat's description.
+    """
+    if not url or not url.startswith("http"):
+        return None
+    try:
+        import requests
+        from bs4 import BeautifulSoup
+    except ImportError:
+        return None
+    try:
+        resp = requests.get(url, headers=_HEADERS, timeout=TIMEOUT_SECONDS,
+                            allow_redirects=True, proxies=_proxies())
+    except Exception as e:
+        logger.info(f"enrich: lectura directa falló para {url[:60]}: {e}")
+        return None
+    # A refusal, or an anti-bot interstitial served as a small 200
+    if resp.status_code != 200 or len(resp.text) < 20_000:
+        logger.info(f"enrich: lectura directa {resp.status_code}, {len(resp.text)} bytes")
+        return None
+    try:
+        soup = BeautifulSoup(resp.text, "lxml")
+    except Exception:
+        return None
+    for tag in soup(["script", "style", "noscript", "template", "svg"]):
+        tag.decompose()
+    text = soup.get_text("\n", strip=True)
+    # A page built in the browser carries almost no text in its HTML: that
+    # is not the advert, and the reader may still manage it
+    if len(text) < 1_000:
+        logger.info(f"enrich: lectura directa sin texto ({len(text)} caracteres)")
+        return None
+    return text[:20_000]
+
+
 def fetch_page_text_fallback(url: str) -> str | None:
-    """Read a blocked listing page through the public r.jina.ai reader.
+    """Read a listing page: straight from the portal, else through the
+    public r.jina.ai reader.
 
     Habitaclia, Idealista and Fotocasa refuse the runner's address, so the
     advert that says "NO SE PUEDE VISITAR" in capitals was unreadable and
@@ -60,6 +107,9 @@ def fetch_page_text_fallback(url: str) -> str | None:
     """
     if not url or not url.startswith("http"):
         return None
+    direct = fetch_page_text_direct(url)
+    if direct:
+        return direct
     import time
 
     import requests
@@ -165,6 +215,13 @@ def fetch_description(url: str) -> str | None:
     own = soup.select_one(".description__content")
     if own and len(own.get_text(strip=True)) > 80:
         return re.sub(r"\s+", " ", own.get_text(" ", strip=True))[:_MAX_CHARS]
+    # Habitaclia's redesign (December 2026) dropped .desctext; the advert is
+    # now the one pre-wrapped paragraph in <main>, and its meta description
+    # is only "… Consulta los detalles en habitaclia."
+    if "habitaclia." in url:
+        own = soup.select_one("main p.whitespace-pre-wrap")
+        if own and len(own.get_text(strip=True)) > 40:
+            return re.sub(r"\s+", " ", own.get_text(" ", strip=True))[:_MAX_CHARS]
 
     meta = soup.find("meta", attrs={"name": "description"})
     if meta and meta.get("content") and len(meta["content"]) > 60:
