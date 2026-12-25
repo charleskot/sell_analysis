@@ -2217,11 +2217,25 @@ class PipelineOrchestrator:
         The condition still gets read from the advert, so these listings go
         through the same page verification as everything else.
         """
+        from analysis.metrics import compute_leverage
+
         text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
-        return {
+        metrics = {
             "condition_unknown": not bool(CONDITION_WORDS.search(text)),
             "metrics_unavailable": True,
         }
+        # What it takes to buy it needs the price alone
+        financing = self.config.get("financing") or {}
+        costs = self.config.get("analysis", {}).get("purchase_costs_pct", {})
+        if listing.get("price") and financing.get("ltv_pct"):
+            money = compute_leverage(
+                price=listing["price"], monthly_rent=0, expense_ratio=0,
+                purchase_costs_pct=costs.get((listing.get("city") or "").lower(),
+                                             costs.get("default", 0.10)),
+                ltv_pct=financing["ltv_pct"], annual_rate_pct=financing.get("annual_rate_pct", 3.0),
+                years=financing.get("years", 30))
+            metrics.update({k: money[k] for k in ("cash_needed", "monthly_payment") if k in money})
+        return metrics
 
     def _compute_metrics(self, listing: dict) -> dict | None:
         if self.mode == "residence":

@@ -30,6 +30,35 @@ def test_the_notification_says_what_decides_a_flat():
     assert "ascensor" in body
 
 
+def test_the_notification_says_the_cash_it_takes():
+    """The search went up to 350.000 € and no card said that takes 73.500 €."""
+    import yaml
+    from analysis.metrics import compute_leverage
+
+    cfg = yaml.safe_load(open("config.yaml"))
+    fin = cfg["financing"]
+    money = compute_leverage(price=275000, monthly_rent=0, expense_ratio=0,
+                             purchase_costs_pct=cfg["analysis"]["purchase_costs_pct"]["barcelona"],
+                             ltv_pct=fin["ltv_pct"], annual_rate_pct=fin["annual_rate_pct"],
+                             years=fin["years"])
+    _, body = TelegramAlerter._push_text({**FLAT, "price": 275000}, money)
+    assert "Necesitas 58.000 € · hipoteca 1.040 €/mes" in body
+    _, body = TelegramAlerter._push_text(FLAT, {**money, "needs_reform": True})
+    assert "con la reforma" in body
+    assert "Necesitas" not in TelegramAlerter._push_text(FLAT, {})[1]
+
+
+def test_a_flat_without_surface_still_says_the_cash():
+    from types import SimpleNamespace
+    from scheduler.jobs import PipelineOrchestrator
+
+    me = SimpleNamespace(config={"financing": {"ltv_pct": 90, "annual_rate_pct": 3.0, "years": 30},
+                                 "analysis": {"purchase_costs_pct": {"default": 0.11}}})
+    metrics = PipelineOrchestrator._minimal_metrics(me, {"price": 300000, "city": "montgat"})
+    assert metrics["cash_needed"] == 63000 and metrics["metrics_unavailable"]
+    assert "cash_needed" not in PipelineOrchestrator._minimal_metrics(me, {"price": None})
+
+
 def test_a_stated_walkup_is_named_as_such():
     _, body = TelegramAlerter._push_text({**FLAT, "title": "Piso sin ascensor"}, {})
     assert "sin ascensor" in body
