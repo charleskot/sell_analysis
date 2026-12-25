@@ -290,6 +290,7 @@ class TasteJudge:
         self.config = config
         self.cfg = _cfg(config)
         self._client = None
+        self.out_of_credit = False    # the API said so during this run
 
     @property
     def enabled(self) -> bool:
@@ -336,19 +337,24 @@ class TasteJudge:
         if twin:
             _store_verdict(lid, {**twin, "gemelo": True})
             return twin
-        if not self.enabled:
+        if not self.enabled or self.out_of_credit:
             return None
         from models.db import bump_daily, daily_counters
 
         cap = self.cfg.get("max_per_day", 40) + (self.cfg.get("focus_extra_per_day", 0) if priority else 0)
         if daily_counters().get("juez_llamadas", 0) >= cap:
             return None
-        bump_daily("juez_llamadas")
         try:
             answer = self._ask(listing)
         except Exception as e:
             logger.warning(f"juez: no pude juzgar {lid}: {e}")
+            # An unanswered call costs nothing, so it leaves the day's cap
+            # alone: on 24 and 25 December seventy refusals for lack of
+            # credit used it up, and topping up would not have helped until
+            # the next day.
+            self.out_of_credit = "credit balance" in str(e).lower()
             return None
+        bump_daily("juez_llamadas")
         if answer is None:
             return None
         score = max(0, min(10, int(answer.get("puntuacion", 0))))

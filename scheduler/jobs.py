@@ -1268,7 +1268,7 @@ class PipelineOrchestrator:
             if was_similar_listing_sent(listing.get("city"), listing.get("price"),
                                         listing.get("area_m2"), listing.get("district"),
                                         listing.get("rooms"), listing.get("title"),
-                                        floor=listing.get("floor")):
+                                        floor=listing.get("floor"), url=listing.get("url")):
                 continue
             verdict = get_verify_verdict(listing["id"])
             if verdict and verdict[0] == "rechazada":
@@ -1425,6 +1425,13 @@ class PipelineOrchestrator:
                 self.alerter.property_signature(listing)):
             return listing, metrics
         verdict = self.judge.judge(listing, metrics, priority=focus)
+        if self.judge.out_of_credit:
+            self._warn_once(
+                "juez_saldo",
+                "La cuenta de Anthropic se ha quedado sin saldo. Mientras tanto los pisos "
+                "te llegan sin mirar fotos ni estado, así que verás más pisos flojos. "
+                "Se recarga en platform.claude.com, en Billing.",
+                title="el juez de fotos está parado")
         if verdict is None:
             return listing, metrics
         if not self.judge.passes(verdict, focus):
@@ -1689,7 +1696,7 @@ class PipelineOrchestrator:
                     or was_similar_listing_sent(listing.get("city"), listing.get("price"),
                                           listing.get("area_m2"), listing.get("district"),
                                           listing.get("rooms"), listing.get("title"),
-                                        floor=listing.get("floor")):
+                                        floor=listing.get("floor"), url=listing.get("url")):
                 counts["repetidos"] += 1
             elif verdict and verdict[0] == "rechazada":
                 counts["descartados"] += 1

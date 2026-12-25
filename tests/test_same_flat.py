@@ -9,9 +9,13 @@ import pytest
 from models.db import same_flat
 
 
-def L(title, price, area=None, rooms=None, city="barcelona", district=None):
+def L(title, price, area=None, rooms=None, city="barcelona", district=None, floor=None, url=None):
     return {"title": title, "price": price, "area_m2": area, "rooms": rooms,
-            "city": city, "district": district}
+            "city": city, "district": district, "floor": floor, "url": url}
+
+
+def H(slug):
+    return f"https://www.habitaclia.com/comprar/planta-intermedia/{slug}/montigala-sant-crist/badalona/0-1/d"
 
 
 # ── One flat, sent twice before ────────────────────────────────────────────
@@ -72,3 +76,47 @@ def test_without_a_surface_the_price_must_agree_closely():
     a = L("Piso en Navas, Barcelona", 310000, None, 3, district="navas")
     b = L("Piso en Navas, Barcelona", 315000, 72, 3, district="navas")
     assert not same_flat(a, b)
+
+
+# ── Good flats that never went out, December 2026 ──────────────────────────
+#
+# Each passed every filter and the taste judge, and was dropped as a repeat
+# of a different flat.
+
+@pytest.mark.parametrize("a,b", [
+    # The street is only in the address: "en Felip Ii" could be a barrio.
+    (L("Piso con terraza en venta en Carrer de Gènova 61", 249999, 92, 3, "badalona", "montigala",
+       url=H("carrer-de-genova-61")),
+     L("Piso con terraza en venta en Felip Ii", 246800, 90, 3, "badalona", "montigala",
+       url=H("felip-ii"))),
+    (L("Piso con balcón en venta en Passatge de Fortuny 31", 280000, 82, 4, "badalona", "montigala",
+       url=H("passatge-de-fortuny-31")),
+     L("Piso con balcón en venta en ANGEL GUIMERA", 275000, 86, 4, "badalona", "montigala",
+       url=H("angel-guimera"))),
+    # A flat is not a house.
+    (L("Piso en El Camp de l'Arpa del Clot", 350000, 85, 3, district="el camp de l'arpa del clot"),
+     L("Casa con terraza en venta en Passatge de Graziella Pareto", 350000, 90, 3,
+       district="camp de l arpa")),
+    # Big city, round price: one room and a tenth of the surface apart.
+    (L("Piso en El Guinardó", 315000, 63, 3, district="el guinardó"),
+     L("Piso en venta en Calle del Telègraf, El Guinardó, Barcelona", 315000, 72, 4,
+       district="el guinardó")),
+])
+def test_a_good_flat_is_not_dropped_for_another(a, b):
+    assert not same_flat(a, b) and not same_flat(b, a)
+
+
+def test_one_street_spelt_in_two_languages_is_one_street():
+    a = L("Piso en venta en Carrer de Sant Joan de Malta 41", 300000, 70, 3, district="el clot")
+    b = L("Piso en Calle de San Juan de Malta, El Clot, Barcelona", 300000, 70, 3, district="el clot")
+    assert same_flat(a, b) and same_flat(b, a)
+
+
+def test_an_address_without_a_street_says_nothing():
+    from models.db import _street_from_url
+
+    base = "https://www.habitaclia.com/comprar/planta-intermedia"
+    assert _street_from_url(f"{base}/sant-andreu/barcelona-capital/0-1/d") == ""
+    assert _street_from_url(f"{base}/obra-nueva/sant-andreu/barcelona-capital/0-1/d") == ""
+    assert _street_from_url("https://www.pisos.com/comprar/piso-el_guinardo-7_1/") == ""
+    assert _street_from_url(None) == ""
