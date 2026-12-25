@@ -314,6 +314,53 @@ def _street_of(title: str | None) -> str:
     return street if len(street) >= 3 else ""
 
 
+def _street_from_url(url: str | None) -> str:
+    """The street in a Habitaclia address, normalised, or "".
+
+    .../comprar/planta-intermedia/felip-ii/montigala-sant-crist/badalona/<id>/d
+    carries it between the type and the zone, whether or not it says
+    "calle" — a title ending in "venta en Felip Ii" could be a barrio.
+    """
+    from urllib.parse import unquote, urlsplit
+    from analysis.profiles import normalise
+
+    parts = urlsplit(url or "")
+    path = [p for p in unquote(parts.path).split("/") if p]
+    if "habitaclia." not in parts.netloc or len(path) < 3 or path[0] != "comprar" or path[-1] != "d":
+        return ""
+    middle = [p for p in path[2:-2] if p != "obra-nueva"]
+    if len(middle) != 3:                      # street, zone, town
+        return ""
+    slug = normalise(middle[0].replace("-", " "))
+    street = re.sub(r"\s+\d.*$", "", slug).strip()
+    return _street_of(street) or (street if len(street) >= 3 else "")
+
+
+def _street(listing: dict) -> str:
+    return _street_of(listing.get("title")) or _street_from_url(listing.get("url"))
+
+
+def _same_street(a: str, b: str) -> bool:
+    """One name inside the other, or the same one spelt in Catalan and in
+    Spanish: "sant joan de malta" / "san juan de malta"."""
+    from difflib import SequenceMatcher
+
+    return _compatible(a, b) or SequenceMatcher(None, a, b).ratio() >= 0.75
+
+
+_HOUSE_RE = None
+
+
+def _is_house(title: str | None) -> bool | None:
+    """True for a house, False for a flat, None when the title does not say."""
+    global _HOUSE_RE
+    if _HOUSE_RE is None:
+        _HOUSE_RE = re.compile(r"^\s*(?:(casa|chalet|torre|masia|finca rustica)|"
+                               r"(piso|atico|ático|apartamento|estudio))\b", re.I)
+    m = _HOUSE_RE.match(title or "")
+    return None if not m else bool(m.group(1))
+
+
 def _place_hint(listing: dict) -> str:
     """The barrio, or what is left of it in a truncated title.
 
@@ -448,8 +495,16 @@ def same_flat(a: dict, b: dict) -> bool:
     # "Calle de Besalú" and "Calle del Pistó" both asked 325.000 € in Camp
     # de l'Arpa, neither gave its surface, and the barrio-and-price rule
     # alone made them one.
-    sa, sb = _street_of(a.get("title")), _street_of(b.get("title"))
-    if sa and sb and not _compatible(sa, sb):
+    # The street may be only in the address of the advert: "Carrer de Gènova
+    # 61" was taken for "Felip Ii", and never went out.
+    sa, sb = _street(a), _street(b)
+    if sa and sb and not _same_street(sa, sb):
+        return False
+
+    # A house is not a flat: a 2ª planta in Camp de l'Arpa was dropped as a
+    # repeat of a "Casa con terraza" that asked the same 350.000 €.
+    ka, kb = _is_house(a.get("title")), _is_house(b.get("title"))
+    if ka is not None and kb is not None and ka != kb:
         return False
 
     # Two floors that differ by two or more are two flats. Agencies count a
@@ -486,7 +541,11 @@ def same_flat(a: dict, b: dict) -> bool:
     # allows that much. A price that also moved allows less.
     aa, ab = a.get("area_m2"), b.get("area_m2")
     if aa and ab:
-        return abs(aa - ab) / max(aa, ab) <= (0.25 if same_price else 0.12)
+        # In a big city a round price is shared by many flats, so there one
+        # room more *and* a tenth more surface is another flat.
+        one_room_apart = ra is not None and rb is not None and ra != rb
+        loose = same_price and not (big_city and one_room_apart)
+        return abs(aa - ab) / max(aa, ab) <= (0.25 if loose else 0.12)
 
     # One side has no surface: thinner evidence, so ask for more of it.
     return (same_place and dprice <= 0.01
@@ -496,7 +555,7 @@ def same_flat(a: dict, b: dict) -> bool:
 def was_similar_listing_sent(city: str | None, price: float | None,
                              area: float | None, district: str | None = None,
                              rooms: int | None = None, title: str | None = None,
-                             floor: str | None = None) -> bool:
+                             floor: str | None = None, url: str | None = None) -> bool:
     """Whether a flat that is, in all likelihood, this one has gone out.
 
     See same_flat for what "the same" means. Candidates are narrowed by
@@ -506,17 +565,18 @@ def was_similar_listing_sent(city: str | None, price: float | None,
     if not city or city == "desconocido" or not price:
         return False
     me = {"city": city, "price": price, "area_m2": area,
-          "district": district, "rooms": rooms, "title": title, "floor": floor}
+          "district": district, "rooms": rooms, "title": title, "floor": floor, "url": url}
     with session_scope() as conn:
         rows = conn.execute(
             select(listings.c.city, listings.c.district, listings.c.price,
-                   listings.c.area_m2, listings.c.rooms, listings.c.title, listings.c.floor)
+                   listings.c.area_m2, listings.c.rooms, listings.c.title, listings.c.floor,
+                   listings.c.url)
             .select_from(alerts_sent.join(listings, listings.c.id == alerts_sent.c.listing_id))
             .where(listings.c.price.between(price * 0.98, price * 1.02))
         ).fetchall()
-    for c, d, p, a, r, t, f in rows:
+    for c, d, p, a, r, t, f, u in rows:
         if same_flat(me, {"city": c, "district": d, "price": p, "area_m2": a,
-                          "rooms": r, "title": t, "floor": f}):
+                          "rooms": r, "title": t, "floor": f, "url": u}):
             return True
     return False
 
@@ -540,14 +600,14 @@ def was_flat_seen_before(listing: dict, before: datetime) -> bool:
     with session_scope() as conn:
         rows = conn.execute(
             select(listings.c.city, listings.c.district, listings.c.price,
-                   listings.c.area_m2, listings.c.rooms, listings.c.title)
+                   listings.c.area_m2, listings.c.rooms, listings.c.title, listings.c.url)
             .where(listings.c.price.between(price * 0.98, price * 1.02),
                    listings.c.first_seen_at < before,
                    listings.c.id != own_id)
         ).fetchall()
-    for c, d, p, a, r, t in rows:
+    for c, d, p, a, r, t, u in rows:
         if same_flat(listing, {"city": c, "district": d, "price": p, "area_m2": a,
-                               "rooms": r, "title": t}):
+                               "rooms": r, "title": t, "url": u}):
             return True
     return False
 

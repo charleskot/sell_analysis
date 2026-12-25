@@ -130,6 +130,28 @@ def test_the_daily_cap_stops_the_calls(db, monkeypatch):
     assert len(judge._client.calls) == 2          # max_per_day
 
 
+def test_without_credit_it_stops_asking_and_keeps_the_days_calls(db, monkeypatch):
+    """From 23 to 25 December every call was refused for lack of credit, and
+    the refusals alone used up the daily cap."""
+    judge = judge_with(NICE, monkeypatch)
+    good, tries = judge._client, []
+
+    def refuse(**kw):
+        tries.append(1)
+        raise RuntimeError("Error code: 400 - Your credit balance is too low to access the Anthropic API.")
+
+    judge._client = SimpleNamespace(messages=SimpleNamespace(create=refuse))
+    assert judge.judge({**FLAT, "id": "habitaclia_1"}) is None
+    assert judge.judge({**FLAT, "id": "habitaclia_2", "price": 200000.0}) is None
+    assert judge.out_of_credit and len(tries) == 1
+    assert db.daily_counters().get("juez_llamadas", 0) == 0
+
+    # Topped up: the next run has the whole day's calls
+    judge = judge_with(NICE, monkeypatch)
+    judge._client = good
+    assert judge.judge({**FLAT, "id": "habitaclia_1"})["s"] == 8
+
+
 # ── In the pipeline ──────────────────────────────────────────────────────
 
 class _Pipeline:
@@ -154,6 +176,19 @@ def test_verify_passes_the_verdict_on_to_the_notification(db, monkeypatch):
     from alerts.telegram_bot import TelegramAlerter
     _, body = TelegramAlerter._push_text(listing, metrics)
     assert "🧐 8/10 · Reformado y luminoso, calle tranquila" in body
+
+
+def test_running_out_of_credit_is_told_and_the_flat_still_goes_out(db, monkeypatch):
+    judge = judge_with(NICE, monkeypatch)
+
+    def refuse(**kw):
+        raise RuntimeError("Your credit balance is too low to access the Anthropic API.")
+
+    judge._client = SimpleNamespace(messages=SimpleNamespace(create=refuse))
+    pipeline, told = _Pipeline(judge), []
+    pipeline._warn_once = lambda key, text, title="": told.append((key, title))
+    assert pipeline.verify(FLAT, {}) is not None
+    assert told == [("juez_saldo", "el juez de fotos está parado")]
 
 
 def test_a_flat_already_sent_is_not_judged_again(db, monkeypatch):
