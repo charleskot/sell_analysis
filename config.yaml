@@ -550,9 +550,9 @@ analysis:
 
   assumed_expenses_pct: 0.25
   purchase_costs_pct:
-    default: 0.12
+    default: 0.11
     madrid: 0.07
-    barcelona: 0.12       # ITP 10% + notaría, registro y gestoría
+    barcelona: 0.11       # ITP 10% + unos 3.000 € de notaría, registro, gestoría y tasación
     andalucia: 0.09
     valencia: 0.10
   min_yield_alert_pct: 6.0

@@ -215,6 +215,12 @@ class TelegramAlerter:
         elif "ascensor" in text:
             facts.append("ascensor")
         body = " · ".join(facts) or "Nuevo piso que encaja"
+        if metrics.get("cash_needed") and metrics.get("monthly_payment"):
+            # Down payment, taxes and fees: what decides whether he can buy
+            # it. Never his savings, which stay out of a public repository.
+            reform = " con la reforma" if metrics.get("needs_reform") else ""
+            body += (f"\n💶 Necesitas {round(metrics['cash_needed'], -3):,.0f} €{reform} · "
+                     f"hipoteca {round(metrics['monthly_payment'], -1):,.0f} €/mes").replace(",", ".")
 
         reason = metrics.get("match_reason") or ""
         old = metrics.get("price_drop_from") or metrics.get("favourite_from")

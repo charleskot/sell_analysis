@@ -1301,6 +1301,7 @@ def test_a_listing_without_surface_still_reaches_the_matcher():
     from scheduler.jobs import PipelineOrchestrator
 
     orch = object.__new__(PipelineOrchestrator)
+    orch.config = {}
     listing = {"id": "idealista_1", "price": 325000, "rooms": 3, "area_m2": None,
                "city": "barcelona", "district": "el guinardó",
                "title": "Piso en Calle de la Marquesa, El Guinardó, Barcel..."}
@@ -1318,6 +1319,7 @@ def test_a_described_listing_without_surface_is_not_marked_unverified():
     from scheduler.jobs import PipelineOrchestrator
 
     orch = object.__new__(PipelineOrchestrator)
+    orch.config = {}
     metrics = PipelineOrchestrator._minimal_metrics(
         orch, {"title": "Piso reformado", "description": "listo para entrar a vivir"})
     assert metrics["condition_unknown"] is False
@@ -1329,6 +1331,7 @@ def test_an_investment_without_numbers_is_still_rejected():
     from scheduler.jobs import PipelineOrchestrator
 
     orch = object.__new__(PipelineOrchestrator)
+    orch.config = {}
     listing = {"id": "idealista_2", "price": 130000, "rooms": 3, "area_m2": None,
                "city": "badalona", "title": "Piso en Badalona"}
     metrics = PipelineOrchestrator._minimal_metrics(orch, listing)
