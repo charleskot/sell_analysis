@@ -8,6 +8,10 @@ from alerts import budget
 logger = logging.getLogger(__name__)
 
 
+# A complete renovation with VAT, as estimated for a real 82 m² flat: 72.000 €
+_FULL_WORKS_EUR_M2 = 880
+
+
 class TelegramAlerter:
     def __init__(self, config: dict):
         alert_cfg = config.get("alerts", {}).get("telegram", {})
@@ -247,6 +251,12 @@ class TelegramAlerter:
         if judged and judged.get("r"):
             # What the taste judge saw in the photos and the advert
             body += f"\n🧐 {judged.get('s')}/10 · {judged['r']}"
+        if judged and lane == "oportunidad" and judged.get("estado") == "reforma importante" \
+                and "reforma completa" not in reason and listing.get("area_m2"):
+            # The photos ask for the works the advert keeps quiet about
+            works = round(listing["area_m2"] * _FULL_WORKS_EUR_M2, -3)
+            body += f"\n🔨 Por las fotos pide reforma: completa, unos {works:,.0f}".replace(",", ".") \
+                .replace("completa.", "completa,") + " €"
         return title, body
 
     def send_price_drop(self, listing_id: str, listing: dict, metrics: dict,
