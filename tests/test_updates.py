@@ -194,3 +194,17 @@ def test_traps_and_flats_no_longer_listed_are_skipped(db):
     o = _Backlog(trap={"habitaclia_trap"})
     o.send_backlog()
     assert o.alerter.sent == ["habitaclia_ok"]
+
+
+def test_the_wider_lanes_come_after_what_meets_the_search(db):
+    for uid, price in (("lane1", 200000), ("lane2", 205000), ("ok", 290000)):
+        _store(db, uid, price)
+    o = _Backlog()
+    o.config["alerts"]["backlog"].update(per_run=5, lane_reads_per_run=1)
+    o.config["alerts"]["telegram"]["limits"]["per_kind"]["oportunidad"] = 6
+    o.profile_matcher.match = lambda listing, metrics: (
+        [(None, "encaja")] if listing["price"] > 250000 else [])
+    o._near_miss = lambda listing, metrics: [(None, "Oportunidad: 20% más barato")]
+    o.send_backlog()
+    # One paid look at a lane flat per pass; the other waits for the next
+    assert o.alerter.sent == ["habitaclia_ok", "habitaclia_lane1"]

@@ -149,6 +149,46 @@ search_profiles:
       min_discount_pct: 8
       max_discount_pct: 25
 
+    # "Creo que filtras cosas muy duras y perdemos buenas oportunidades.
+    # Aunque no sea exactamente lo que queremos; a veces por precio es
+    # oportunidad" (30 December). Three wider lanes, each named on the
+    # notification and with its own daily budget (alerts…limits).
+    #
+    # Clearly cheaper per m² than its own barri: up to two misses among
+    # price, size, bedrooms, a first floor or another barri. Never a ground
+    # floor, a third without lift, an interior flat or a gutting.
+    oportunidad:
+      min_discount_pct: 12
+      outside_min_discount_pct: 18   # outside his barris it must pay more
+      max_discount_pct: 35           # beyond this it is a trap
+      min_zone_flats: 12             # flats needed to know what the barri asks
+      max_price: 330000
+      zone_max_price: 385000         # where zone_budgets applies
+      works_eur_m2: 400              # light work, taken off the discount
+      area_m2: 5                     # 55 m²
+      rooms: 1
+      min_floor: 1
+      max_misses: 2
+      cities: [barcelona, badalona, hospitalet, sant adria de besos,
+               santa coloma de gramenet, sant joan despi, mataro]
+      # Lowest household income of the metropolitan area (INE), the
+      # criterion already used for the investment search
+      excluded_zones: [sant roc, la salut, la mina, ciutat meridiana, torre baro,
+                       vallbona, trinitat nova, trinitat vella, roquetes]
+    # Right in everything, in his own zone, asking a little over budget:
+    # sellers come down, so it is worth an offer.
+    negociable:
+      over_pct: 10                   # up to 385.000 €
+      min_area_m2: 70                # paying more has to buy a real home
+      max_above_zone_pct: 28         # a renovated flat asks well over the median
+    # "A veces un piso más pequeño pero bien distribuido, para empezar en mi
+    # primera vivienda": in his own zone, cheap in total.
+    pequeno:
+      min_area_m2: 50
+      min_rooms: 1
+      max_price: 270000
+      max_above_zone_pct: 5
+
     # "Quiero buenos pisos iluminados, altos, más de 70 m², para entrar a vivir";
     # lowered to 60 m² on 15 December: "baja a 60m2 a partir de ahora", when
     # too few flats over 70 m² came out in his barris
@@ -440,12 +480,16 @@ alerts:
   # Far under its zone's price per m² is a trap, not a bargain: sold
   # occupied, tenanted, at auction or in ruins, whatever the advert leaves
   # unsaid. "Es normal que si está en 200k es raro."
-  max_below_zone_pct: 25
+  # Up to 35% it can be a real one (30 December), if its advert could be
+  # read and says nothing of the sort; unread, 25% is the limit.
+  max_below_zone_pct: 35
+  max_below_zone_unread_pct: 25
 
   backlog:
     enabled: true
     per_run: 5
     interval_minutes: 60
+    lane_reads_per_run: 3   # new looks at flats from the wider lanes, each paid
     listed_within_days: 3   # seen on the portal this recently: still for sale
 
   # A price drop on a flat that meets the search (at its new price) is sent
@@ -511,6 +555,9 @@ alerts:
       per_kind:
         piso: 20          # a listing that matches and has never been sent
         casi: 5           # a bargain that misses one limit by a little
+        oportunidad: 6    # cheap for its barri, though not what he asked for
+        negociable: 3     # his zone, a little over budget, worth an offer
+        pequeno: 3        # his zone, smaller than asked
         control: 1        # the morning report on yesterday's flats
         stock: 20         # flats on sale since before the bot looked, never sent
         bajada: 15        # price drops on flats that meet the search
@@ -760,6 +807,12 @@ juez:
   model: claude-opus-5-5
   effort: low
   min_score: 5          # in his zone; elsewhere enfoque.others_min_score
+  # The wider lanes (search_profiles…oportunidad, negociable, pequeno): a
+  # good price makes up for a plainer flat; a flat over budget must be good
+  lane_min_score:
+    oportunidad: {focus: 4, others: 5}
+    negociable: {focus: 6, others: 7}
+    pequeno: {focus: 6, others: 7}
   max_photos: 8
   photo_px: 800
   max_per_day: 40        # API calls a day: caps the cost (about 0,05 $ each)
@@ -776,7 +829,10 @@ juez:
     peatonal que una avenida con mucho tráfico. Con ascensor o en planta
     primera o segunda. Nada de bajos ni sótanos. Lo que tiene que ser un
     piso: con luz y alto. No hace falta que esté reformado a estrenar, pero
-    sí que se pueda entrar a vivir.
+    sí que se pueda entrar a vivir. No busco el piso perfecto: a veces no es
+    exactamente lo que quiero, pero por precio es una oportunidad, y es mi
+    primera vivienda. Un piso más pequeño pero bien distribuido también me
+    puede servir para empezar.
 
 # "Quiero que te super enfoques": his own zone first. A flat here goes out
 # with sound and first in the queue, up to the zone budget (350.000 €);
@@ -1136,22 +1192,22 @@ browser_scraping:
         city: santa coloma de gramenet
         district: centre
       # ── Zona 4 · Barcelona ──
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/el-guinardo/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/el-guinardo/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: el guinardo
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/el-baix-guinardo/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/el-baix-guinardo/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: baix guinardo
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/navas/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/navas/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: navas
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/sant-andreu-de-palomar/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/sant-andreu-de-palomar/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: sant andreu
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/la-sagrera/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/la-sagrera/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: la sagrera
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/el-congres-i-els-indians/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-andreu/el-congres-i-els-indians/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: congres
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/el-turo-de-la-peira/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
@@ -1160,10 +1216,10 @@ browser_scraping:
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/vilapicina-i-la-torre-llobeta/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
         city: barcelona
         district: vilapicina
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/el-clot/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/el-clot/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: el clot
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/el-camp-de-l-arpa-del-clot/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/el-camp-de-l-arpa-del-clot/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: camp de l arpa
       # ── Zona 5 · L'Hospitalet ──
@@ -1175,25 +1231,25 @@ browser_scraping:
         city: barcelona
         district: marina del port
       # ── Zona 7 · Maresme, Montgat to Cabrera de Mar (350.000 €) ──
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/montgat/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/montgat/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: montgat
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/el-masnou/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/el-masnou/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: el masnou
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/premia-de-mar/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/premia-de-mar/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: premia de mar
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/vilassar-de-mar/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/vilassar-de-mar/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: vilassar de mar
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/cabrera-de-mar/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/cabrera-de-mar/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: cabrera de mar
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/premia-de-dalt/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/premia-de-dalt/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: premia de dalt
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/vilassar-de-dalt/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/vilassar-de-dalt/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: vilassar de dalt
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/teia/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/teia/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: teia
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/alella/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/alella/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: alella
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/cabrils/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/cabrils/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: cabrils
       # ── Neighbouring barris, added on 30 October ──
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/horta/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
@@ -1208,7 +1264,7 @@ browser_scraping:
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/porta/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
         city: barcelona
         district: porta
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/eixample/sagrada-familia/s?maxPrice=385000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/eixample/sagrada-familia/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: sagrada familia
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/sant-marti-de-provencals/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"

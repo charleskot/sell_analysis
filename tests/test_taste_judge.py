@@ -164,6 +164,7 @@ class _Pipeline:
         self.judge = judge
         self.alerter = SimpleNamespace(already_sent=lambda *a: sent,
                                        property_signature=lambda listing: None)
+        self.profile_matcher = SimpleNamespace(match=lambda listing, metrics: ["encaja"])
 
 
 def test_verify_holds_what_the_judge_turns_down(db, monkeypatch):
@@ -373,3 +374,31 @@ def test_a_flat_far_under_its_zone_is_not_sent(db, monkeypatch):
     assert _Pipeline(judge, config=config).verify(cheap, {}) is None
     fair = {**FLAT, "price": 280000.0, "area_m2": 72.0}             # 3.889 €/m²
     assert _Pipeline(judge, config=config).verify(fair, {}) is not None
+
+
+def test_a_real_bargain_goes_out_only_if_its_advert_was_read(db, monkeypatch):
+    import scheduler.jobs as jobs
+    monkeypatch.setattr(jobs, "zone_market_stats", lambda city, district: {"median": 4000})
+    config = {**FOCUS, "alerts": {**CONFIG["alerts"], "max_below_zone_pct": 35,
+                                  "max_below_zone_unread_pct": 25}}
+    pipeline = _Pipeline(judge_with(NICE, monkeypatch, config=config), config=config)
+    cheap = {**FLAT, "price": 200000.0, "area_m2": 72.0}            # 31% under
+    assert pipeline.verify(cheap, {}) is not None
+    assert pipeline.verify(cheap, {"unverified": True}) is None
+    assert pipeline.verify({**cheap, "price": 180000.0}, {}) is None   # 37% under
+
+
+def test_a_flat_from_a_wider_lane_waits_for_the_judge(db, monkeypatch):
+    config = {"juez": {**CONFIG["juez"], "max_per_day": 0}}
+    pipeline = _Pipeline(judge_with(NICE, monkeypatch, config=config), config=config)
+    assert pipeline.verify(FLAT, {}) is not None
+    assert pipeline.verify(FLAT, {"lane": "oportunidad"}) is None
+
+
+def test_a_flat_turned_down_blind_is_looked_at_again_once(db, monkeypatch):
+    flat = {**FLAT, "portal": "pisos", "id": "pisos_1"}
+    taste_judge._store_verdict("pisos_1", {"s": 3, "ok": False, "fotos": 0, "at": "x"})
+    judge = judge_with(UGLY, monkeypatch)
+    judge.judge(flat)
+    judge.judge(flat)
+    assert len(judge._client.calls) == 1

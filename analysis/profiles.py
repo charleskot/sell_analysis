@@ -17,6 +17,25 @@ logger = logging.getLogger(__name__)
 
 # Starts the reason of a flat sent although it misses one limit by a little.
 NEAR_MISS_PREFIX = "Casi:"
+# The wider lanes, for flats he would want to see although they are not what
+# he asked for: cheap for their zone, a little over budget but open to an
+# offer, or small and well laid out.
+OPPORTUNITY_PREFIX = "Oportunidad:"
+NEGOTIABLE_PREFIX = "Negociable:"
+SMALL_PREFIX = "Pequeño:"
+LANE_PREFIXES = (NEAR_MISS_PREFIX, OPPORTUNITY_PREFIX, NEGOTIABLE_PREFIX, SMALL_PREFIX)
+_LANES = {NEAR_MISS_PREFIX: "casi", OPPORTUNITY_PREFIX: "oportunidad",
+          NEGOTIABLE_PREFIX: "negociable", SMALL_PREFIX: "pequeno"}
+
+
+def lane_of(reason: str | None) -> str | None:
+    """Which lane a match reason came through; None for a full match."""
+    return next((lane for prefix, lane in _LANES.items()
+                 if (reason or "").startswith(prefix)), None)
+
+
+def _euros(n: float) -> str:
+    return f"{n:,.0f}".replace(",", ".")
 
 
 def normalise(text: str | None) -> str:
@@ -355,8 +374,14 @@ class Profile:
             # often truncated by the portal, so match against both. Only the
             # barri itself counts, not the district Habitaclia appends to it:
             # "Carmel (Horta Gui..." is not Horta.
-            where = f"{(district or '').split('(')[0]} {city or ''}"
+            barri = (district or "").split("(")[0].strip()
+            where = f"{barri} {city or ''}"
             if any(_place_matches(d, where) for d in districts):
+                return None
+            # Cut short by the portal, the barri is the start of a wanted one:
+            # Habitaclia's "provençals del po" is Provençals del Poblenou
+            if len(barri) >= 10 and any(normalise(d).startswith(normalise(barri))
+                                        for d in districts):
                 return None
 
         if matched_city:
@@ -532,6 +557,157 @@ class Profile:
 
     def near_miss(self, listing: dict, metrics: dict, zone: dict | None,
                   confirm_ready: bool = False) -> str | None:
+        """Why a flat outside the search is still worth a look, or None.
+
+        "Creo que filtras cosas muy duras a veces y perdemos buenas
+        oportunidades. Aunque no sea exactamente lo que queremos; a veces por
+        precio es oportunidad." Tried from the strictest lane to the widest;
+        the reason says which one, what is missed and what makes up for it.
+        """
+        why = self._casi(listing, metrics, zone, confirm_ready)
+        if why:
+            return why
+        if not listing.get("price") or not listing.get("area_m2") or \
+                self.match(listing, metrics)[0]:
+            return None
+        return (self._opportunity(listing, metrics, zone)
+                or self._negotiable(listing, metrics, zone, confirm_ready)
+                or self._small(listing, metrics, zone))
+
+    _ENTRESUELO_RE = re.compile(r"^\s*en\b|entresuelo|entreplanta|principal", re.I)
+
+    def _in_budget_zone(self, listing: dict) -> bool:
+        """Whether the flat is where `zone_budgets` raises the budget."""
+        return self._budget({**listing})[0] != self.spec.get("max_price")
+
+    def _passes_with(self, listing: dict, metrics: dict, **changes) -> bool:
+        return Profile({**self.spec, "stretch_max_price": None, "zone_budgets": [],
+                        **changes}).match(listing, metrics)[0]
+
+    def _opportunity(self, listing: dict, metrics: dict, zone: dict | None) -> str | None:
+        """A flat clearly cheaper than its own zone, whatever it misses.
+
+        Any barri of the towns in `oportunidad.cities`, a first floor, one
+        bedroom fewer, a few metres fewer, a higher price in his own zone —
+        two of those at most. Light work is allowed when the flat is still
+        cheap after paying for it. Never eased: ground floors, a third floor
+        without lift, interior flats, gutting jobs; occupation and the like
+        are screened from the advert like everywhere else.
+
+        The discount is measured against the barri. In a town searched by
+        barri, the town's median says nothing — every flat in a cheap barri
+        would look like a bargain — so without enough flats there, no.
+        """
+        rules = self.spec.get("oportunidad")
+        if not rules or not zone or zone.get("n", 0) < rules.get("min_zone_flats", 12):
+            return None
+        price, area = listing["price"], listing["area_m2"]
+        city, district = listing.get("city") or "", listing.get("district")
+        by_barri = any(a.get("districts") and _place_matches(a.get("city", ""), city)
+                       for a in self.spec.get("areas") or [])
+        if by_barri and normalise(str(zone.get("scope"))) != normalise(district):
+            return None
+
+        text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
+        works = bool(self._NEEDS_WORK_RE.search(text))
+        median = zone["median"]
+        discount = 100 * (1 - price / area / median)
+        after_works = discount - (100 * rules.get("works_eur_m2", 400) / median if works else 0)
+        outside = bool(self._check_location(city, district))
+        needed = rules.get("outside_min_discount_pct" if outside else "min_discount_pct", 12)
+        if after_works < needed or discount > rules.get("max_discount_pct", 35):
+            return None
+
+        ceiling = rules.get("zone_max_price" if self._in_budget_zone(listing) else "max_price")
+        min_area, min_rooms = self.spec.get("min_area_m2") or 0, self.spec.get("min_rooms") or 0
+        areas = list(self.spec.get("areas") or []) + [{"city": c} for c in rules.get("cities") or []]
+        excluded = (self.spec.get("excluded_zones") or []) + (rules.get("excluded_zones") or [])
+        if not self._passes_with(
+                listing, metrics, max_price=ceiling, areas=areas, excluded_zones=excluded,
+                min_area_m2=min_area - rules.get("area_m2", 5),
+                min_rooms=min_rooms - rules.get("rooms", 1),
+                min_floor=rules.get("min_floor", 1)):
+            return None
+
+        if self._ENTRESUELO_RE.search(str(listing.get("floor") or "")):
+            return None                # a first floor will do; this is not one
+
+        misses = []
+        budget = self._budget(listing)[0]
+        if self._check_price(price, listing):
+            misses.append(f"{_euros(price - budget)} € por encima de tus {_euros(budget)} €")
+        if self._check_size(area):
+            misses.append(f"{area:.0f} m² (pides {min_area})")
+        if self._check_rooms(listing.get("rooms")):
+            misses.append(f"{listing.get('rooms')} hab (pides {min_rooms})")
+        if self._check_floor(listing):
+            misses.append("es un primero")
+        if outside:
+            misses.append("fuera de tus barrios")
+        if len(misses) > rules.get("max_misses", 2):
+            return None
+        why = (f"{OPPORTUNITY_PREFIX} {round(discount)}% más barato por m² que lo normal "
+               f"en {str(zone['scope']).title()}")
+        if misses:
+            why += f". Ojo: {', '.join(misses)}"
+        return why + (". Pide algo de obra" if works else "")
+
+    def _negotiable(self, listing: dict, metrics: dict, zone: dict | None,
+                    confirm_ready: bool) -> str | None:
+        """In his own zone, right in everything but asking a little too much.
+
+        Sellers come down: Espronceda, a fifth floor with lift, renovated, at
+        360.000 €, never reached him for 10.000 € that an offer covers.
+        """
+        rules = self.spec.get("negociable")
+        if not rules or not self._in_budget_zone(listing):
+            return None
+        price, budget = listing["price"], self._budget(listing)[0]
+        ceiling = budget * (1 + rules.get("over_pct", 10) / 100)
+        # Paying more has to buy a real home, not 60 m²
+        if not budget < price <= ceiling or \
+                listing["area_m2"] < rules.get("min_area_m2", 70):
+            return None
+        if zone and price / listing["area_m2"] > \
+                zone["median"] * (1 + rules.get("max_above_zone_pct", 15) / 100):
+            return None
+        text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
+        if self._NEEDS_WORK_RE.search(text) or \
+                (confirm_ready and not self._READY_RE.search(text)):
+            return None
+        if not self._passes_with(listing, metrics, max_price=ceiling):
+            return None
+        return (f"{NEGOTIABLE_PREFIX} pide {_euros(price - budget)} € más que tus "
+                f"{_euros(budget)} €, para hacer oferta")
+
+    def _small(self, listing: dict, metrics: dict, zone: dict | None) -> str | None:
+        """Smaller than asked, cheap in total, in his own zone.
+
+        "A veces un piso más pequeño pero bien distribuido: para empezar en
+        mi primera vivienda igual me lo pienso." Whether it is well laid out
+        is for the taste judge, which is told so.
+        """
+        rules = self.spec.get("pequeno")
+        min_area = self.spec.get("min_area_m2") or 0
+        if not rules or not self._in_budget_zone(listing):
+            return None
+        price, area = listing["price"], listing["area_m2"]
+        if not rules.get("min_area_m2", 50) <= area < min_area:
+            return None
+        if zone and price / area > zone["median"] * (1 + rules.get("max_above_zone_pct", 5) / 100):
+            return None
+        text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
+        if self._NEEDS_WORK_RE.search(text):
+            return None
+        if not self._passes_with(listing, metrics, max_price=rules.get("max_price"),
+                                 min_area_m2=rules.get("min_area_m2", 50),
+                                 min_rooms=rules.get("min_rooms", 1)):
+            return None
+        return (f"{SMALL_PREFIX} {area:.0f} m² (pides {min_area}), "
+                f"por {_euros(price)} € en tu zona")
+
+    def _casi(self, listing: dict, metrics: dict, zone: dict | None,
+              confirm_ready: bool = False) -> str | None:
         """Why a flat that misses one limit by a little is still worth a look.
 
         "Si ves una oportunidad interesante, aunque se pase un poco de los

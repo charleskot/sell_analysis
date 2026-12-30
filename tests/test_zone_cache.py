@@ -72,6 +72,7 @@ def test_the_sweep_reads_only_what_is_new(db, monkeypatch):
     seen = []
     orch._compute_metrics = lambda l: seen.append(l["external_id"]) or {}
     orch._minimal_metrics = lambda l: {}
-    orch.profile_matcher = type("M", (), {"match": lambda self, l, m: []})()
+    orch.profile_matcher = type("M", (), {"match": lambda self, l, m: [],
+                                             "near_miss": lambda self, l, m, z, c=False: []})()
     orch._current_matches(now - timedelta(hours=24))
     assert seen == ["new"]
