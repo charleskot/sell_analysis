@@ -84,7 +84,7 @@ DEFAULT_TASTE = (
 
 # Raised when what the judge is told about a lane changes, so that what the
 # old wording turned down is looked at again
-_LANE_RULES = 2
+_LANE_RULES = 3
 
 
 def _cfg(config: dict) -> dict:
@@ -480,11 +480,12 @@ class TasteJudge:
         reason = (metrics or {}).get("match_reason") or ""
         hint = {
             "oportunidad": "Le llega como oportunidad por precio. Sabe que no cumple todo; lo que "
-                           "está entre avisos ya lo acepta, no lo restes. Aquí lo antiguo no "
-                           "suspende: si se puede entrar a vivir como está y es amplio, exterior y "
-                           "luminoso, es un 5 o más aunque cocina, baño y suelos sean viejos. Por "
-                           "debajo de 5 lo que el dinero no arregla (oscuro, ruidoso, mal repartido, "
-                           "un bajo) y lo que no es habitable sin obra importante.",
+                           "está entre avisos ya lo acepta, no lo restes. Aquí ni lo "
+                           "antiguo ni la reforma suspenden: si el precio es bueno, se reforma. "
+                           "Mira lo que la obra no cambia: si es amplio, exterior, luminoso, alto y "
+                           "bien repartido o fácil de repartir, es un 5 o más aunque los acabados "
+                           "sean malos. Por debajo de 5 lo que el dinero no arregla: oscuro, "
+                           "ruidoso, un bajo, sin posibilidades, o fotos que no enseñan el piso.",
             "negociable": "Se pasa un poco de presupuesto y haría una oferta más baja. Solo merece "
                           "la pena si el piso es bueno de verdad: estado, luz y altura.",
             "pequeno": "Es más pequeño de lo que pide, para empezar como primera vivienda. Lo que "

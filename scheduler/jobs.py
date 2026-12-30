@@ -2,7 +2,7 @@
 import logging
 from datetime import datetime, timezone
 
-from analysis.profiles import NEAR_MISS_PREFIX, lane_of
+from analysis.profiles import NEAR_MISS_PREFIX, Profile, lane_of
 
 logger = logging.getLogger(__name__)
 
@@ -1241,6 +1241,7 @@ class PipelineOrchestrator:
 
         still_listed = now - timedelta(days=cfg.get("listed_within_days", 3))
         max_discount = cfg.get("max_discount_pct", 35)
+        max_works = (self.config.get("alerts") or {}).get("max_below_zone_works_pct", max_discount)
         # Only what was on a portal in the last few days, not the whole
         # history: the sweep over every listing ever stored takes minutes,
         # and this runs inside the loop that reads Habitaclia every ten.
@@ -1283,8 +1284,10 @@ class PipelineOrchestrator:
             # 68 m² in Turó de la Peira is an auction or a tenanted flat
             # whatever its advert leaves unsaid.
             zone = zone_market_stats(listing.get("city"), listing.get("district"))
+            limit = max_works if "reforma completa" in (metrics.get("match_reason") or "") \
+                else max_discount
             if zone and listing.get("area_m2") and listing.get("price") and \
-                    listing["price"] / listing["area_m2"] < zone["median"] * (1 - max_discount / 100):
+                    listing["price"] / listing["area_m2"] < zone["median"] * (1 - limit / 100):
                 continue
             candidates.append(({"listing": listing, "metrics": metrics}, signature))
         # What meets the search first, then the wider lanes; his own zone
@@ -1431,6 +1434,9 @@ class PipelineOrchestrator:
             zone = zone_market_stats(listing.get("city"), listing.get("district"))
             if zone and zone.get("median"):
                 below = 100 * (1 - listing["price"] / listing["area_m2"] / zone["median"])
+            # A flat that asks for a complete renovation is rightly cheaper
+            if Profile.asks_full_works(listing):
+                max_below = alerts_cfg.get("max_below_zone_works_pct", max_below)
             if below > max_below:
                 logger.info(f"{listing.get('id')}: {max_below}% o más por debajo de su zona, descartado")
                 return None

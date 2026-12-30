@@ -156,7 +156,7 @@ search_profiles:
     #
     # Clearly cheaper per m² than its own barri: up to two misses among
     # price, size, bedrooms, a first floor or another barri. Never a ground
-    # floor, a third without lift, an interior flat or a gutting.
+    # floor, a third without lift or an interior flat.
     oportunidad:
       min_discount_pct: 12
       outside_min_discount_pct: 18   # outside his barris it must pay more
@@ -165,6 +165,11 @@ search_profiles:
       max_price: 330000
       zone_max_price: 385000         # where zone_budgets applies
       works_eur_m2: 400              # light work, taken off the discount
+      # A complete renovation, with VAT: allowed when, with it paid, the
+      # flat still costs less than its barri
+      full_works_eur_m2: 880
+      full_works_min_pct: 5
+      full_works_max_discount_pct: 45
       area_m2: 5                     # 55 m²
       rooms: 1
       min_floor: 1
@@ -173,7 +178,7 @@ search_profiles:
                santa coloma de gramenet, sant joan despi, mataro]
       # Lowest household income of the metropolitan area (INE), the
       # criterion already used for the investment search
-      excluded_zones: [sant roc, la salut, la mina, ciutat meridiana, torre baro,
+      excluded_zones: [sant roc, salut badalona, salut lloreda, la mina, ciutat meridiana, torre baro,
                        vallbona, trinitat nova, trinitat vella, roquetes]
     # Right in everything, in his own zone, asking a little over budget:
     # sellers come down, so it is worth an offer.
@@ -484,6 +489,7 @@ alerts:
   # read and says nothing of the sort; unread, 25% is the limit.
   max_below_zone_pct: 35
   max_below_zone_unread_pct: 25
+  max_below_zone_works_pct: 45      # its advert asks for a complete renovation
 
   backlog:
     enabled: true
@@ -832,7 +838,8 @@ juez:
     sí que se pueda entrar a vivir. No busco el piso perfecto: a veces no es
     exactamente lo que quiero, pero por precio es una oportunidad, y es mi
     primera vivienda. Un piso más pequeño pero bien distribuido también me
-    puede servir para empezar.
+    puede servir para empezar. Y si los acabados son malos pero el precio es
+    bueno, se puede reformar.
 
 # "Quiero que te super enfoques": his own zone first. A flat here goes out
 # with sound and first in the queue, up to the zone budget (350.000 €);

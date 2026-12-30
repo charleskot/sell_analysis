@@ -96,7 +96,10 @@ def _contains_word(text: str, part: str) -> bool:
     """
     import re as _re
 
-    return bool(_re.search(r"(?<![a-z0-9])" + _re.escape(part), text))
+    # A very short name is only itself: "clot" starts "La Clota", which is
+    # another barri, in Horta
+    end = r"(?![a-z0-9])" if len(part) <= 4 else ""
+    return bool(_re.search(r"(?<![a-z0-9])" + _re.escape(part) + end, text))
 
 
 class Profile:
@@ -582,6 +585,12 @@ class Profile:
                                 r"\b(?:primera|segunda|tercera|cuarta|quinta|sexta|[uú]ltima)\s+planta\b|"
                                 r"\b[aá]tico\b", re.I)
 
+    @staticmethod
+    def asks_full_works(listing: dict) -> bool:
+        """Whether the advert itself says the flat needs gutting."""
+        text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
+        return bool(Profile._HEAVY_REFORM_RE.search(text))
+
     def _in_budget_zone(self, listing: dict) -> bool:
         """Whether the flat is where `zone_budgets` raises the budget."""
         return self._budget({**listing})[0] != self.spec.get("max_price")
@@ -595,10 +604,12 @@ class Profile:
 
         Any barri of the towns in `oportunidad.cities`, a first floor, one
         bedroom fewer, a few metres fewer, a higher price in his own zone —
-        two of those at most. Light work is allowed when the flat is still
-        cheap after paying for it. Never eased: ground floors, a third floor
-        without lift, interior flats, gutting jobs; occupation and the like
-        are screened from the advert like everywhere else.
+        two of those at most. Work, light or complete, is allowed when the
+        flat is still cheap after paying for it: "los acabados son malos e
+        implica reforma, pero el piso está a buen precio; entonces se puede
+        reformar". Never eased: ground floors, a third floor without lift,
+        interior flats; occupation and the like are screened from the advert
+        like everywhere else.
 
         The discount is measured against the barri. In a town searched by
         barri, the town's median says nothing — every flat in a cheap barri
@@ -615,13 +626,20 @@ class Profile:
             return None
 
         text = " ".join(str(listing.get(k) or "") for k in ("title", "description"))
-        works = bool(self._NEEDS_WORK_RE.search(text))
+        full_works = bool(self._HEAVY_REFORM_RE.search(text))
+        works = full_works or bool(self._NEEDS_WORK_RE.search(text))
         median = zone["median"]
         discount = 100 * (1 - price / area / median)
-        after_works = discount - (100 * rules.get("works_eur_m2", 400) / median if works else 0)
+        works_eur_m2 = (rules.get("full_works_eur_m2", 880) if full_works
+                        else rules.get("works_eur_m2", 400) if works else 0)
+        after_works = discount - 100 * works_eur_m2 / median
         outside = bool(self._check_location(city, district))
-        needed = rules.get("outside_min_discount_pct" if outside else "min_discount_pct", 12)
-        if after_works < needed or discount > rules.get("max_discount_pct", 35):
+        # A completely renovated flat is worth more than the median, so there
+        # it is enough to be under it with the works paid
+        needed = (rules.get("full_works_min_pct", 5) if full_works else
+                  rules.get("outside_min_discount_pct" if outside else "min_discount_pct", 12))
+        most = rules.get("full_works_max_discount_pct" if full_works else "max_discount_pct", 35)
+        if after_works < needed or discount > most:
             return None
 
         ceiling = rules.get("zone_max_price" if self._in_budget_zone(listing) else "max_price")
@@ -632,7 +650,7 @@ class Profile:
                 listing, metrics, max_price=ceiling, areas=areas, excluded_zones=excluded,
                 min_area_m2=min_area - rules.get("area_m2", 5),
                 min_rooms=min_rooms - rules.get("rooms", 1),
-                min_floor=rules.get("min_floor", 1)):
+                min_floor=rules.get("min_floor", 1), reject_heavy_reform=False):
             return None
 
         if self._ENTRESUELO_RE.search(str(listing.get("floor") or "")):
@@ -660,6 +678,9 @@ class Profile:
                f"en {str(zone['scope']).title()}")
         if misses:
             why += f". Ojo: {', '.join(misses)}"
+        if full_works:
+            return why + (f". Pide reforma completa, unos {_euros(round(area * works_eur_m2, -3))} €: "
+                          f"aun así sale un {round(after_works)}% por debajo")
         return why + (". Pide algo de obra" if works else "")
 
     def _negotiable(self, listing: dict, metrics: dict, zone: dict | None,

@@ -67,14 +67,35 @@ def test_the_discount_has_to_pay_for_the_works(home):
     kw = dict(district="navas", floor="1ª planta", description="piso para actualizar, exterior")
     assert lane(home, NAVAS, price=240000, area_m2=80, **kw) is None              # 22% − 10%
     assert lane(home, NAVAS, price=216000, area_m2=80, **kw) == "oportunidad"     # 30% − 10%
-    assert lane(home, NAVAS, price=216000, area_m2=80, district="navas", floor="1ª planta",
-                description="necesita reforma integral") is None
+
+
+def test_a_complete_renovation_is_fine_if_it_still_comes_out_cheaper(home):
+    kw = dict(district="navas", floor="3ª planta", area_m2=80, description="necesita reforma integral")
+    assert lane(home, NAVAS, price=250000, **kw) is None          # 19% under, works are 23%
+    why = home.near_miss(flat(price=208000, **kw), {}, NAVAS)     # 32% under
+    assert "reforma completa, unos 70.000 €" in why and "sale un 9% por debajo" in why
+    assert lane(home, NAVAS, price=150000, **kw) is None          # 51%: something else is wrong
 
 
 def test_the_trap_the_low_income_barris_and_the_far_towns_stay_out(home):
     assert lane(home, price=240000) is None                                       # 41% under
     assert lane(home, zone("trinitat nova", 3000), district="trinitat nova", price=200000) is None
     assert lane(home, zone("centre", 3000), city="sabadell", district="centre", price=200000) is None
+
+
+def test_la_salut_is_two_barris_and_la_clota_is_not_el_clot(home):
+    kw = dict(district="la salut", price=250000, area_m2=80)
+    assert lane(home, zone("la salut", 4500), **kw) == "oportunidad"                 # Gràcia
+    assert lane(home, zone("la salut", 4500), city="badalona", **kw) is None
+    assert home._check_location("barcelona", "la clota")
+    assert home._check_location("barcelona", "el clot") is None
+
+
+def test_the_phone_says_when_the_photos_ask_for_works():
+    judged = {"s": 5, "r": "Amplio y luminoso, acabados viejos", "estado": "reforma importante"}
+    _, body = TelegramAlerter._push_text(flat(), {"lane": "oportunidad", "juez": judged,
+                                                  "match_reason": "Oportunidad: 19% más barato"})
+    assert "🔨 Por las fotos pide reforma: completa, unos 87.000 €" in body
 
 
 def test_a_cheap_barri_is_not_measured_against_the_whole_town(home):
