@@ -201,3 +201,25 @@ def test_what_was_turned_down_by_the_search_is_judged_again_by_its_lane():
     assert judge._outdated(old, "oportunidad") and not judge._outdated(old, None)
     assert not judge._outdated({"s": 6, "ok": True}, "oportunidad")
     assert not judge._outdated({**old, "carril": f"oportunidad:{taste_judge._LANE_RULES}"}, "oportunidad")
+
+
+def test_vilapicina_and_font_den_fargues_are_favourites(home):
+    from analysis.profiles import in_focus
+
+    for barri in ("vilapicina i la torre llobeta", "la font d'en fargues"):
+        spot = {"city": "barcelona", "district": barri}
+        assert home._budget(spot)[0] == 350000 and in_focus(spot, CFG)
+
+
+def test_outside_barcelona_only_the_barris_he_chose(home):
+    z = lambda barri: zone(barri, 3000)
+    kw = dict(price=180000, area_m2=80)
+    for city, barri in (("hospitalet de llobregat", "la florida"), ("badalona", "llefià"),
+                        ("santa coloma de gramenet", "fondo"), ("mataró", "cerdanyola"),
+                        ("sant joan despí", "les planes"), ("cornellà de llobregat", "sant ildefons"),
+                        ("cornellà de llobregat", "sant"), ("esplugues de llobregat", "can vidalet"),
+                        ("barcelona", "raval"), ("barcelona", "el besòs i el maresme")):
+        assert lane(home, z(barri), city=city, district=barri, **kw) is None, barri
+        assert not home.match(flat(city=city, district=barri, **kw), {})[0], barri
+    assert home.match(flat(city="cornellà de llobregat", district="centre", **kw), {})[0]
+    assert home.match(flat(city="sant feliu de llobregat", district="centre", **kw), {})[0]
