@@ -204,6 +204,9 @@ def test_the_wider_lanes_come_after_what_meets_the_search(db):
     o.config["alerts"]["telegram"]["limits"]["per_kind"]["oportunidad"] = 6
     o.profile_matcher.match = lambda listing, metrics: (
         [(None, "encaja")] if listing["price"] > 250000 else [])
+    from analysis.taste_judge import TasteJudge
+
+    o.judge = TasteJudge({})
     o._near_miss = lambda listing, metrics: [(None, "Oportunidad: 20% más barato")]
     o.send_backlog()
     # One paid look at a lane flat per pass; the other waits for the next

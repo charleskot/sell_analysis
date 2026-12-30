@@ -1290,7 +1290,6 @@ class PipelineOrchestrator:
         # What meets the search first, then the wider lanes; his own zone
         # first within each, and then the cheapest
         from analysis.profiles import in_focus
-        from analysis.taste_judge import get_verdict
 
         candidates.sort(key=lambda c: (bool(c[0]["metrics"].get("lane")),
                                        not in_focus(c[0]["listing"], self.config),
@@ -1307,7 +1306,7 @@ class PipelineOrchestrator:
                 # Months of stock enter the lanes at once, and each flat is a
                 # paid look at its photos: a couple an hour, so that the
                 # day's calls stay for what is new.
-                if get_verdict(entry["listing"]["id"]) is None:
+                if self.judge.needs_look(entry["listing"]["id"], lane):
                     if new_lane_reads >= cfg.get("lane_reads_per_run", 3):
                         continue
                     new_lane_reads += 1

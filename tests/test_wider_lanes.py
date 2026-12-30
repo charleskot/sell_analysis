@@ -163,3 +163,20 @@ def test_a_pisos_com_photo_is_found_in_the_size_that_exists(monkeypatch):
     url = "https://fotos.imghs.net/xl-wp/1/2/77f003f5-0581-4787-a80d-89b036c048c7_2026.jpg"
     assert taste_judge._image_block(url)
     assert asked[0] == "xl-wp" and asked[-1] == "fchm-wp"
+
+
+def test_a_private_patio_with_no_floor_stated_is_taken_for_a_ground_floor(home):
+    z = zone("el carmel", 4000)
+    kw = dict(district="el carmel", price=199000, area_m2=72)
+    patio = "Piso de 3 habitaciones con patio privado"
+    assert lane(home, z, floor=None, description=patio, **kw) is None
+    assert lane(home, z, floor=None, description=patio + ", 3ª planta", **kw) == "oportunidad"
+    assert lane(home, z, floor=None, **kw) == "oportunidad"
+
+
+def test_what_was_turned_down_by_the_search_is_judged_again_by_its_lane():
+    judge = taste_judge.TasteJudge(CFG)
+    old = {"s": 4, "ok": False}
+    assert judge._outdated(old, "oportunidad") and not judge._outdated(old, None)
+    assert not judge._outdated({"s": 6, "ok": True}, "oportunidad")
+    assert not judge._outdated({**old, "carril": f"oportunidad:{taste_judge._LANE_RULES}"}, "oportunidad")

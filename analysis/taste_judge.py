@@ -82,6 +82,11 @@ DEFAULT_TASTE = (
 )
 
 
+# Raised when what the judge is told about a lane changes, so that what the
+# old wording turned down is looked at again
+_LANE_RULES = 2
+
+
 def _cfg(config: dict) -> dict:
     return config.get("juez") or {}
 
@@ -139,7 +144,10 @@ def twin_verdict(listing: dict, days: int = 21, min_photos: int = 3) -> dict | N
     except Exception:
         return None
     twins = [verdicts[r["id"]] for r in rows if same_flat(listing, r) and _close_twin(listing, r)]
-    return max(twins, key=lambda v: v.get("fotos") or 0) if twins else None
+    # One judged by a lane's current rules speaks before an older one: the
+    # same flat comes through two dozen agencies, and one look must do
+    return max(twins, key=lambda v: (str(v.get("carril", "")).endswith(f":{_LANE_RULES}"),
+                                     v.get("fotos") or 0)) if twins else None
 
 
 def _close_twin(a: dict, b: dict) -> bool:
@@ -350,10 +358,13 @@ class TasteJudge:
         cached = get_verdict(lid)
         # Turned down with next to no photos, from the portal whose photos the
         # judge could not download: looked at again, once, now that it can
+        # A flat first judged as if it met the search, now shown for its price:
+        # Mandoni, 99 m² with lift 18% under its barri, scored 4 for its floors
+        lane = (metrics or {}).get("lane")
         blind = (listing.get("portal") == "pisos" and cached and not cached.get("ok")
                  and (cached.get("fotos") or 0) < 3 and not cached.get("revisado")
                  and not cached.get("gemelo"))
-        if cached and not blind:
+        if cached and not blind and not self._outdated(cached, lane):
             return cached
         # The same flat, listed by another agency or portal, judged already
         # from its photos: one flat, one verdict. On 11 November a third of
@@ -361,7 +372,7 @@ class TasteJudge:
         # turned down from its Habitaclia photos (2/10) yet sent from its
         # photoless Idealista copy (5/10).
         twin = twin_verdict(listing)
-        if twin:
+        if twin and not self._outdated(twin, lane):
             _store_verdict(lid, {**twin, "gemelo": True})
             return twin
         if not self.enabled or self.out_of_credit:
@@ -397,6 +408,8 @@ class TasteJudge:
         }
         if blind:
             verdict["revisado"] = True
+        if lane:
+            verdict["carril"] = f"{lane}:{_LANE_RULES}"
         _store_verdict(lid, verdict)
         logger.info(f"juez: {lid} {score}/10 ({verdict['estado']}, calle {verdict['calle']}): {verdict['r']}")
         if not verdict["ok"]:
@@ -451,13 +464,27 @@ class TasteJudge:
         return out
 
     @staticmethod
+    def _outdated(verdict: dict, lane: str | None) -> bool:
+        """Turned down by other rules than its lane's: worth one more look."""
+        return bool(lane and not verdict.get("ok")
+                    and verdict.get("carril") != f"{lane}:{_LANE_RULES}")
+
+    def needs_look(self, listing_id: str, lane: str | None) -> bool:
+        """Whether judging this flat would be a new, paid, call."""
+        verdict = get_verdict(listing_id)
+        return verdict is None or self._outdated(verdict, lane)
+
+    @staticmethod
     def _why_shown(metrics: dict | None) -> str:
         """What a flat from a wider lane has going for it, for the judge."""
         reason = (metrics or {}).get("match_reason") or ""
         hint = {
             "oportunidad": "Le llega como oportunidad por precio. Sabe que no cumple todo; lo que "
-                           "está entre avisos ya lo acepta, no lo restes. Juzga si, a ese precio, "
-                           "es una casa en la que se puede vivir y con potencial.",
+                           "está entre avisos ya lo acepta, no lo restes. Aquí lo antiguo no "
+                           "suspende: si se puede entrar a vivir como está y es amplio, exterior y "
+                           "luminoso, es un 5 o más aunque cocina, baño y suelos sean viejos. Por "
+                           "debajo de 5 lo que el dinero no arregla (oscuro, ruidoso, mal repartido, "
+                           "un bajo) y lo que no es habitable sin obra importante.",
             "negociable": "Se pasa un poco de presupuesto y haría una oferta más baja. Solo merece "
                           "la pena si el piso es bueno de verdad: estado, luz y altura.",
             "pequeno": "Es más pequeño de lo que pide, para empezar como primera vivienda. Lo que "

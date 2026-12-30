@@ -576,6 +576,12 @@ class Profile:
 
     _ENTRESUELO_RE = re.compile(r"^\s*en\b|entresuelo|entreplanta|principal", re.I)
 
+    _PATIO_RE = re.compile(r"\bpatio\s+(?:privado|propio|de\s+uso\s+(?:privado|privativo|exclusivo))|"
+                           r"\bjard[ií]n\s+(?:privado|propio)", re.I)
+    _FLOOR_SAID_RE = re.compile(r"\b(?:[1-9]|1\d)\s*[ªº°]|\bplanta\s+(?:alta|\d)|"
+                                r"\b(?:primera|segunda|tercera|cuarta|quinta|sexta|[uú]ltima)\s+planta\b|"
+                                r"\b[aá]tico\b", re.I)
+
     def _in_budget_zone(self, listing: dict) -> bool:
         """Whether the flat is where `zone_budgets` raises the budget."""
         return self._budget({**listing})[0] != self.spec.get("max_price")
@@ -631,6 +637,10 @@ class Profile:
 
         if self._ENTRESUELO_RE.search(str(listing.get("floor") or "")):
             return None                # a first floor will do; this is not one
+        # A garden or a private patio and not a word about the floor: a bajo
+        if not listing.get("floor") and self._PATIO_RE.search(text) and \
+                not self._FLOOR_SAID_RE.search(text):
+            return None
 
         misses = []
         budget = self._budget(listing)[0]
