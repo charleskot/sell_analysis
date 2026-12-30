@@ -188,7 +188,11 @@ def photo_urls(listing: dict, max_photos: int = 8) -> list[str]:
     return _spread(list(dict.fromkeys(urls)), max_photos)
 
 
-# Pisos.com serves each photo in several sizes under one id; "xl" is the large one
+# Pisos.com serves each photo in several sizes under one id; "xl" is the
+# large one. Not every photo exists in every size — the missing ones answer
+# 406 — so the others are tried in turn: asking only for "xl", the judge saw
+# no photo at all of 40 of the 135 flats it judged in December.
+_PISOS_SIZES = ("xl-wp", "fch-wp", "xl", "apps", "fchm-wp", "apps-wp")
 _PISOS_IMG_RE = re.compile(r"https://fotos\.imghs\.net/[a-z-]+/(\d+/\w+/[0-9a-f-]{36}\w*)\.jpg")
 
 
@@ -208,13 +212,26 @@ def _gallery_from_page(url: str) -> list[str]:
     return [u + "?rule=original" for u in dict.fromkeys(_FOTOCASA_IMG_RE.findall(page))]
 
 
+def _photo_response(url: str):
+    """The photo, in the first size the portal has it."""
+    import requests
+
+    urls = [url]
+    if "fotos.imghs.net/" in url:
+        urls = [re.sub(r"imghs\.net/[a-z-]+/", f"imghs.net/{size}/", url) for size in _PISOS_SIZES]
+    resp = None
+    for candidate in urls:
+        resp = requests.get(candidate, headers={"User-Agent": _USER_AGENT}, timeout=20)
+        if resp.status_code < 300 and resp.content:
+            break
+    return resp
+
+
 def _image_block(url: str, max_side: int = 800) -> dict | None:
     """Download one photo and shrink it: the judge needs the look, not the
     pixels, and a smaller photo costs a third of the tokens."""
     try:
-        import requests
-
-        resp = requests.get(url, headers={"User-Agent": _USER_AGENT}, timeout=20)
+        resp = _photo_response(url)
         if resp.status_code >= 300 or not resp.content:
             return None
         data = resp.content
@@ -309,10 +326,15 @@ class TasteJudge:
 
     # ── Judging ──────────────────────────────────────────────────────────
 
-    def passes(self, verdict: dict, focus: bool = True) -> bool:
+    def passes(self, verdict: dict, focus: bool = True, lane: str | None = None) -> bool:
         """Whether a verdict lets the flat go out: the plain threshold in his
-        own zone, a higher one anywhere else while the focus is on."""
+        own zone, a higher one anywhere else while the focus is on. Each of
+        the wider lanes has its own (`lane_min_score`): lower where the price
+        makes up for the flat, higher where the flat must make up for it."""
         score = verdict.get("s") or 0
+        marks = (self.cfg.get("lane_min_score") or {}).get(lane) if lane else None
+        if marks:
+            return score >= int(marks.get("focus" if focus else "others", self.min_score))
         if focus or not (self.config.get("enfoque") or {}).get("enabled"):
             return score >= self.min_score
         return score >= int((self.config.get("enfoque") or {}).get("others_min_score", 7))
@@ -326,7 +348,12 @@ class TasteJudge:
         """
         lid = listing.get("id") or f"{listing.get('portal')}_{listing.get('external_id')}"
         cached = get_verdict(lid)
-        if cached:
+        # Turned down with next to no photos, from the portal whose photos the
+        # judge could not download: looked at again, once, now that it can
+        blind = (listing.get("portal") == "pisos" and cached and not cached.get("ok")
+                 and (cached.get("fotos") or 0) < 3 and not cached.get("revisado")
+                 and not cached.get("gemelo"))
+        if cached and not blind:
             return cached
         # The same flat, listed by another agency or portal, judged already
         # from its photos: one flat, one verdict. On 11 November a third of
@@ -345,7 +372,7 @@ class TasteJudge:
         if daily_counters().get("juez_llamadas", 0) >= cap:
             return None
         try:
-            answer = self._ask(listing)
+            answer = self._ask(listing, metrics)
         except Exception as e:
             logger.warning(f"juez: no pude juzgar {lid}: {e}")
             # An unanswered call costs nothing, so it leaves the day's cap
@@ -368,6 +395,8 @@ class TasteJudge:
             "fotos": answer.get("_fotos", 0),
             "at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         }
+        if blind:
+            verdict["revisado"] = True
         _store_verdict(lid, verdict)
         logger.info(f"juez: {lid} {score}/10 ({verdict['estado']}, calle {verdict['calle']}): {verdict['r']}")
         if not verdict["ok"]:
@@ -386,7 +415,8 @@ class TasteJudge:
         ]
         ideal = self.ideal_profile()
         if ideal:
-            lines += ["", "Lo aprendido de sus valoraciones (su piso ideal):", ideal]
+            lines += ["", "Lo aprendido de sus valoraciones (su piso ideal). Son pocas: te "
+                          "orienta, pero ningún punto suspende un piso por sí solo:", ideal]
         notes = _state_json(_NOTES_KEY, [])
         if notes:
             lines += ["", "Cosas que ha dicho él:"] + [f"- {n}" for n in notes[-15:]]
@@ -397,7 +427,8 @@ class TasteJudge:
             "",
             "Puntúa de 0 a 10 cuánto encaja con él como casa para vivir:",
             "- 8–10: para entrar a vivir, bonito, luminoso, calle agradable.",
-            "- 5–7: correcto; como mucho reforma ligera (pintar, suelos, algún detalle).",
+            "- 5–7: correcto; como mucho reforma ligera (pintar, suelos, algún detalle). Un "
+            "piso cuidado y habitable, aunque se note de otra época, es un 5, no un 4.",
             "- 0–4: pinta feo, viejo u oscuro, pide reforma importante (cocina y baño "
             "antiguos, instalaciones), interior sin luz, en avenida de mucho tráfico, o "
             "las fotos esconden el estado del piso.",
@@ -419,13 +450,30 @@ class TasteJudge:
             out.append(f"{'👍' if r['verdict'] == 'yes' else '👎'} {_facts(r)}{seen}")
         return out
 
-    def _ask(self, listing: dict) -> dict | None:
+    @staticmethod
+    def _why_shown(metrics: dict | None) -> str:
+        """What a flat from a wider lane has going for it, for the judge."""
+        reason = (metrics or {}).get("match_reason") or ""
+        hint = {
+            "oportunidad": "Le llega como oportunidad por precio. Sabe que no cumple todo; lo que "
+                           "está entre avisos ya lo acepta, no lo restes. Juzga si, a ese precio, "
+                           "es una casa en la que se puede vivir y con potencial.",
+            "negociable": "Se pasa un poco de presupuesto y haría una oferta más baja. Solo merece "
+                          "la pena si el piso es bueno de verdad: estado, luz y altura.",
+            "pequeno": "Es más pequeño de lo que pide, para empezar como primera vivienda. Lo que "
+                       "decide es la distribución: sin pasillos perdidos, salón y dormitorio de "
+                       "tamaño normal, luz. Si está mal repartido o agobia, por debajo de 5.",
+        }.get((metrics or {}).get("lane"))
+        return f"Por qué se le enseña: {reason}. {hint}\n" if hint else ""
+
+    def _ask(self, listing: dict, metrics: dict | None = None) -> dict | None:
         max_photos = self.cfg.get("max_photos", 8)
         blocks = [b for b in (_image_block(u, self.cfg.get("photo_px", 800))
                               for u in photo_urls(listing, max_photos)) if b]
         text = (
             f"Anuncio ({listing.get('portal')}): {listing.get('title') or ''}\n"
             f"Datos: {_facts(listing)}\n"
+            f"{self._why_shown(metrics)}"
             f"Fotos adjuntas: {len(blocks)}\n\n"
             f"Descripción del vendedor:\n{(listing.get('description') or '').strip()[:6000]}"
         )

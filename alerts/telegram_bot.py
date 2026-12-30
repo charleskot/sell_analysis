@@ -119,8 +119,9 @@ class TelegramAlerter:
         # One budget for the flat, whichever channels carry it: checked once
         # here so a refusal silences both, and spent once below. Near misses
         # have their own, smaller one so they can never crowd out a real match.
-        kind = ("stock" if metrics.get("backlog")
-                else "casi" if metrics.get("near_miss") else "piso")
+        # So do the wider lanes, on sale since before the bot looked or not.
+        lane = metrics.get("lane") or ("casi" if metrics.get("near_miss") else None)
+        kind = lane or ("stock" if metrics.get("backlog") else "piso")
         allowed, why = budget.check(self._config, kind)
         if not allowed:
             logger.warning(f"Piso {listing_id} NO enviado: {why}")
@@ -189,8 +190,11 @@ class TelegramAlerter:
         # No emoji here: the "house" tag already puts one on the notification.
         money = f"{price:,.0f}".replace(",", ".")
         title = f"{money} € · {place}"
-        if metrics.get("near_miss"):
-            title = f"Casi · {title}"
+        lane = metrics.get("lane") or ("casi" if metrics.get("near_miss") else None)
+        lane_name = {"casi": "Casi", "oportunidad": "💎 Oportunidad", "negociable": "Negociable",
+                     "pequeno": "Pequeño"}.get(lane)
+        if lane_name:
+            title = f"{lane_name} · {title}"
         if metrics.get("focus"):
             title = f"🎯 {title}"
         if metrics.get("favourite_from"):
@@ -230,7 +234,7 @@ class TelegramAlerter:
         elif old and price:
             body += (f"\nAntes {old:,.0f} € → ahora {money} € "
                      f"(+{(price - old) / old * 100:.0f}%)").replace(",", ".")
-        if metrics.get("near_miss"):
+        if lane_name:
             # What it misses, and why it is worth a look all the same
             body += "\n" + reason.split(" · ")[0]
         elif "por encima" in reason:

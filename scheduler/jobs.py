@@ -2,7 +2,7 @@
 import logging
 from datetime import datetime, timezone
 
-from analysis.profiles import NEAR_MISS_PREFIX
+from analysis.profiles import NEAR_MISS_PREFIX, lane_of
 
 logger = logging.getLogger(__name__)
 
@@ -1104,6 +1104,7 @@ class PipelineOrchestrator:
             "matched_purpose": hits[0][0].purpose,
             "match_reason": reason,
             "near_miss": reason.startswith(NEAR_MISS_PREFIX),
+            "lane": lane_of(reason),
         }
 
         score = metrics.get("investment_score", 0) or 0
@@ -1170,7 +1171,8 @@ class PipelineOrchestrator:
         listing, metrics = checked
         metrics = {**metrics, "matched_profiles": " + ".join(p.label for p, _ in hits),
                    "match_reason": hits[0][1],
-                   "near_miss": hits[0][1].startswith(NEAR_MISS_PREFIX)}
+                   "near_miss": hits[0][1].startswith(NEAR_MISS_PREFIX),
+                   "lane": lane_of(hits[0][1])}
         if self.alerter.send_price_drop(listing_id, listing, metrics, old_price):
             stats["alerts_sent"] += 1
             logger.info(f"Bajada {listing_id}: {old_price:.0f} → {listing.get('price'):.0f}")
@@ -1253,8 +1255,12 @@ class PipelineOrchestrator:
         newest: dict = {}
         for listing in rows:
             metrics = self._compute_metrics(listing) or self._minimal_metrics(listing)
-            if not self.profile_matcher.match(listing, metrics):
+            hits = self.profile_matcher.match(listing, metrics) or self._near_miss(listing, metrics)
+            if not hits:
                 continue
+            reason = hits[0][1]
+            metrics = {**metrics, "match_reason": reason, "lane": lane_of(reason),
+                       "near_miss": reason.startswith(NEAR_MISS_PREFIX)}
             signature = self.alerter.property_signature(listing)
             key = signature or f"id:{listing['id']}"
             if key in newest and newest[key][0]["first_seen_at"] >= listing["first_seen_at"]:
@@ -1281,16 +1287,30 @@ class PipelineOrchestrator:
                     listing["price"] / listing["area_m2"] < zone["median"] * (1 - max_discount / 100):
                 continue
             candidates.append(({"listing": listing, "metrics": metrics}, signature))
-        # His own zone first, then cheapest first
+        # What meets the search first, then the wider lanes; his own zone
+        # first within each, and then the cheapest
         from analysis.profiles import in_focus
+        from analysis.taste_judge import get_verdict
 
-        candidates.sort(key=lambda c: (not in_focus(c[0]["listing"], self.config),
+        candidates.sort(key=lambda c: (bool(c[0]["metrics"].get("lane")),
+                                       not in_focus(c[0]["listing"], self.config),
                                        c[0]["listing"].get("price") or 0))
 
-        sent = 0
+        sent = new_lane_reads = 0
         for entry, signature in candidates:
             if sent >= cfg.get("per_run", 5) or not budget.check(self.config, "stock")[0]:
                 break
+            lane = entry["metrics"].get("lane")
+            if lane:
+                if not budget.check(self.config, lane)[0]:
+                    continue
+                # Months of stock enter the lanes at once, and each flat is a
+                # paid look at its photos: a couple an hour, so that the
+                # day's calls stay for what is new.
+                if get_verdict(entry["listing"]["id"]) is None:
+                    if new_lane_reads >= cfg.get("lane_reads_per_run", 3):
+                        continue
+                    new_lane_reads += 1
             checked = self.verify(entry["listing"], entry["metrics"])
             if checked is None:
                 continue
@@ -1401,12 +1421,18 @@ class PipelineOrchestrator:
         """
         from analysis.profiles import in_focus
 
-        # Far under its zone's price is a trap, whatever its advert says
-        max_below = (self.config.get("alerts") or {}).get("max_below_zone_pct")
+        # Far under its zone's price is a trap, whatever its advert says.
+        # Between the two limits it may be a real bargain — "a veces por
+        # precio es oportunidad" — but only once its advert has been read.
+        alerts_cfg = self.config.get("alerts") or {}
+        max_below = alerts_cfg.get("max_below_zone_pct")
+        max_unread = alerts_cfg.get("max_below_zone_unread_pct", max_below)
+        below = 0.0
         if judge and max_below and listing.get("price") and listing.get("area_m2"):
             zone = zone_market_stats(listing.get("city"), listing.get("district"))
-            if zone and zone.get("median") and \
-                    listing["price"] / listing["area_m2"] < zone["median"] * (1 - max_below / 100):
+            if zone and zone.get("median"):
+                below = 100 * (1 - listing["price"] / listing["area_m2"] / zone["median"])
+            if below > max_below:
                 logger.info(f"{listing.get('id')}: {max_below}% o más por debajo de su zona, descartado")
                 return None
 
@@ -1414,6 +1440,17 @@ class PipelineOrchestrator:
         if checked is None or not judge:
             return checked
         listing, metrics = checked
+        if max_unread and below > max_unread and metrics.get("unverified"):
+            logger.info(f"{listing.get('id')}: {below:.0f}% por debajo de su zona y sin poder "
+                        f"leer su ficha, descartado")
+            return None
+        # Named before judging: the judge is told what the flat has going
+        # for it, and each lane has its own pass mark. A fresh flat gets here
+        # without its lane, since the advert just read can change it.
+        if "lane" not in metrics and not self.profile_matcher.match(listing, metrics):
+            hits = self._near_miss(listing, metrics)
+            if hits:
+                metrics = {**metrics, "match_reason": hits[0][1], "lane": lane_of(hits[0][1])}
         # His own zone goes out with sound; elsewhere silently (enfoque)
         focus = in_focus(listing, self.config)
         if (self.config.get("enfoque") or {}).get("enabled"):
@@ -1433,8 +1470,13 @@ class PipelineOrchestrator:
                 "Se recarga en platform.claude.com, en Billing.",
                 title="el juez de fotos está parado")
         if verdict is None:
+            # Unjudged, a flat that meets the search still goes out. One from
+            # a wider lane waits: what makes up for what it misses is what
+            # the judge would have seen. It is tried again from the backlog.
+            if metrics.get("lane") and self.judge.enabled:
+                return None
             return listing, metrics
-        if not self.judge.passes(verdict, focus):
+        if not self.judge.passes(verdict, focus, metrics.get("lane")):
             logger.info(f"{listing.get('id')} no te gustaría según el juez: "
                         f"{verdict.get('s')}/10, {verdict.get('r')}")
             return None
@@ -1598,6 +1640,8 @@ class PipelineOrchestrator:
                 "matched_profiles": " + ".join(p.label for p, _ in hits),
                 "matched_purpose": hits[0][0].purpose,
                 "match_reason": hits[0][1],
+                "near_miss": hits[0][1].startswith(NEAR_MISS_PREFIX),
+                "lane": lane_of(hits[0][1]),
             }
         set_verify_verdict(lid, "limpia")
         return listing, metrics
@@ -1867,6 +1911,7 @@ class PipelineOrchestrator:
         between sending and saving state.
         """
         from datetime import datetime, timedelta, timezone
+        from alerts import budget
 
         # Only what is news. The sweep exists to catch what quiet hours or
         # an outage held back for a few hours; without a bound it also walks
@@ -1894,6 +1939,10 @@ class PipelineOrchestrator:
                     continue
             signature = self.alerter.property_signature(listing)
             if self.alerter.already_sent(listing["id"], signature):
+                continue
+            # No budget left for its lane: not read or judged for nothing
+            lane = entry["metrics"].get("lane")
+            if lane and not budget.check(self.config, lane)[0]:
                 continue
 
             checked = self.verify(listing, entry["metrics"])
@@ -1968,6 +2017,8 @@ class PipelineOrchestrator:
                 "matched_profiles": " + ".join(entry["labels"]),
                 "matched_purpose": entry["profile"].purpose,
                 "match_reason": entry["reason"],
+                "near_miss": entry["reason"].startswith(NEAR_MISS_PREFIX),
+                "lane": lane_of(entry["reason"]),
             }
         return entries
 
@@ -2048,7 +2099,14 @@ class PipelineOrchestrator:
         found = []
         for listing in rows:
             metrics = self._compute_metrics(listing) or self._minimal_metrics(listing)
-            for profile, reason in self.profile_matcher.match(listing, metrics):
+            hits = self.profile_matcher.match(listing, metrics)
+            if not hits and since is not None:
+                # The sweep of what is new also carries the wider lanes: a
+                # bargain found at three in the morning was held for the
+                # night and then never sent, since only full matches were
+                # looked at again.
+                hits = self._near_miss(listing, metrics)
+            for profile, reason in hits:
                 found.append((listing, metrics, profile, reason))
         return found
 
