@@ -120,7 +120,8 @@ search_profiles:
     zone_budgets:
       - city: barcelona
         districts: [camp de l arpa, el clot, sagrada familia, baix guinardo,
-                    maragall, el guinardo, navas, la sagrera, congres, sant andreu]
+                    maragall, el guinardo, navas, la sagrera, congres, sant andreu,
+                    vilapicina, torre llobeta, font d en fargues]   # the last three: 31 December
         max_price: 350000
       - {city: montgat, max_price: 350000}
       - {city: el masnou, max_price: 350000}
@@ -174,12 +175,16 @@ search_profiles:
       rooms: 1
       min_floor: 1
       max_misses: 2
-      cities: [barcelona, badalona, hospitalet, sant adria de besos,
-               santa coloma de gramenet, sant joan despi, mataro]
-      # Lowest household income of the metropolitan area (INE), the
-      # criterion already used for the investment search
-      excluded_zones: [sant roc, salut badalona, salut lloreda, la mina, ciutat meridiana, torre baro,
-                       vallbona, trinitat nova, trinitat vella, roquetes]
+      # Any barri of these; elsewhere only the barris of `areas`. "Después de
+      # Barcelona hay más zonas malas": Badalona, L'Hospitalet, Santa Coloma,
+      # Sant Adrià and Mataró were here whole for one night. Their net income
+      # per person is 13.100–15.300 € against 17.000 € and up in the
+      # Barcelona barris kept (INE Atlas 2024, by district).
+      cities: [barcelona, sant joan despi]
+      # Net income per person under some 17.000 € (Barcelona, 2023, by barri)
+      excluded_zones: [ciutat meridiana, torre baro, vallbona, trinitat nova,
+                       trinitat vella, roquetes, baro de viver, can peguera,
+                       raval, el besos, verdun, verdum, planes sant joan despi]
     # Right in everything, in his own zone, asking a little over budget:
     # sellers come down, so it is worth an offer.
     negociable:
@@ -216,6 +221,11 @@ search_profiles:
     # that *need* one are refused.
     reject_heavy_reform: true
 
+    # Out of every search, in towns taken whole: the districts of lowest net
+    # income in Cornellà (11.700–12.400 €) and Esplugues (13.700 €), INE 2024.
+    # "sant cornella" is Sant Ildefons as Habitaclia's emails cut it short.
+    excluded_zones: [sant ildefons, sant cornella, can vidalet]
+
     # Districts are scoped to their town: "Congrés" is a barrio in Badalona
     # as well as in Barcelona, and only one of them is wanted. An entry with
     # no districts accepts the whole town. Matching ignores accents,
@@ -245,7 +255,6 @@ search_profiles:
           - la sagrera
           - congres             # El Congrés i els Indians
           - turo de la peira
-          - can peguera         # Habitaclia files it under Turó de la Peira
           - vilapicina
           - torre llobeta
           - el clot
@@ -852,7 +861,8 @@ enfoque:
   zones:
     - city: barcelona
       districts: [camp de l arpa, el clot, sagrada familia, la sagrera, congres,
-                  navas, maragall, el guinardo, baix guinardo, sant andreu]
+                  navas, maragall, el guinardo, baix guinardo, sant andreu,
+                  vilapicina, torre llobeta, font d en fargues]
     # The Maresme from Montgat to Cabrera de Mar, whole towns
     - {city: montgat}
     - {city: el masnou}
@@ -1054,7 +1064,7 @@ apify:
         - "https://www.fotocasa.es/es/comprar/viviendas/l-hospitalet-de-llobregat/todas-las-zonas/l?maxPrice=330000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/horta-guinardo/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/sant-andreu/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
-        - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/nou-barris/l?maxPrice=330000&minSurface=60&sortType=publicationDate"
+        - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/nou-barris/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/sant-marti/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/sants-montjuic/l?maxPrice=330000&minSurface=60&sortType=publicationDate"
         - "https://www.fotocasa.es/es/comprar/viviendas/barcelona-capital/sagrada-familia/l?maxPrice=385000&minSurface=60&sortType=publicationDate"
@@ -1220,7 +1230,7 @@ browser_scraping:
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/el-turo-de-la-peira/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
         city: barcelona
         district: turo de la peira
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/vilapicina-i-la-torre-llobeta/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/nou-barris/vilapicina-i-la-torre-llobeta/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: vilapicina
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/sant-marti/el-clot/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
@@ -1262,7 +1272,7 @@ browser_scraping:
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/horta/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
         city: barcelona
         district: horta
-      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/la-font-d-en-fargues/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"
+      - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/la-font-d-en-fargues/s?maxPrice=385000&minSurface=50&sortBy=NEWEST"
         city: barcelona
         district: font d en fargues
       - url: "https://www.habitaclia.com/comprar/viviendas/barcelona-provincia/barcelona-capital/horta-guinardo/can-baro/s?maxPrice=320000&minSurface=60&sortBy=NEWEST"

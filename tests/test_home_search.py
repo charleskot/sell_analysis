@@ -23,8 +23,8 @@ def home():
 
 def _flat(**kw):
     base = {"price": 270000, "area_m2": 75, "rooms": 3, "floor": "3ª planta",
-            "city": "barcelona", "district": "vilapicina",
-            "title": "Piso con ascensor en venta en Vilapicina",
+            "city": "barcelona", "district": "horta",
+            "title": "Piso con ascensor en venta en Horta",
             "description": "piso exterior reformado, listo para entrar a vivir"}
     base.update(kw)
     return base
@@ -203,7 +203,7 @@ def test_350000_is_a_ceiling_there_not_a_stretch(home):
 
 
 def test_elsewhere_the_budget_stays_at_300000(home):
-    good, why = ok(home, district="vilapicina", price=345000, area_m2=75,
+    good, why = ok(home, district="horta", price=345000, area_m2=75,
                    description="piso exterior")
     assert not good
     assert not ok(home, city="badalona", district="centre", price=330000)[0]
